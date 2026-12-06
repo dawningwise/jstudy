@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 194" role="img" aria-label="지방 자치의 구조: 주민이 선거로 지방 의회(의결 기관, 조례 제정·예산 심의)와 지방 자치 단체장(집행 기관)을 뽑고, 두 기관은 서로 견제함">
+  <rect x="140" y="10" width="100" height="34" rx="6" class="f2"/>
+  <text x="190" y="31.5" text-anchor="middle" class="tb">주민</text>
+  <rect x="10" y="100" width="160" height="84" rx="6" class="f1"/>
+  <text x="90" y="129.5" text-anchor="middle" class="tb">지방 의회</text>
+  <text x="90" y="146.5" text-anchor="middle" class="tp">의결 기관</text>
+  <text x="90" y="163.5" text-anchor="middle">조례 제정·예산 심의</text>
+  <rect x="210" y="100" width="160" height="84" rx="6" class="f1"/>
+  <text x="290" y="129.5" text-anchor="middle" class="tb">지방 자치 단체장</text>
+  <text x="290" y="146.5" text-anchor="middle" class="tp">집행 기관</text>
+  <text x="290" y="163.5" text-anchor="middle">시장·군수·구청장 등</text>
+  <line x1="170" y1="44" x2="98.5775" y2="93.4463"/>
+  <polygon points="92.0,98.0 96.8,89.2 102.0,96.6" class="k-ink"/>
+  <line x1="210" y1="44" x2="281.422" y2="93.4463"/>
+  <polygon points="288.0,98.0 278.0,96.6 283.2,89.2" class="k-ink"/>
+  <text x="118" y="72" text-anchor="end" class="tb">선거</text>
+  <text x="262" y="72" class="tb">선거</text>
+  <line x1="178" y1="150" x2="202" y2="150"/>
+  <polygon points="209.0,150.0 201.0,154.5 201.0,145.5" class="k-ink"/>
+  <polygon points="171.0,150.0 179.0,145.5 179.0,154.5" class="k-ink"/>
+  <text x="190" y="136" text-anchor="middle" class="tb">견제</text>
+</svg>

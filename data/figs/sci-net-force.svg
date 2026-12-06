@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 252" role="img" aria-label="알짜힘 구하기: 같은 방향 3 N과 2 N은 더해서 5 N, 반대 방향 5 N과 2 N은 빼서 큰 힘 쪽으로 3 N, 크기가 같고 방향이 반대인 4 N과 4 N은 평형으로 알짜힘 0">
+    <text x="8" y="18" class="tb">같은 방향 → 두 힘을 더해요</text>
+    <rect x="30" y="32" width="36" height="28" class="f2"/>
+    <line x1="66" y1="38" x2="105" y2="38" class="s-pen"/><polygon points="114,38 104,43 104,33" class="k-pen"/>
+    <text x="120" y="42">3 N</text>
+    <line x1="66" y1="55" x2="89" y2="55" class="s-pen"/><polygon points="98,55 88,60 88,50" class="k-pen"/>
+    <text x="104" y="59">2 N</text>
+    <text x="166" y="51" text-anchor="middle" class="tb">⇒</text>
+    <rect x="196" y="32" width="36" height="28" class="f2"/>
+    <line x1="232" y1="46" x2="303" y2="46" class="s-red"/><polygon points="312,46 302,51 302,41" class="k-red"/>
+    <text x="272" y="78" text-anchor="middle" class="tr">알짜힘 5 N</text>
+    <text x="8" y="110" class="tb">반대 방향 → 큰 힘에서 작은 힘을 빼요</text>
+    <rect x="50" y="124" width="36" height="28" class="f2"/>
+    <line x1="50" y1="138" x2="27" y2="138" class="s-pen"/><polygon points="18,138 28,133 28,143" class="k-pen"/>
+    <text x="34" y="130" text-anchor="middle">2 N</text>
+    <line x1="86" y1="138" x2="157" y2="138" class="s-pen"/><polygon points="166,138 156,143 156,133" class="k-pen"/>
+    <text x="126" y="130" text-anchor="middle">5 N</text>
+    <text x="190" y="143" text-anchor="middle" class="tb">⇒</text>
+    <rect x="214" y="124" width="36" height="28" class="f2"/>
+    <line x1="250" y1="138" x2="289" y2="138" class="s-red"/><polygon points="298,138 288,143 288,133" class="k-red"/>
+    <text x="262" y="170" text-anchor="middle" class="tr">알짜힘 3 N (큰 힘 쪽)</text>
+    <text x="8" y="202" class="tb">크기 같고 방향 반대 → 힘의 평형</text>
+    <rect x="80" y="216" width="36" height="28" class="f2"/>
+    <line x1="80" y1="230" x2="25" y2="230" class="s-pen"/><polygon points="16,230 26,225 26,235" class="k-pen"/>
+    <text x="48" y="222" text-anchor="middle">4 N</text>
+    <line x1="116" y1="230" x2="171" y2="230" class="s-pen"/><polygon points="180,230 170,235 170,225" class="k-pen"/>
+    <text x="148" y="222" text-anchor="middle">4 N</text>
+    <text x="204" y="235" text-anchor="middle" class="tb">⇒</text>
+    <text x="228" y="235" class="tr">알짜힘 = 0</text></svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 224" role="img" aria-label="단어는 단일어와 복합어로, 복합어는 합성어(어근+어근)와 (가)(어근+접사)로 나뉨">
+  <rect x="150" y="8" width="80" height="32" rx="8" class="f0"/><text x="190" y="29" text-anchor="middle" class="tb">단어</text>
+  <line x1="190" y1="40" x2="80" y2="70"/>
+  <line x1="190" y1="40" x2="280" y2="70"/>
+  <rect x="35" y="70" width="90" height="32" rx="8" class="f1"/><text x="80" y="91" text-anchor="middle" class="tb">단일어</text>
+  <rect x="235" y="70" width="90" height="32" rx="8" class="f2"/><text x="280" y="91" text-anchor="middle" class="tb">복합어</text>
+  <text x="80" y="124" text-anchor="middle">어근 하나</text>
+  <text x="80" y="144" text-anchor="middle" class="mut">하늘, 바다</text>
+  <line x1="280" y1="102" x2="215" y2="140"/>
+  <line x1="280" y1="102" x2="332" y2="140"/>
+  <rect x="170" y="140" width="90" height="32" rx="8" class="f3"/><text x="215" y="161" text-anchor="middle" class="tb">합성어</text>
+  <rect x="290" y="140" width="85" height="32" rx="8" class="f3"/><text x="332.5" y="161" text-anchor="middle" class="tb">(가)</text>
+  <text x="215" y="194" text-anchor="middle">어근+어근</text>
+  <text x="215" y="214" text-anchor="middle" class="mut">눈물, 손발</text>
+  <text x="332" y="194" text-anchor="middle">어근+접사</text>
+  <text x="332" y="214" text-anchor="middle" class="mut">맨손, 지우개</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 176" role="img" aria-label="다문화 사회를 바라보는 두 모형: (가)는 여러 문화를 녹여 하나로 만들고, (나)는 각 문화가 모양을 유지한 채 함께 담김">
+  <line x1="200" y1="8" x2="200" y2="166" class="grid"/>
+  <circle cx="72" cy="24" r="9" class="k-pen"/>
+  <rect x="92" y="15" width="17" height="17" class="k-red"/>
+  <polygon points="128,15 138,32 118,32" class="k-ink"/>
+  <line x1="100" y1="40" x2="100" y2="56"/>
+  <polygon points="100.0,64.0 95.5,55.0 104.5,55.0" class="k-ink"/>
+  <path d="M48 68 L152 68 L136 142 L64 142 Z" class="f0"/>
+  <path d="M53 92 L147 92 L136 142 L64 142 Z" class="f2"/>
+  <text x="100" y="124" text-anchor="middle" class="tb">하나로</text>
+  <path d="M236 76 A64 66 0 0 0 364 76 Z" class="f0"/>
+  <circle cx="268" cy="96" r="9" class="k-pen"/>
+  <rect x="287" y="86" width="17" height="17" class="k-red"/>
+  <polygon points="330,86 340,103 320,103" class="k-ink"/>
+  <circle cx="300" cy="122" r="8" class="k-pen"/>
+  <rect x="270" y="112" width="15" height="15" class="k-red"/>
+  <polygon points="324,112 333,127 315,127" class="k-ink"/>
+  <text x="100" y="166" text-anchor="middle" class="tl">(가)</text>
+  <text x="300" y="166" text-anchor="middle" class="tl">(나)</text>
+</svg>

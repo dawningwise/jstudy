@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="밑면이 세 변의 길이가 3 cm, 4 cm, 5 cm인 직각삼각형이고 높이가 6 cm인 삼각기둥">
+  <polygon points="61,78.6 61,153.6 143,171.3" class="f2" stroke-linejoin="round"/>
+  <polygon points="157,44.7 61,78.6 143,171.3 239,137.4" class="f1" stroke-linejoin="round"/>
+  <line x1="61" y1="153.6" x2="157" y2="119.7" class="thin dash"/>
+  <line x1="157" y1="119.7" x2="239" y2="137.4" class="thin dash"/>
+  <line x1="157" y1="119.7" x2="157" y2="44.7" class="thin dash"/>
+  <line x1="61" y1="153.6" x2="61" y2="78.6" class="ln"/>
+  <line x1="61" y1="153.6" x2="143" y2="171.3" class="ln"/>
+  <line x1="143" y1="171.3" x2="61" y2="78.6" class="ln"/>
+  <line x1="143" y1="171.3" x2="239" y2="137.4" class="ln"/>
+  <line x1="61" y1="78.6" x2="157" y2="44.7" class="ln"/>
+  <line x1="239" y1="137.4" x2="157" y2="44.7" class="ln"/>
+  <polyline points="69.8,155.5 69.8,146.5 61,144.6" class="ln thin"/>
+  <text x="102" y="182.4" text-anchor="middle">4 cm</text>
+  <text x="53" y="121.1" text-anchor="end">3 cm</text>
+  <text x="110" y="120.9">5 cm</text>
+  <text x="199" y="170.3">6 cm</text>
+</svg>

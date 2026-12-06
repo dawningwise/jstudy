@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232" role="img" aria-label="자동차 그림에 핸들 (가), 엔진 (나), 바퀴의 브레이크 (다), 구동축 (라), 바퀴 위 스프링 (마)가 표시됨">
+  <path d="M50 150 L50 116 Q54 100 80 98 L135 98 L165 68 L255 68 L290 98 L338 104 Q352 108 352 126 L352 150 Z" class="f1"/>
+  <path d="M172 76 L250 76 L274 98 L152 98 Z" class="f0"/>
+  <rect x="298" y="108" width="44" height="26" rx="3" class="f3"/>
+  <rect x="252" y="128" width="30" height="14" rx="3" class="f2"/>
+  <line x1="254" y1="136" x2="112" y2="160" class="s-pen"/>
+  <ellipse cx="242" cy="88" rx="4" ry="11" transform="rotate(-25 242 88)" class="ln"/>
+  <line x1="244" y1="92" x2="262" y2="112"/>
+  <circle cx="110" cy="160" r="26" class="f4"/>
+  <circle cx="110" cy="160" r="8" class="f0"/>
+  <circle cx="290" cy="160" r="26" class="f4"/>
+  <circle cx="290" cy="160" r="8" class="f0"/>
+  <path d="M110 106 L102 110 L118 116 L102 122 L118 128 L110 132" class="s-red"/>
+  <path d="M310 146 A24 24 0 0 1 312 172" class="s-red"/>
+  <rect x="306" y="152" width="10" height="16" rx="2" class="k-red"/>
+  <line x1="60" y1="40" x2="104" y2="112" class="thin"/>
+  <text x="12" y="38" class="tb">(마)</text>
+  <line x1="205" y1="34" x2="240" y2="80" class="thin"/>
+  <text x="205" y="30" text-anchor="middle" class="tb">(가)</text>
+  <line x1="345" y1="40" x2="322" y2="108" class="thin"/>
+  <text x="392" y="38" text-anchor="end" class="tb">(나)</text>
+  <line x1="182" y1="192" x2="190" y2="147" class="thin"/>
+  <text x="180" y="216" text-anchor="middle" class="tb">(라)</text>
+  <line x1="350" y1="192" x2="312" y2="162" class="thin"/>
+  <text x="392" y="216" text-anchor="end" class="tb">(다)</text></svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 158" role="img" aria-label="세로 줄무늬 옷 (가)와 가로 줄무늬 옷 (나)">
+  <path d="M72 20 L58 25 L44 48 L55 56 L62 46 L62 122 L118 122 L118 46 L125 56 L136 48 L122 25 L108 20 Q90 36 72 20 Z" class="f0"/>
+  <line x1="72" y1="50" x2="72" y2="118" class="s-pen"/>
+  <line x1="84" y1="50" x2="84" y2="118" class="s-pen"/>
+  <line x1="96" y1="50" x2="96" y2="118" class="s-pen"/>
+  <line x1="108" y1="50" x2="108" y2="118" class="s-pen"/>
+  <path d="M232 20 L218 25 L204 48 L215 56 L222 46 L222 122 L278 122 L278 46 L285 56 L296 48 L282 25 L268 20 Q250 36 232 20 Z" class="f0"/>
+  <line x1="226" y1="58" x2="274" y2="58" class="s-pen"/>
+  <line x1="226" y1="74" x2="274" y2="74" class="s-pen"/>
+  <line x1="226" y1="90" x2="274" y2="90" class="s-pen"/>
+  <line x1="226" y1="106" x2="274" y2="106" class="s-pen"/>
+  <text x="90" y="148" text-anchor="middle" class="tb">(가)</text>
+  <text x="250" y="148" text-anchor="middle" class="tb">(나)</text></svg>

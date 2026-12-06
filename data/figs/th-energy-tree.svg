@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 210" role="img" aria-label="신재생 에너지는 재생 에너지(태양광, 태양열, 풍력, 수력, 지열, 해양, 바이오)와 신에너지(수소, 연료 전지)로 나뉨">
+  <rect x="130" y="8" width="120" height="32" rx="8" class="f0"/><text x="190" y="29" text-anchor="middle" class="tb">신재생 에너지</text>
+  <line x1="190" y1="40" x2="120" y2="60"/>
+  <line x1="190" y1="40" x2="310" y2="60"/>
+  <rect x="10" y="60" width="220" height="142" rx="8" class="f1"/>
+  <text x="120" y="82" text-anchor="middle" class="tb">재생 에너지</text>
+  <text x="120" y="100" text-anchor="middle" class="mut">자연에서 다시 얻음</text>
+  <rect x="250" y="60" width="120" height="142" rx="8" class="f2"/>
+  <text x="310" y="82" text-anchor="middle" class="tb">신에너지</text>
+  <text x="310" y="100" text-anchor="middle" class="mut">새로운 기술</text>
+  <text x="70" y="126" text-anchor="middle">태양광</text>
+  <text x="70" y="148" text-anchor="middle">태양열</text>
+  <text x="70" y="170" text-anchor="middle">풍력</text>
+  <text x="70" y="192" text-anchor="middle">수력</text>
+  <text x="170" y="126" text-anchor="middle">지열</text>
+  <text x="170" y="148" text-anchor="middle">해양(조력)</text>
+  <text x="170" y="170" text-anchor="middle">바이오</text>
+  <text x="310" y="126" text-anchor="middle">수소</text>
+  <text x="310" y="148" text-anchor="middle">연료 전지</text></svg>

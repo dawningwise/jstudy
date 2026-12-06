@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 192" role="img" aria-label="부탁(Can you please help me?)에 수락은 Sure, No problem, 거절은 I'm sorry, but I can't 다음에 (가)">
+  <rect x="90" y="10" width="200" height="50" rx="8" class="f0"/><text x="190" y="31" text-anchor="middle" class="tb">Can you please help me?</text><text x="190" y="49" text-anchor="middle" class="mut">부탁하기</text>
+  <line x1="150" y1="60" x2="99.6852" y2="100.252"/><polygon points="95.0,104.0 98.2,96.7 102.9,102.5" class="k-ink"/>
+  <line x1="230" y1="60" x2="280.315" y2="100.252"/><polygon points="285.0,104.0 277.1,102.5 281.8,96.7" class="k-ink"/>
+  <rect x="10" y="106" width="170" height="76" rx="8" class="f1"/><text x="95" y="130" text-anchor="middle" class="tb">수락</text><text x="95" y="149" text-anchor="middle">Sure.</text><text x="95" y="168" text-anchor="middle">No problem.</text>
+  <rect x="190" y="106" width="180" height="76" rx="8" class="f3"/><text x="280" y="130" text-anchor="middle" class="tb">거절</text><text x="280" y="149" text-anchor="middle">I'm sorry, but I can't.</text><text x="280" y="168" text-anchor="middle" class="tr">(가)</text></svg>

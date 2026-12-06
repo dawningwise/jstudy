@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 170" role="img" aria-label="자료 10, 11, 12, 13, 95를 수직선에 나타내면 평균 28.2는 극단적인 값 95 쪽으로 끌려가고 중앙값 12는 자료가 모인 곳에 있다">
+  <line x1="24" y1="112" x2="344" y2="112"/>
+  <line x1="24" y1="112" x2="24" y2="117" class="thin"/>
+  <text x="24" y="134" text-anchor="middle" class="mut">0</text>
+  <line x1="56" y1="112" x2="56" y2="117" class="thin"/>
+  <line x1="88" y1="112" x2="88" y2="117" class="thin"/>
+  <text x="88" y="134" text-anchor="middle" class="mut">20</text>
+  <line x1="120" y1="112" x2="120" y2="117" class="thin"/>
+  <line x1="152" y1="112" x2="152" y2="117" class="thin"/>
+  <text x="152" y="134" text-anchor="middle" class="mut">40</text>
+  <line x1="184" y1="112" x2="184" y2="117" class="thin"/>
+  <line x1="216" y1="112" x2="216" y2="117" class="thin"/>
+  <text x="216" y="134" text-anchor="middle" class="mut">60</text>
+  <line x1="248" y1="112" x2="248" y2="117" class="thin"/>
+  <line x1="280" y1="112" x2="280" y2="117" class="thin"/>
+  <text x="280" y="134" text-anchor="middle" class="mut">80</text>
+  <line x1="312" y1="112" x2="312" y2="117" class="thin"/>
+  <line x1="344" y1="112" x2="344" y2="117" class="thin"/>
+  <text x="344" y="134" text-anchor="middle" class="mut">100</text>
+  <circle cx="56" cy="105" r="2.6" class="k-ink"/>
+  <circle cx="59.2" cy="105" r="2.6" class="k-ink"/>
+  <circle cx="62.4" cy="105" r="2.6" class="k-ink"/>
+  <circle cx="65.6" cy="105" r="2.6" class="k-ink"/>
+  <circle cx="328" cy="105" r="2.6" class="k-ink"/>
+  <text x="328" y="94" text-anchor="middle" class="tb">95</text>
+  <text x="64.8" y="94" text-anchor="middle" class="tb">10, 11, 12, 13</text>
+  <line x1="62.4" y1="142" x2="62.4" y2="118" class="s-pen"/>
+  <polygon points="62.4,116 66,124 58.8,124" class="k-pen"/>
+  <text x="62.4" y="160" text-anchor="middle" class="tp">중앙값 12</text>
+  <line x1="114.2" y1="142" x2="114.2" y2="118" class="s-red"/>
+  <polygon points="114.2,116 117.8,124 110.6,124" class="k-red"/>
+  <text x="124.2" y="160" class="tr">평균 28.2</text>
+  <text x="200" y="40" text-anchor="middle" class="mut">95 하나 때문에 평균이</text>
+  <text x="200" y="58" text-anchor="middle" class="mut">오른쪽으로 끌려가요</text>
+</svg>

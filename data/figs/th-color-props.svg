@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 374 236" role="img" aria-label="색의 3속성: 색상(따뜻한 색 빨강·주황·노랑, 차가운 색 파랑·남색), 명도(밝고 어두운 정도), 채도(맑고 탁한 정도)">
+  <text x="10" y="62" class="tb">색상</text>
+  <text x="10" y="130" class="tb">명도</text>
+  <text x="10" y="198" class="tb">채도</text>
+  <rect x="56" y="40" width="44" height="32" fill="#e53935"/>
+  <rect x="100" y="40" width="44" height="32" fill="#fb8c00"/>
+  <rect x="144" y="40" width="44" height="32" fill="#fdd835"/>
+  <rect x="188" y="40" width="44" height="32" fill="#43a047"/>
+  <rect x="232" y="40" width="44" height="32" fill="#1e88e5"/>
+  <rect x="276" y="40" width="44" height="32" fill="#283593"/>
+  <rect x="320" y="40" width="44" height="32" fill="#8e24aa"/>
+  <rect x="56" y="40" width="308" height="32" rx="0" class="ln"/>
+  <path d="M58 32 V26 H186 V32" class="thin ln"/>
+  <text x="122" y="20" text-anchor="middle" class="tr">따뜻한 색</text>
+  <path d="M234 32 V26 H318 V32" class="thin ln"/>
+  <text x="276" y="20" text-anchor="middle" class="tp">차가운 색</text>
+  <rect x="56" y="108" width="44" height="32" fill="#f2f2f2"/>
+  <rect x="100" y="108" width="44" height="32" fill="#d0d0d0"/>
+  <rect x="144" y="108" width="44" height="32" fill="#ababab"/>
+  <rect x="188" y="108" width="44" height="32" fill="#878787"/>
+  <rect x="232" y="108" width="44" height="32" fill="#636363"/>
+  <rect x="276" y="108" width="44" height="32" fill="#424242"/>
+  <rect x="320" y="108" width="44" height="32" fill="#262626"/>
+  <rect x="56" y="108" width="308" height="32" rx="0" class="ln"/>
+  <text x="56" y="158" class="mut">밝음 (명도 높음)</text>
+  <text x="364" y="158" text-anchor="end" class="mut">어두움 (명도 낮음)</text>
+  <rect x="56" y="176" width="44" height="32" fill="#e53935"/>
+  <rect x="100" y="176" width="44" height="32" fill="#d4534f"/>
+  <rect x="144" y="176" width="44" height="32" fill="#c26966"/>
+  <rect x="188" y="176" width="44" height="32" fill="#ad7b79"/>
+  <rect x="232" y="176" width="44" height="32" fill="#97898a"/>
+  <rect x="276" y="176" width="44" height="32" fill="#8a8a8a"/>
+  <rect x="320" y="176" width="44" height="32" fill="#7d7d7d"/>
+  <rect x="56" y="176" width="308" height="32" rx="0" class="ln"/>
+  <text x="56" y="226" class="mut">맑음 (채도 높음)</text>
+  <text x="364" y="226" text-anchor="end" class="mut">탁함 (채도 낮음)</text></svg>

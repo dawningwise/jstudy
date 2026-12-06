@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" role="img" aria-label="두 내각이 직각인 사다리꼴과, 직각을 낀 변을 지나는 회전축 l">
+  <line x1="130" y1="18" x2="130" y2="182" class="thin dash"/>
+  <polygon points="130,40 130,160 220,160 175,40" class="f1"/>
+  <polyline points="140,40 140,50 130,50" class="ln thin"/>
+  <polyline points="140,160 140,150 130,150" class="ln thin"/>
+  <text x="122" y="30" text-anchor="end" class="tb">l</text>
+</svg>

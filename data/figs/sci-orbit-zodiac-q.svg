@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 252" role="img" aria-label="북쪽에서 내려다본 지구의 공전 궤도와 황도 부근의 별자리: 오른쪽 황소자리, 위쪽 사자자리, 왼쪽 전갈자리, 아래쪽 물병자리, 지구는 A 위치">
+    <circle cx="170" cy="130" r="60" class="ln thin dash"/>
+    <path d="M185.5 72 A60 60 0 0 0 170.4 70" class="ln"/><polygon points="164.8,70.2 172.3,65 173.1,74" class="k-ink"/>
+    <circle cx="170" cy="130" r="15" fill="#ffb703"/>
+    <text x="170" y="164" text-anchor="middle">태양</text>
+    <circle cx="230" cy="130" r="8" fill="#4dabf7"/>
+    <text x="242" y="126" class="tl">A</text>
+    <text x="310" y="135" text-anchor="middle">황소자리</text>
+    <text x="170" y="26" text-anchor="middle">사자자리</text>
+    <text x="30" y="135" text-anchor="middle">전갈자리</text>
+    <text x="170" y="242" text-anchor="middle">물병자리</text></svg>

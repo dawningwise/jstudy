@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 250" role="img" aria-label="도덕적 고려 대상의 확대: 안쪽부터 인간, 동물, 모든 생명체(식물 포함), 생태계 전체(흙·물·공기 포함). 인간 중심 → 동물 중심 → 생명 중심 → 생태 중심">
+  <path d="M10 196 A190 190 0 0 1 390 196 Z" class="f4"/>
+  <path d="M55 196 A145 145 0 0 1 345 196 Z" class="f2"/>
+  <path d="M100 196 A100 100 0 0 1 300 196 Z" class="f0"/>
+  <path d="M145 196 A55 55 0 0 1 255 196 Z" class="f1"/>
+  <text x="200" y="178" text-anchor="middle" class="tl">인간</text>
+  <text x="200" y="120" text-anchor="middle" class="tl">동물</text>
+  <text x="200" y="76" text-anchor="middle" class="tl">모든 생명체</text>
+  <text x="200" y="33" text-anchor="middle" class="tl">생태계 전체</text>
+  <text x="77" y="188" text-anchor="middle">식물</text>
+  <text x="322" y="188" text-anchor="middle">식물</text>
+  <text x="32" y="188" text-anchor="middle">흙·물</text>
+  <text x="368" y="188" text-anchor="middle">공기</text>
+  <text x="200" y="220" text-anchor="middle" class="mut">인간 중심 → 동물 중심 → 생명 중심 → 생태 중심</text>
+  <text x="200" y="242" text-anchor="middle" class="tp">바깥으로 갈수록 고려 대상이 넓어짐</text>
+</svg>

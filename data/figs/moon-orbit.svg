@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 260" role="img" aria-label="북쪽에서 내려다본 달의 공전: 태양 쪽에 삭, 반대쪽에 망, 그 사이에 상현과 하현">
+    <path d="M0 62.6 A70 70 0 0 1 0 177.4 Z" fill="#ffb703"/>
+    <text x="6" y="200" class="tb">태양</text>
+    <line x1="40" y1="80" x2="77" y2="80" class="ln"/><polygon points="84,80 76,84 76,76" class="k-ink"/>
+    <line x1="40" y1="120" x2="77" y2="120" class="ln"/><polygon points="84,120 76,124 76,116" class="k-ink"/>
+    <line x1="40" y1="160" x2="77" y2="160" class="ln"/><polygon points="84,160 76,164 76,156" class="k-ink"/>
+    <text x="62" y="68" text-anchor="middle">햇빛</text>
+    <circle cx="215" cy="120" r="80" class="ln thin dash"/>
+    <path d="M147.2 162.4 A80 80 0 0 0 157.4 175.6" class="ln"/><polygon points="161.5,179.5 152.5,177.4 158.5,170.8" class="k-ink"/>
+    <circle cx="215" cy="120" r="16" fill="#4dabf7"/>
+    <text x="215" y="154" text-anchor="middle">지구</text>
+    <g transform="translate(135 120)"><circle r="11" fill="#495057" stroke="currentColor"/><path d="M0 -11 A11 11 0 0 0 0 11 Z" fill="#ffe15a"/></g>
+    <g transform="translate(215 200)"><circle r="11" fill="#495057" stroke="currentColor"/><path d="M0 -11 A11 11 0 0 0 0 11 Z" fill="#ffe15a"/></g>
+    <g transform="translate(295 120)"><circle r="11" fill="#495057" stroke="currentColor"/><path d="M0 -11 A11 11 0 0 0 0 11 Z" fill="#ffe15a"/></g>
+    <g transform="translate(215 40)"><circle r="11" fill="#495057" stroke="currentColor"/><path d="M0 -11 A11 11 0 0 0 0 11 Z" fill="#ffe15a"/></g>
+    <text x="117" y="125" text-anchor="end" class="tl">삭</text>
+    <text x="313" y="125" class="tl">망</text>
+    <text x="215" y="230" text-anchor="middle" class="tl">상현</text>
+    <text x="215" y="21" text-anchor="middle" class="tl">하현</text>
+    <text x="180" y="252" text-anchor="middle" class="mut">북쪽에서 내려다본 모습 · 달은 시계 반대 방향으로 공전</text></svg>

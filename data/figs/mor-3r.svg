@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 140" role="img" aria-label="동물 실험의 3R 원칙: 대체(Replacement) 동물 대신 다른 방법, 감소(Reduction) 실험 동물 수 줄이기, 개선(Refinement) 고통을 줄이도록 방법 고치기">
+  <rect x="10" y="8" width="122" height="124" rx="8" class="f1"/>
+  <text x="71" y="32" text-anchor="middle" class="tl">대체</text>
+  <text x="71" y="50" text-anchor="middle" class="mut">Replacement</text>
+  <line x1="20" y1="60" x2="122" y2="60" class="thin"/>
+  <text x="71" y="82" text-anchor="middle">동물 대신</text>
+  <text x="71" y="100" text-anchor="middle">다른 방법 쓰기</text>
+  <text x="71" y="121" text-anchor="middle" class="mut">예: 세포·컴퓨터</text>
+  <rect x="139" y="8" width="122" height="124" rx="8" class="f1"/>
+  <text x="200" y="32" text-anchor="middle" class="tl">감소</text>
+  <text x="200" y="50" text-anchor="middle" class="mut">Reduction</text>
+  <line x1="149" y1="60" x2="251" y2="60" class="thin"/>
+  <text x="200" y="82" text-anchor="middle">실험 동물의</text>
+  <text x="200" y="100" text-anchor="middle">수 줄이기</text>
+  <text x="200" y="121" text-anchor="middle" class="mut">필요한 만큼만</text>
+  <rect x="268" y="8" width="122" height="124" rx="8" class="f1"/>
+  <text x="329" y="32" text-anchor="middle" class="tl">개선</text>
+  <text x="329" y="50" text-anchor="middle" class="mut">Refinement</text>
+  <line x1="278" y1="60" x2="380" y2="60" class="thin"/>
+  <text x="329" y="82" text-anchor="middle">고통을 줄이도록</text>
+  <text x="329" y="100" text-anchor="middle">방법 고치기</text>
+  <text x="329" y="121" text-anchor="middle" class="mut">예: 마취·진통제</text>
+</svg>

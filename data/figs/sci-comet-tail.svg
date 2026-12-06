@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 222" role="img" aria-label="태양 주위를 도는 혜성: 꼬리는 항상 태양 반대쪽으로 생기고 태양에 가까울수록 길다">
+    <ellipse cx="200" cy="105" rx="140" ry="72" class="ln thin dash"/>
+    <circle cx="79.9" cy="105" r="12" fill="#ffb703"/>
+    <text x="97.9" y="110" class="tb">태양</text>
+    <polygon points="60,100.5 60,109.5 14,105" fill="#74c0fc"/>
+    <circle cx="60" cy="105" r="4" class="k-ink"/>
+    <polygon points="97.1,59.9 88.4,57.5 102.9,22.1" fill="#74c0fc"/>
+    <circle cx="92.8" cy="58.7" r="4" class="k-ink"/>
+    <polygon points="88.4,152.5 97.1,150.1 102.9,187.9" fill="#74c0fc"/>
+    <circle cx="92.8" cy="151.3" r="4" class="k-ink"/>
+    <polygon points="190.3,37 185.3,29.5 206.1,21.1" fill="#74c0fc"/>
+    <circle cx="187.8" cy="33.3" r="4" class="k-ink"/>
+    <polygon points="185.3,180.5 190.3,173 206.1,188.9" fill="#74c0fc"/>
+    <circle cx="187.8" cy="176.7" r="4" class="k-ink"/>
+    <polygon points="340,108 340,102 346,105" fill="#74c0fc"/>
+    <circle cx="340" cy="105" r="4" class="k-ink"/>
+    <polygon points="299,54.1 307.9,54.2 304.3,61.3" class="k-ink"/>
+    <text x="352" y="26" text-anchor="end" class="tb">꼬리: 항상 태양 반대쪽</text>
+    <text x="352" y="214" text-anchor="end" class="mut">태양에서 멀면 꼬리가 짧아요</text></svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" role="img" aria-label="구매 의사 결정 과정: 필요 인식, 정보 탐색, (가), 구매 결정, 구매 후 평가. 평가 결과는 다음 소비에 반영">
+  <rect x="10" y="20" width="104" height="50" rx="8" class="f0"/><text x="62" y="41" text-anchor="middle" class="tb">① 필요 인식</text><text x="62" y="59" text-anchor="middle" class="mut">왜 필요한가?</text>
+  <rect x="138" y="20" width="104" height="50" rx="8" class="f0"/><text x="190" y="41" text-anchor="middle" class="tb">② 정보 탐색</text><text x="190" y="59" text-anchor="middle" class="mut">광고·후기·가격</text>
+  <rect x="266" y="20" width="104" height="50" rx="8" class="f2"/><text x="318" y="50" text-anchor="middle" class="tb">③ (가)</text>
+  <rect x="266" y="140" width="104" height="50" rx="8" class="f0"/><text x="318" y="161" text-anchor="middle" class="tb">④ 구매 결정</text><text x="318" y="179" text-anchor="middle" class="mut">골라서 구입</text>
+  <rect x="138" y="140" width="104" height="50" rx="8" class="f2"/><text x="190" y="161" text-anchor="middle" class="tb">⑤ 구매 후 평가</text><text x="190" y="179" text-anchor="middle" class="mut">만족했나?</text>
+  <line x1="114" y1="45" x2="130" y2="45"/><polygon points="136.0,45.0 128.9,48.8 128.9,41.2" class="k-ink"/>
+  <line x1="242" y1="45" x2="258" y2="45"/><polygon points="264.0,45.0 256.9,48.8 256.9,41.2" class="k-ink"/>
+  <line x1="318" y1="70" x2="318" y2="132"/><polygon points="318.0,138.0 314.2,130.9 321.8,130.9" class="k-ink"/>
+  <line x1="266" y1="165" x2="250" y2="165"/><polygon points="244.0,165.0 251.1,161.2 251.1,168.8" class="k-ink"/>
+  <path d="M138 165 H62 V76" class="ln dash"/>
+  <polygon points="62.0,72.0 65.8,79.1 58.2,79.1" class="k-ink"/>
+  <text x="72" y="116" class="mut">다음 소비에</text>
+  <text x="72" y="134" class="mut">반영</text></svg>

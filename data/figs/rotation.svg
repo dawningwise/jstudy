@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="직각삼각형을 회전축 둘레로 1회전 시키면 원뿔이 된다">
+    <line x1="60" y1="16" x2="60" y2="186" stroke-dasharray="5 4"/>
+    <path d="M60 30 L60 170 L130 170 Z" class="f1"/>
+    <text x="36" y="196" text-anchor="middle">회전축</text>
+    <text x="155" y="104" text-anchor="middle">1회전 →</text>
+    <ellipse cx="250" cy="170" rx="58" ry="14" class="f2"/>
+    <path d="M250 30 L192 170 M250 30 L308 170" fill="none" stroke="var(--pen)" stroke-width="2"/>
+    <line x1="250" y1="16" x2="250" y2="186" stroke-dasharray="5 4"/>
+    <text x="296" y="96" text-anchor="end">모선</text></svg>

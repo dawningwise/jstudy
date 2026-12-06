@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 212" role="img" aria-label="히스토그램의 각 직사각형에서 잘려 나간 삼각형과 도수분포다각형에 더해진 삼각형은 넓이가 같아, 두 그래프의 넓이가 같다">
+  <rect x="96" y="114" width="56" height="56" class="f1"/>
+  <rect x="152" y="44" width="56" height="126" class="f1"/>
+  <rect x="208" y="100" width="56" height="70" class="f1"/>
+  <rect x="264" y="142" width="56" height="28" class="f1"/>
+  <polygon points="124,114 96,114 96,142" class="f3"/>
+  <polygon points="96,142 96,170 68,170" class="f2"/>
+  <polygon points="180,44 152,44 152,79" class="f3"/>
+  <polygon points="152,79 152,114 124,114" class="f2"/>
+  <polygon points="180,44 208,44 208,72" class="f3"/>
+  <polygon points="208,72 208,100 236,100" class="f2"/>
+  <polygon points="236,100 264,100 264,121" class="f3"/>
+  <polygon points="264,121 264,142 292,142" class="f2"/>
+  <polygon points="292,142 320,142 320,156" class="f3"/>
+  <polygon points="320,156 320,170 348,170" class="f2"/>
+  <polyline points="68,170 124,114 180,44 236,100 292,142 348,170" class="poly"/>
+  <line x1="34" y1="170" x2="386" y2="170"/>
+  <text x="250" y="40" class="tr">잘려 나간 삼각형</text>
+  <polygon points="232,30 244,30 232,42" class="f3"/>
+  <text x="250" y="64">더해진 삼각형</text>
+  <polygon points="232,54 244,54 232,66" class="f2"/>
+  <text x="195" y="202" text-anchor="middle">짝을 이루는 두 삼각형은 넓이가 같다</text>
+</svg>

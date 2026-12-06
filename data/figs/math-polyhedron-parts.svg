@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" role="img" aria-label="삼각기둥에서 면, 모서리, 꼭짓점: 면은 다각형, 모서리는 면의 변, 꼭짓점은 면의 꼭짓점">
+  <polygon points="83.3,51.1 83.3,144.7 93,189.6 93,96" class="f0" stroke-linejoin="round"/>
+  <polygon points="183.8,70.2 93,96 93,189.6 183.8,163.7" class="f1" stroke-linejoin="round"/>
+  <polygon points="83.3,51.1 93,96 183.8,70.2" class="f0" stroke-linejoin="round"/>
+  <line x1="83.3" y1="144.7" x2="183.8" y2="163.7" class="thin dash"/>
+  <line x1="93" y1="189.6" x2="183.8" y2="163.7" class="ln"/>
+  <line x1="93" y1="189.6" x2="83.3" y2="144.7" class="ln"/>
+  <line x1="83.3" y1="144.7" x2="83.3" y2="51.1" class="ln"/>
+  <line x1="93" y1="189.6" x2="93" y2="96" class="ln"/>
+  <line x1="93" y1="96" x2="83.3" y2="51.1" class="ln"/>
+  <line x1="93" y1="96" x2="183.8" y2="70.2" class="ln"/>
+  <line x1="183.8" y1="163.7" x2="183.8" y2="70.2" class="ln"/>
+  <line x1="83.3" y1="51.1" x2="183.8" y2="70.2" class="ln"/>
+  <line x1="183.8" y1="163.7" x2="183.8" y2="70.2" class="s-red"/>
+  <circle cx="83.3" cy="51.1" r="4" class="k-red"/>
+  <text x="138.4" y="134.9" text-anchor="middle" class="tb">면</text>
+  <line x1="189.8" y1="117" x2="223.8" y2="117" class="thin"/>
+  <text x="229.8" y="122" class="tr">모서리</text>
+  <line x1="77.3" y1="47.1" x2="57.3" y2="31.1" class="thin"/>
+  <text x="55.3" y="27.1" text-anchor="end" class="tr">꼭짓점</text>
+</svg>

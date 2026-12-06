@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 322" role="img" aria-label="지구의 공전과 황도 12궁: 지구에서 볼 때 태양이 있는 쪽의 별자리는 보이지 않고 반대쪽 별자리가 한밤중에 보인다. 지구는 서에서 동으로 공전하고 태양도 황도를 따라 서에서 동으로 이동해 보인다">
+    <line x1="200" y1="48" x2="200" y2="278" class="ln thin dash"/>
+    <ellipse cx="200" cy="165" rx="112" ry="96" class="ln thin"/>
+    <path d="M144 81.9 A112 96 0 0 0 124.9 93.8" class="ln"/><polygon points="120.8,97.1 123.9,88.5 129.8,95.3" class="k-ink"/>
+    <text x="112" y="216" class="tp">황도</text>
+    <circle cx="200" cy="165" r="62" class="ln thin dash"/>
+    <path d="M259.9 181 A62 62 0 0 0 261.7 170.6" class="ln"/><polygon points="262,165 266.5,173 257.5,173" class="k-ink"/>
+    <text x="270" y="156">공전</text>
+    <circle cx="200" cy="165" r="16" fill="#ffb703"/>
+    <text x="222" y="170">태양</text>
+    <circle cx="200" cy="227" r="8" fill="#4dabf7"/>
+    <text x="188" y="250" text-anchor="end">지구</text>
+    <text x="350" y="170" text-anchor="middle">황소자리</text>
+    <text x="329.9" y="106" text-anchor="middle">쌍둥이자리</text>
+    <text x="275" y="59.1" text-anchor="middle">게자리</text>
+    <text x="200" y="42" text-anchor="middle" class="tb">사자자리</text>
+    <text x="125" y="59.1" text-anchor="middle">처녀자리</text>
+    <text x="70.1" y="106" text-anchor="middle">천칭자리</text>
+    <text x="50" y="170" text-anchor="middle">전갈자리</text>
+    <text x="70.1" y="234" text-anchor="middle">궁수자리</text>
+    <text x="125" y="280.9" text-anchor="middle">염소자리</text>
+    <text x="200" y="298" text-anchor="middle" class="tb">물병자리</text>
+    <text x="275" y="280.9" text-anchor="middle">물고기자리</text>
+    <text x="329.9" y="234" text-anchor="middle">양자리</text>
+    <text x="200" y="17" text-anchor="middle" class="mut">태양과 같은 방향 → 낮에 떠 있어 볼 수 없음</text>
+    <text x="200" y="314" text-anchor="middle" class="mut">태양 반대 방향 → 한밤중 남쪽 하늘에 보임</text></svg>

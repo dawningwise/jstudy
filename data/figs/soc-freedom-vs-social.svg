@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 190" role="img" aria-label="자유권은 국가에 간섭하지 말라고 요구하는 권리(종교·언론의 자유), 사회권은 국가에 인간답게 살도록 보장해 달라고 요구하는 권리(교육·근로·환경권)">
+  <line x1="200" y1="8" x2="200" y2="182" class="grid"/>
+  <text x="100" y="22" text-anchor="middle" class="tl">자유권</text>
+  <text x="300" y="22" text-anchor="middle" class="tl">사회권</text>
+  <rect x="25" y="36" width="64" height="30" rx="6" class="f1"/>
+  <text x="57" y="55.5" text-anchor="middle" class="tb">국가</text>
+  <rect x="25" y="122" width="64" height="30" rx="6" class="f0"/>
+  <text x="57" y="141.5" text-anchor="middle" class="tb">개인</text>
+  <rect x="225" y="36" width="64" height="30" rx="6" class="f1"/>
+  <text x="257" y="55.5" text-anchor="middle" class="tb">국가</text>
+  <rect x="225" y="122" width="64" height="30" rx="6" class="f0"/>
+  <text x="257" y="141.5" text-anchor="middle" class="tb">개인</text>
+  <line x1="57" y1="66" x2="57" y2="112" class="dash"/>
+  <polygon points="57.0,121.0 52.5,112.0 61.5,112.0" class="k-ink"/>
+  <line x1="48" y1="85" x2="66" y2="103" class="s-red"/>
+  <line x1="66" y1="85" x2="48" y2="103" class="s-red"/>
+  <text x="76" y="88" class="tb">“간섭하지</text>
+  <text x="76" y="106" class="tb">마세요!”</text>
+  <line x1="257" y1="66" x2="257" y2="113" class="s-pen"/>
+  <polygon points="257.0,121.0 252.5,112.0 261.5,112.0" class="k-pen"/>
+  <text x="274" y="88" class="tp">“인간답게</text>
+  <text x="274" y="106" class="tp">살게 해 주세요!”</text>
+  <text x="100" y="178" text-anchor="middle" class="mut">예: 종교·언론의 자유</text>
+  <text x="300" y="178" text-anchor="middle" class="mut">예: 교육·근로·환경권</text>
+</svg>

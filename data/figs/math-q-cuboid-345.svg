@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="가로 3 cm, 세로 4 cm, 높이 5 cm인 직육면체">
+  <polygon points="103,54 103,166.8 162,180.9 162,68.1" class="f1" stroke-linejoin="round"/>
+  <polygon points="162,68.1 217,41.2 158,27.1 103,54" class="f1" stroke-linejoin="round"/>
+  <polygon points="162,180.9 217,154 217,41.2 162,68.1" class="f1" stroke-linejoin="round"/>
+  <line x1="158" y1="139.9" x2="158" y2="27.1" class="thin dash"/>
+  <line x1="158" y1="139.9" x2="103" y2="166.8" class="thin dash"/>
+  <line x1="158" y1="139.9" x2="217" y2="154" class="thin dash"/>
+  <line x1="103" y1="166.8" x2="103" y2="54" class="ln"/>
+  <line x1="158" y1="27.1" x2="103" y2="54" class="ln"/>
+  <line x1="217" y1="154" x2="162" y2="180.9" class="ln"/>
+  <line x1="103" y1="166.8" x2="162" y2="180.9" class="ln"/>
+  <line x1="158" y1="27.1" x2="217" y2="41.2" class="ln"/>
+  <line x1="217" y1="154" x2="217" y2="41.2" class="ln"/>
+  <line x1="162" y1="180.9" x2="162" y2="68.1" class="ln"/>
+  <line x1="103" y1="54" x2="162" y2="68.1" class="ln"/>
+  <line x1="217" y1="41.2" x2="162" y2="68.1" class="ln"/>
+  <text x="126.5" y="193.8" text-anchor="middle">3 cm</text>
+  <text x="199.5" y="185.4">4 cm</text>
+  <text x="225" y="101.6">5 cm</text>
+</svg>

@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 214" role="img" aria-label="소극적 평화는 직접적 폭력(전쟁·테러)이 없는 상태, 적극적 평화는 구조적·문화적 폭력(빈곤·차별·억압)까지 없는 상태로 통일이 추구할 평화">
+  <rect x="10" y="130" width="175" height="52" rx="3" class="f1"/>
+  <text x="97.5" y="152" text-anchor="middle" class="tb">직접적 폭력 없음</text>
+  <text x="97.5" y="169" text-anchor="middle" class="mut">(전쟁·테러)</text>
+  <rect x="195" y="130" width="175" height="52" rx="3" class="f1"/>
+  <text x="282.5" y="152" text-anchor="middle" class="tb">직접적 폭력 없음</text>
+  <text x="282.5" y="169" text-anchor="middle" class="mut">(전쟁·테러)</text>
+  <rect x="195" y="74" width="175" height="52" rx="3" class="f2"/>
+  <text x="282.5" y="96" text-anchor="middle" class="tb">구조적·문화적 폭력 없음</text>
+  <text x="282.5" y="113" text-anchor="middle" class="mut">(빈곤·차별·억압)</text>
+  <line x1="6" y1="182" x2="374" y2="182"/>
+  <text x="97" y="204" text-anchor="middle" class="tl">소극적 평화</text>
+  <text x="282" y="204" text-anchor="middle" class="tl">적극적 평화</text>
+  <text x="282" y="60" text-anchor="middle" class="tp">통일이 추구할 평화</text>
+</svg>

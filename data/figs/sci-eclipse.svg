@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 280" role="img" aria-label="일식은 태양-달-지구 순서로 놓일 때 달 그림자가 지구에 생기는 현상, 월식은 태양-지구-달 순서로 놓일 때 달이 지구 그림자에 들어가는 현상">
+    <text x="8" y="18" class="tb">일식 (삭): 태양 − 달 − 지구</text>
+    <circle cx="40" cy="70" r="28" fill="#ffb703"/>
+    <polygon points="212,64 212,76 312,73 312,67" class="f4"/>
+    <circle cx="210" cy="70" r="7" fill="#868e96" stroke="currentColor"/>
+    <circle cx="330" cy="70" r="22" fill="#4dabf7"/>
+    <text x="76" y="75">태양</text>
+    <text x="210" y="98" text-anchor="middle">달</text>
+    <text x="330" y="110" text-anchor="middle">지구</text>
+    <text x="262" y="54" text-anchor="middle" class="mut">달 그림자</text>
+    <text x="8" y="128" class="mut">→ 달이 태양을 가림, 그림자가 닿는 좁은 지역에서만 보임</text>
+    <text x="8" y="160" class="tb">월식 (망): 태양 − 지구 − 달</text>
+    <circle cx="40" cy="200" r="28" fill="#ffb703"/>
+    <polygon points="220,180 220,220 352,210 352,190" class="f4"/>
+    <circle cx="220" cy="200" r="22" fill="#4dabf7"/>
+    <circle cx="330" cy="200" r="7" fill="#c0504d" stroke="currentColor"/>
+    <text x="76" y="205">태양</text>
+    <text x="220" y="240" text-anchor="middle">지구</text>
+    <text x="330" y="230" text-anchor="middle">달</text>
+    <text x="276" y="178" text-anchor="middle" class="mut">지구 그림자</text>
+    <text x="8" y="270" class="mut">→ 지구 그림자가 달을 가림, 밤인 모든 지역에서 보임</text></svg>

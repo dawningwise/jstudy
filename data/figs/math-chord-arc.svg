@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222" role="img" aria-label="중심각이 60도씩인 두 부채꼴: 중심각 AOC는 AOB의 2배이고 호 AC도 2배지만, 현 AC는 현 AB와 현 BC의 합보다 짧다">
+  <circle cx="110" cy="115" r="82" class="ln"/>
+  <line x1="110" y1="115" x2="39" y2="156" class="thin"/>
+  <line x1="110" y1="115" x2="110" y2="197" class="thin"/>
+  <line x1="110" y1="115" x2="181" y2="156" class="thin"/>
+  <path d="M96.1 123 A16 16 0 0 0 110 131" class="ln"/>
+  <path d="M110 137 A22 22 0 0 0 129.1 126" class="ln"/>
+  <line x1="39" y1="156" x2="110" y2="197" class="s-pen"/>
+  <line x1="110" y1="197" x2="181" y2="156" class="s-pen"/>
+  <line x1="39" y1="156" x2="181" y2="156" class="s-red"/>
+  <circle cx="39" cy="156" r="3" class="k-ink"/>
+  <circle cx="110" cy="197" r="3" class="k-ink"/>
+  <circle cx="181" cy="156" r="3" class="k-ink"/>
+  <circle cx="110" cy="115" r="3" class="k-ink"/>
+  <text x="110" y="105" text-anchor="middle" class="tb">O</text>
+  <text x="31" y="160" text-anchor="end" class="tb">A</text>
+  <text x="110" y="215" text-anchor="middle" class="tb">B</text>
+  <text x="189" y="160" class="tb">C</text>
+  <text x="89" y="148.4" text-anchor="middle">60°</text>
+  <text x="134" y="153.6" text-anchor="middle">60°</text>
+  <text x="214" y="46" class="tb">∠AOC = 2 × ∠AOB</text>
+  <text x="214" y="76">호 AC = 2 × 호 AB</text>
+  <text x="214" y="100" class="tp">→ 호는 2배</text>
+  <text x="214" y="136">현 AC &lt; 현 AB + 현 BC</text>
+  <text x="214" y="160" class="tr">→ 현은 2배보다 짧다</text>
+  <text x="214" y="190" class="mut">(삼각형의 두 변의 합은</text>
+  <text x="214" y="208" class="mut">나머지 한 변보다 길다)</text>
+</svg>

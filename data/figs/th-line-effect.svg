@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 198" role="img" aria-label="옷의 선 무늬와 느낌: 수직선은 날씬해 보임, 수평선은 넓어 보임, 사선은 활동적, 곡선은 부드러움">
+  <path d="M32 20 L18 25 L4 48 L15 56 L22 46 L22 122 L78 122 L78 46 L85 56 L96 48 L82 25 L68 20 Q50 36 32 20 Z" class="f0"/>
+  <line x1="32" y1="50" x2="32" y2="118" class="s-pen"/>
+  <line x1="44" y1="50" x2="44" y2="118" class="s-pen"/>
+  <line x1="56" y1="50" x2="56" y2="118" class="s-pen"/>
+  <line x1="68" y1="50" x2="68" y2="118" class="s-pen"/>
+  <text x="50" y="148" text-anchor="middle" class="tb">수직선</text>
+  <text x="50" y="168" text-anchor="middle" class="tp">날씬해 보임</text>
+  <text x="50" y="188" text-anchor="middle" class="mut">곧고 단정</text>
+  <path d="M132 20 L118 25 L104 48 L115 56 L122 46 L122 122 L178 122 L178 46 L185 56 L196 48 L182 25 L168 20 Q150 36 132 20 Z" class="f0"/>
+  <line x1="126" y1="58" x2="174" y2="58" class="s-pen"/>
+  <line x1="126" y1="74" x2="174" y2="74" class="s-pen"/>
+  <line x1="126" y1="90" x2="174" y2="90" class="s-pen"/>
+  <line x1="126" y1="106" x2="174" y2="106" class="s-pen"/>
+  <text x="150" y="148" text-anchor="middle" class="tb">수평선</text>
+  <text x="150" y="168" text-anchor="middle" class="tp">넓어 보임</text>
+  <text x="150" y="188" text-anchor="middle" class="mut">편안·안정</text>
+  <path d="M232 20 L218 25 L204 48 L215 56 L222 46 L222 122 L278 122 L278 46 L285 56 L296 48 L282 25 L268 20 Q250 36 232 20 Z" class="f0"/>
+  <line x1="256" y1="50" x2="274" y2="68" class="s-pen"/>
+  <line x1="236" y1="50" x2="274" y2="88" class="s-pen"/>
+  <line x1="226" y1="60" x2="274" y2="108" class="s-pen"/>
+  <line x1="226" y1="80" x2="264" y2="118" class="s-pen"/>
+  <line x1="226" y1="100" x2="244" y2="118" class="s-pen"/>
+  <text x="250" y="148" text-anchor="middle" class="tb">사선</text>
+  <text x="250" y="168" text-anchor="middle" class="tp">활동적</text>
+  <text x="250" y="188" text-anchor="middle" class="mut">변화·생동감</text>
+  <path d="M332 20 L318 25 L304 48 L315 56 L322 46 L322 122 L378 122 L378 46 L385 56 L396 48 L382 25 L368 20 Q350 36 332 20 Z" class="f0"/>
+  <path d="M326 60 Q338 48 350 60 T374 60" class="s-pen"/>
+  <path d="M326 80 Q338 68 350 80 T374 80" class="s-pen"/>
+  <path d="M326 100 Q338 88 350 100 T374 100" class="s-pen"/>
+  <text x="350" y="148" text-anchor="middle" class="tb">곡선</text>
+  <text x="350" y="168" text-anchor="middle" class="tp">부드러움</text>
+  <text x="350" y="188" text-anchor="middle" class="mut">우아함</text></svg>

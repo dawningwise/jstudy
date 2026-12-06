@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" role="img" aria-label="I think (that) recycling is important. that 뒤에 주어와 동사가 오고, 이 that절이 think의 목적어. 접속사 that은 생략 가능, 지시대명사 that은 생략 불가">
+  <rect x="10" y="30" width="30" height="40" rx="8" class="f0"/><text x="25" y="55" text-anchor="middle" class="tb">I</text>
+  <rect x="46" y="30" width="60" height="40" rx="8" class="f0"/><text x="76" y="55" text-anchor="middle" class="tb">think</text>
+  <rect x="112" y="30" width="62" height="40" rx="8" class="f0 dash"/>
+  <text x="143" y="55" text-anchor="middle" class="tb">(that)</text>
+  <rect x="180" y="22" width="190" height="62" rx="8" class="f2"/>
+  <text x="190" y="47" class="tb">recycling</text>
+  <text x="262" y="47" class="tb">is</text>
+  <text x="282" y="47" class="tb">important.</text>
+  <text x="222" y="72" text-anchor="middle" class="tp">주어</text>
+  <text x="268" y="72" text-anchor="middle" class="tp">동사</text>
+  <text x="143" y="104" text-anchor="middle" class="tr">생략 가능</text>
+  <text x="275" y="104" text-anchor="middle"><tspan class="tp">목적어</tspan>: 재활용이 중요하다고</text>
+  <line x1="10" y1="122" x2="370" y2="122" class="grid"/>
+  <text x="10" y="146"><tspan class="tb">That</tspan> is my bag. → '저것'</text>
+  <text x="10" y="166" class="mut">지시대명사 that은 생략할 수 없어요</text></svg>

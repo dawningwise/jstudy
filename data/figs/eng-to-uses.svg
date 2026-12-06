@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 168" role="img" aria-label="to부정사를 빼면 I want는 미완성이라 목적어 쓰임, I sing every day는 완성이라 목적 쓰임">
+  <text x="10" y="16" class="mut">to부정사를 빼 보면?</text>
+  <text x="10" y="50" class="tb">I want</text>
+  <rect x="62" y="32" width="112" height="26" rx="5" class="f4"/>
+  <text x="118" y="50" text-anchor="middle">to be a singer</text>
+  <line x1="64" y1="45" x2="172" y2="45" class="s-red"/>
+  <text x="184" y="50">→ <tspan class="tb">I want.</tspan></text>
+  <text x="10" y="78">문장 미완성 → <tspan class="tr">목적어</tspan> (~하기를)</text>
+  <line x1="10" y1="96" x2="380" y2="96" class="grid"/>
+  <text x="10" y="128" class="tb">I sing every day</text>
+  <rect x="126" y="110" width="112" height="26" rx="5" class="f4"/>
+  <text x="182" y="128" text-anchor="middle">to be a singer</text>
+  <line x1="128" y1="123" x2="236" y2="123" class="s-red"/>
+  <text x="248" y="128">→ <tspan class="tb">I sing every day.</tspan></text>
+  <text x="10" y="156">문장 완성 → <tspan class="tp">목적</tspan> (~하기 위해)</text></svg>

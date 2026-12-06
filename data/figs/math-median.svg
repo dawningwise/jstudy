@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" role="img" aria-label="중앙값: 홀수 개인 3, 5, 8, 10, 13의 중앙값은 8, 짝수 개인 2, 4, 5, 7, 8, 9의 중앙값은 5와 7의 평균 6">
+  <text x="16" y="28" class="tb">홀수 개 (5개): 한가운데 값</text>
+  <rect x="16" y="38" width="36" height="30" class="f0"/>
+  <text x="34" y="58" text-anchor="middle">3</text>
+  <rect x="58" y="38" width="36" height="30" class="f0"/>
+  <text x="76" y="58" text-anchor="middle">5</text>
+  <rect x="100" y="38" width="36" height="30" class="f2"/>
+  <text x="118" y="58" text-anchor="middle" class="tb">8</text>
+  <rect x="142" y="38" width="36" height="30" class="f0"/>
+  <text x="160" y="58" text-anchor="middle">10</text>
+  <rect x="184" y="38" width="36" height="30" class="f0"/>
+  <text x="202" y="58" text-anchor="middle">13</text>
+  <text x="232" y="58" class="tr">→ 8</text>
+  <text x="16" y="108" class="tb">짝수 개 (6개): 가운데 두 값의 평균</text>
+  <rect x="16" y="118" width="36" height="30" class="f0"/>
+  <text x="34" y="138" text-anchor="middle">2</text>
+  <rect x="58" y="118" width="36" height="30" class="f0"/>
+  <text x="76" y="138" text-anchor="middle">4</text>
+  <rect x="100" y="118" width="36" height="30" class="f2"/>
+  <text x="118" y="138" text-anchor="middle" class="tb">5</text>
+  <rect x="142" y="118" width="36" height="30" class="f2"/>
+  <text x="160" y="138" text-anchor="middle" class="tb">7</text>
+  <rect x="184" y="118" width="36" height="30" class="f0"/>
+  <text x="202" y="138" text-anchor="middle">8</text>
+  <rect x="226" y="118" width="36" height="30" class="f0"/>
+  <text x="244" y="138" text-anchor="middle">9</text>
+  <text x="274" y="138" class="tr">→ (5+7)÷2 = 6</text>
+  <text x="16" y="176" class="mut">먼저 작은 값부터 크기순으로 늘어놓기!</text>
+</svg>

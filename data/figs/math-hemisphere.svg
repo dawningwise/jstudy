@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186" role="img" aria-label="반구의 겉넓이는 구 겉넓이의 절반인 곡면 2πr²에 잘린 면인 원의 넓이 πr²를 더한 3πr²">
+  <path d="M30 130 A80 80 0 0 1 190 130 A80 22 0 0 1 30 130 Z" class="f1"/>
+  <ellipse cx="110" cy="130" rx="80" ry="22" class="f2"/>
+  <line x1="110" y1="130" x2="190" y2="130"/>
+  <circle cx="110" cy="130" r="2.5" class="k-ink"/>
+  <text x="150" y="124" text-anchor="middle">r</text>
+  <text x="110" y="84" text-anchor="middle" class="tb">곡면</text>
+  <text x="110" y="172" text-anchor="middle" class="tb">잘린 면 (원)</text>
+  <text x="214" y="60" class="tb">곡면</text>
+  <text x="214" y="80">= 4πr² × ½ = 2πr²</text>
+  <text x="214" y="112" class="tb">잘린 면</text>
+  <text x="214" y="132">= πr²</text>
+  <text x="214" y="166" class="tr">겉넓이 = 3πr²</text>
+</svg>

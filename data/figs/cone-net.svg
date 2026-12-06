@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 258.0" role="img" aria-label="원뿔의 전개도: 옆면인 부채꼴(반지름은 모선 l)과 밑면인 원, 부채꼴의 호의 길이는 밑면의 둘레 2πr">
+  <path d="M160 24 L56.1 84 A120 120 0 0 0 263.9 84 Z" class="f1"/>
+  <path d="M56.1 84 A120 120 0 0 0 263.9 84" class="s-red"/>
+  <circle cx="160" cy="184" r="40" class="f2"/>
+  <line x1="160" y1="184" x2="200" y2="184"/>
+  <circle cx="160" cy="184" r="2" class="k-ink"/>
+  <text x="180" y="178" text-anchor="middle">r</text>
+  <text x="208" y="189" class="mut">밑면</text>
+  <text x="100" y="52" text-anchor="end" class="tb">모선 l</text>
+  <text x="160" y="86" text-anchor="middle" class="tb">옆면 (부채꼴)</text>
+  <text x="220" y="148" class="tr">2πr</text>
+  <text x="160" y="248" text-anchor="middle">부채꼴의 호의 길이 = 밑면의 둘레 2πr</text>
+</svg>

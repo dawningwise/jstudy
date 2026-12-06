@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 186" role="img" aria-label="책상 위에 가만히 놓인 책에 작용하는 두 힘: 아래 방향 화살표 A와 위 방향 화살표 B">
+    <rect x="90" y="120" width="140" height="10" class="f4"/>
+    <line x1="100" y1="130" x2="100" y2="176"/><line x1="220" y1="130" x2="220" y2="176"/>
+    <rect x="130" y="102" width="60" height="18" class="f2"/>
+    <line x1="160" y1="111" x2="160" y2="70" class="s-red"/><polygon points="160,62 164.5,71 155.5,71" class="k-red"/>
+    <text x="170" y="74" class="tl">B</text>
+    <line x1="160" y1="111" x2="160" y2="152" class="s-red"/><polygon points="160,160 155.5,151 164.5,151" class="k-red"/>
+    <text x="170" y="156" class="tl">A</text></svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 210" role="img" aria-label="같은 원에서 중심각이 40도, 80도, 120도로 2배, 3배가 되면 호의 길이와 부채꼴의 넓이도 2배, 3배가 된다">
+  <path d="M60 160 L85.3 90.5 A74 74 0 0 0 34.7 90.5 Z" class="f1"/>
+  <path d="M85.3 90.5 A74 74 0 0 0 34.7 90.5" class="s-red"/>
+  <path d="M65.5 145 A16 16 0 0 0 54.5 145" class="ln"/>
+  <text x="60" y="180" text-anchor="middle" class="tb">40°</text>
+  <text x="60" y="76" text-anchor="middle" class="tr">호 a</text>
+  <text x="60" y="200" text-anchor="middle" class="tp">넓이 S</text>
+  <path d="M170 160 L217.6 103.3 A74 74 0 0 0 122.4 103.3 Z" class="f1"/>
+  <line x1="170" y1="160" x2="170" y2="86" class="thin dash"/>
+  <path d="M217.6 103.3 A74 74 0 0 0 122.4 103.3" class="s-red"/>
+  <path d="M180.3 147.7 A16 16 0 0 0 159.7 147.7" class="ln"/>
+  <text x="170" y="180" text-anchor="middle" class="tb">80°</text>
+  <text x="170" y="76" text-anchor="middle" class="tr">호 2a</text>
+  <text x="170" y="200" text-anchor="middle" class="tp">넓이 2S</text>
+  <path d="M300 160 L364.1 123 A74 74 0 0 0 235.9 123 Z" class="f1"/>
+  <line x1="300" y1="160" x2="325.3" y2="90.5" class="thin dash"/>
+  <line x1="300" y1="160" x2="274.7" y2="90.5" class="thin dash"/>
+  <path d="M364.1 123 A74 74 0 0 0 235.9 123" class="s-red"/>
+  <path d="M313.9 152 A16 16 0 0 0 286.1 152" class="ln"/>
+  <text x="300" y="180" text-anchor="middle" class="tb">120°</text>
+  <text x="300" y="76" text-anchor="middle" class="tr">호 3a</text>
+  <text x="300" y="200" text-anchor="middle" class="tp">넓이 3S</text>
+</svg>

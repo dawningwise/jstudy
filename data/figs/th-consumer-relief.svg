@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 212" role="img" aria-label="소비자 피해 구제 순서: 판매자에게 교환·환불 요구, 해결되지 않으면 1372 소비자 상담 센터나 한국 소비자원에 도움 요청. 영수증과 보증서 보관">
+  <rect x="40" y="10" width="300" height="40" rx="8" class="f0"/><text x="190" y="35" text-anchor="middle" class="tb">① 판매자에게 교환·환불 요구</text>
+  <line x1="190" y1="50" x2="190" y2="86"/><polygon points="190.0,92.0 186.2,84.9 193.8,84.9" class="k-ink"/>
+  <text x="200" y="76" class="mut">해결되지 않으면</text>
+  <rect x="40" y="94" width="300" height="66" rx="8" class="f1"/><text x="190" y="113" text-anchor="middle" class="tb">② 도움 요청</text><text x="190" y="132" text-anchor="middle">1372 소비자 상담 센터</text><text x="190" y="151" text-anchor="middle">한국 소비자원</text>
+  <rect x="70" y="174" width="240" height="30" rx="6" class="f2"/><text x="190" y="194" text-anchor="middle">영수증·보증서 같은 증거 보관</text></svg>

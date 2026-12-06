@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 170" role="img" aria-label="힘을 화살표로 나타내기: 시작점은 작용점, 길이는 크기, 방향은 힘의 방향">
+    <rect x="30" y="70" width="90" height="60" class="f2"/>
+    <line x1="120" y1="100" x2="262" y2="100" stroke="var(--red)" stroke-width="4"/>
+    <polygon points="280,100 260,90 260,110" fill="var(--red)"/>
+    <circle cx="120" cy="100" r="5" fill="var(--red)"/>
+    <text x="120" y="150" text-anchor="middle">작용점</text>
+    <text x="196" y="86" text-anchor="middle">길이 = 힘의 크기</text>
+    <text x="196" y="128" text-anchor="middle">방향 = 힘의 방향</text></svg>

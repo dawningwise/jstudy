@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 366 198" role="img" aria-label="I want to visit Jeju Island에서 to visit Jeju Island가 want의 목적어(~하기를). 부정은 decided not to use처럼 to 앞에 not">
+  <text x="10" y="16" class="mut">want, hope, plan, decide + to부정사</text>
+  <rect x="10" y="26" width="36" height="36" rx="8" class="f0"/><text x="28" y="49" text-anchor="middle" class="tb">I</text>
+  <rect x="54" y="26" width="64" height="36" rx="8" class="f0"/><text x="86" y="49" text-anchor="middle" class="tb">want</text>
+  <rect x="126" y="26" width="200" height="36" rx="8" class="f2"/><text x="226" y="49" text-anchor="middle" class="tb">to visit Jeju Island</text>
+  <text x="28" y="82" text-anchor="middle" class="mut">주어</text>
+  <text x="86" y="82" text-anchor="middle" class="mut">동사</text>
+  <text x="226" y="82" text-anchor="middle"><tspan class="tp">목적어</tspan>: 제주도에 가기를</text>
+  <line x1="10" y1="100" x2="360" y2="100" class="grid"/>
+  <text x="10" y="122" class="tr">부정은 to 앞에 not</text>
+  <rect x="10" y="132" width="40" height="36" rx="8" class="f0"/><text x="30" y="155" text-anchor="middle" class="tb">He</text>
+  <rect x="58" y="132" width="74" height="36" rx="8" class="f0"/><text x="95" y="155" text-anchor="middle" class="tb">decided</text>
+  <rect x="140" y="132" width="44" height="36" rx="8" class="f3"/><text x="162" y="155" text-anchor="middle" class="tb">not</text>
+  <rect x="192" y="132" width="164" height="36" rx="8" class="f2"/><text x="274" y="155" text-anchor="middle" class="tb">to use plastic bags</text>
+  <text x="162" y="188" text-anchor="middle" class="tr">not</text>
+  <text x="274" y="188" text-anchor="middle" class="tp">to + 동사원형</text></svg>

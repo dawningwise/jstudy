@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 210" role="img" aria-label="용수철저울에 매단 물체의 무게가 공기 중에서 10 N, 물속에 완전히 잠기게 하면 7 N">
+    <line x1="40" y1="14" x2="320" y2="14" class="ln"/>
+    <line x1="110" y1="14" x2="110" y2="22"/>
+    <rect x="97" y="22" width="26" height="78" rx="4" class="f0"/>
+    <line x1="104" y1="32" x2="116" y2="32" class="thin"/>
+    <line x1="104" y1="42" x2="116" y2="42" class="thin"/>
+    <line x1="104" y1="52" x2="116" y2="52" class="thin"/>
+    <line x1="104" y1="62" x2="116" y2="62" class="thin"/>
+    <text x="90" y="56" text-anchor="end" class="tb">10 N</text>
+    <text x="90" y="74" text-anchor="end" class="mut">공기 중</text>
+    <line x1="250" y1="14" x2="250" y2="22"/>
+    <rect x="237" y="22" width="26" height="66" rx="4" class="f0"/>
+    <line x1="244" y1="32" x2="256" y2="32" class="thin"/>
+    <line x1="244" y1="42" x2="256" y2="42" class="thin"/>
+    <line x1="244" y1="52" x2="256" y2="52" class="thin"/>
+    <line x1="244" y1="62" x2="256" y2="62" class="thin"/>
+    <text x="230" y="56" text-anchor="end" class="tb">7 N</text>
+    <text x="230" y="74" text-anchor="end" class="mut">물속</text>
+    <line x1="110" y1="100" x2="110" y2="116"/>
+    <rect x="94" y="116" width="32" height="32" class="f2"/>
+    <rect x="191" y="118" width="138" height="80" class="f1"/>
+    <path d="M190 98 L190 198 L330 198 L330 98" class="ln"/>
+    <line x1="250" y1="88" x2="250" y2="138"/>
+    <rect x="234" y="138" width="32" height="32" class="f2"/></svg>

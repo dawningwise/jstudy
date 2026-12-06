@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-label="한 원에서 중심각이 30도인 부채꼴의 호의 길이는 4 cm, 중심각이 90도인 부채꼴의 호의 길이는 모름">
+  <circle cx="160" cy="112" r="90" class="ln"/>
+  <path d="M160 112 L244.6 81.2 A90 90 0 0 0 217.9 43.1 Z" class="f1"/>
+  <path d="M160 112 L82.1 67 A90 90 0 0 0 115 189.9 Z" class="f2"/>
+  <path d="M244.6 81.2 A90 90 0 0 0 217.9 43.1" class="s-red"/>
+  <path d="M82.1 67 A90 90 0 0 0 115 189.9" class="s-red"/>
+  <path d="M182.6 103.8 A24 24 0 0 0 175.4 93.6" class="ln"/>
+  <polyline points="149.6,106 143.6,116.4 154,122.4" class="ln"/>
+  <circle cx="160" cy="112" r="3" class="k-ink"/>
+  <text x="164" y="130" class="tb">O</text>
+  <text x="193.5" y="95.4">30°</text>
+  <text x="123.4" y="127.4" text-anchor="middle">90°</text>
+  <text x="241.9" y="54.6" class="tr">4 cm</text>
+  <text x="63.4" y="141.9" text-anchor="end" class="tr">? cm</text>
+</svg>

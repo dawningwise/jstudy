@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 180" role="img" aria-label="민사 재판은 판사 앞에서 원고와 피고가 다투고(개인 사이의 다툼), 형사 재판은 검사가 피고인을 기소함(범죄와 형벌 판단)">
+  <line x1="200" y1="8" x2="200" y2="172" class="grid"/>
+  <text x="98" y="22" text-anchor="middle" class="tl">민사 재판</text>
+  <text x="302" y="22" text-anchor="middle" class="tl">형사 재판</text>
+  <rect x="65" y="36" width="66" height="30" rx="6" class="f2"/>
+  <text x="98" y="55.5" text-anchor="middle" class="tb">판사</text>
+  <rect x="269" y="36" width="66" height="30" rx="6" class="f2"/>
+  <text x="302" y="55.5" text-anchor="middle" class="tb">판사</text>
+  <rect x="12" y="112" width="66" height="30" rx="6" class="f0"/>
+  <text x="45" y="131.5" text-anchor="middle" class="tb">원고</text>
+  <rect x="118" y="112" width="66" height="30" rx="6" class="f0"/>
+  <text x="151" y="131.5" text-anchor="middle" class="tb">피고</text>
+  <line x1="86" y1="127" x2="110" y2="127"/>
+  <polygon points="116.0,127.0 109.0,131.5 109.0,122.5" class="k-ink"/>
+  <polygon points="80.0,127.0 87.0,122.5 87.0,131.5" class="k-ink"/>
+  <text x="98" y="104" text-anchor="middle" class="mut">다툼</text>
+  <rect x="216" y="112" width="66" height="30" rx="6" class="f1"/>
+  <text x="249" y="131.5" text-anchor="middle" class="tb">검사</text>
+  <rect x="320" y="112" width="72" height="30" rx="6" class="f3"/>
+  <text x="356" y="131.5" text-anchor="middle" class="tb">피고인</text>
+  <line x1="283" y1="127" x2="310" y2="127"/>
+  <polygon points="318.0,127.0 309.0,131.5 309.0,122.5" class="k-ink"/>
+  <text x="300" y="104" text-anchor="middle" class="tb">기소</text>
+  <line x1="98" y1="66" x2="98" y2="88" class="thin dash"/>
+  <line x1="302" y1="66" x2="302" y2="88" class="thin dash"/>
+  <text x="98" y="166" text-anchor="middle" class="mut">개인 사이의 다툼</text>
+  <text x="302" y="166" text-anchor="middle" class="mut">범죄와 형벌 판단</text>
+</svg>

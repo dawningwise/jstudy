@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 236" role="img" aria-label="원기둥의 전개도: 밑면인 원 두 개와 옆면인 직사각형, 옆면의 가로는 밑면의 둘레 2πr">
+  <circle cx="120" cy="38" r="24" class="f2"/>
+  <line x1="120" y1="38" x2="144" y2="38"/>
+  <circle cx="120" cy="38" r="2" class="k-ink"/>
+  <text x="132" y="32" text-anchor="middle">r</text>
+  <rect x="70" y="62" width="150.8" height="92" class="f1"/>
+  <circle cx="120" cy="178" r="24" class="f2"/>
+  <text x="145.4" y="102" text-anchor="middle" class="tb">옆면</text>
+  <text x="145.4" y="124" text-anchor="middle" class="mut">(직사각형)</text>
+  <text x="230.8" y="113" class="tb">h</text>
+  <text x="152" y="43" class="mut">밑면</text>
+  <text x="152" y="183" class="mut">밑면</text>
+  <line x1="70" y1="158" x2="70" y2="224" class="thin dash"/>
+  <line x1="220.8" y1="158" x2="220.8" y2="224" class="thin dash"/>
+  <line x1="115.4" y1="220" x2="78.4" y2="220" class="thin"/><polygon points="72,220 80,216.4 80,223.6" class="k-ink"/>
+  <line x1="175.4" y1="220" x2="212.4" y2="220" class="thin"/><polygon points="218.8,220 210.8,223.6 210.8,216.4" class="k-ink"/>
+  <text x="145.4" y="225" text-anchor="middle" class="tr">2πr</text>
+  <text x="230.8" y="225" class="mut">= 밑면의 둘레</text>
+</svg>

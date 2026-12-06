@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="반지름이 8 cm, 중심각이 90도인 부채꼴">
+  <path d="M100 180 L250 180 A150 150 0 0 0 100 30 Z" class="f1"/>
+  <polyline points="112,180 112,168 100,168" class="ln"/>
+  <text x="170" y="198" text-anchor="middle">8 cm</text>
+  <text x="92" y="110" text-anchor="end">8 cm</text>
+  <circle cx="100" cy="180" r="2.5" class="k-ink"/>
+</svg>

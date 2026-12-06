@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 222" role="img" aria-label="단어의 짜임: 눈+물=눈물(합성어), 접두사 풋-+사과=풋사과(파생어), 지우-+접미사 -개=지우개(파생어)">
+  <rect x="110" y="8" width="16" height="16" rx="3" class="f1"/>
+  <text x="132" y="21">어근</text>
+  <rect x="190" y="8" width="16" height="16" rx="3" class="f2"/>
+  <text x="212" y="21">접사</text>
+  <text x="10" y="60" class="tb">합성어</text>
+  <rect x="85" y="40" width="62" height="30" rx="8" class="f1"/><text x="116" y="60" text-anchor="middle" class="tb">눈</text>
+  <rect x="172" y="40" width="62" height="30" rx="8" class="f1"/><text x="203" y="60" text-anchor="middle" class="tb">물</text>
+  <text x="160" y="61" text-anchor="middle" class="tl">+</text>
+  <text x="250" y="61" text-anchor="middle" class="tl">=</text>
+  <text x="268" y="61" class="tb">눈물</text>
+  <text x="10" y="122" class="tb">파생어</text>
+  <rect x="85" y="102" width="62" height="30" rx="8" class="f2"/><text x="116" y="122" text-anchor="middle" class="tb">풋-</text>
+  <text x="116" y="150" text-anchor="middle" class="mut">접두사(앞)</text>
+  <rect x="172" y="102" width="62" height="30" rx="8" class="f1"/><text x="203" y="122" text-anchor="middle" class="tb">사과</text>
+  <text x="160" y="123" text-anchor="middle" class="tl">+</text>
+  <text x="250" y="123" text-anchor="middle" class="tl">=</text>
+  <text x="268" y="123" class="tb">풋사과</text>
+  <text x="10" y="184" class="tb">파생어</text>
+  <rect x="85" y="164" width="62" height="30" rx="8" class="f1"/><text x="116" y="184" text-anchor="middle" class="tb">지우-</text>
+  <rect x="172" y="164" width="62" height="30" rx="8" class="f2"/><text x="203" y="184" text-anchor="middle" class="tb">-개</text>
+  <text x="203" y="212" text-anchor="middle" class="mut">접미사(뒤)</text>
+  <text x="160" y="185" text-anchor="middle" class="tl">+</text>
+  <text x="250" y="185" text-anchor="middle" class="tl">=</text>
+  <text x="268" y="185" class="tb">지우개</text></svg>

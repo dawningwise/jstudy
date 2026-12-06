@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200" role="img" aria-label="문화의 넓은 의미(생활 양식 전체: 의식주, 언어, 풍습, 종교, 가치관, 예절) 안에 좁은 의미(교양·예술 활동)가 들어 있음">
+  <rect x="10" y="10" width="340" height="162" rx="14" class="f1"/>
+  <text x="180" y="34" text-anchor="middle" class="tb">넓은 의미: 생활 양식 전체</text>
+  <rect x="22" y="52" width="66" height="28" rx="14" class="f0"/>
+  <text x="55" y="70.5" text-anchor="middle">의식주</text>
+  <rect x="96" y="52" width="56" height="28" rx="14" class="f0"/>
+  <text x="124" y="70.5" text-anchor="middle">언어</text>
+  <rect x="22" y="90" width="56" height="28" rx="14" class="f0"/>
+  <text x="50" y="108.5" text-anchor="middle">풍습</text>
+  <rect x="86" y="90" width="56" height="28" rx="14" class="f0"/>
+  <text x="114" y="108.5" text-anchor="middle">종교</text>
+  <rect x="22" y="128" width="66" height="28" rx="14" class="f0"/>
+  <text x="55" y="146.5" text-anchor="middle">가치관</text>
+  <rect x="96" y="128" width="56" height="28" rx="14" class="f0"/>
+  <text x="124" y="146.5" text-anchor="middle">예절</text>
+  <rect x="176" y="52" width="160" height="106" rx="10" class="f2"/>
+  <text x="256" y="92.5" text-anchor="middle" class="tb">좁은 의미</text>
+  <text x="256" y="109.5" text-anchor="middle">교양·예술 활동</text>
+  <text x="256" y="126.5" text-anchor="middle" class="mut">예: 문화생활</text>
+  <text x="180" y="192" text-anchor="middle" class="tp">사회 교과의 문화 = 넓은 의미</text>
+</svg>

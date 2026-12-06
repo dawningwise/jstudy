@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 172" role="img" aria-label="숙제를 먼저 하고 TV를 나중에 봄: I did my homework before I watched TV = I watched TV after I did my homework">
+  <line x1="20" y1="84" x2="366" y2="84"/><polygon points="372.0,84.0 364.9,87.8 364.9,80.2" class="k-ink"/>
+  <text x="372" y="104" text-anchor="end" class="mut">시간</text>
+  <rect x="35" y="18" width="150" height="44" rx="8" class="f1"/><text x="110" y="36" text-anchor="middle" class="tb">① 숙제를 했다</text><text x="110" y="54" text-anchor="middle">did my homework</text>
+  <line x1="110" y1="62" x2="110" y2="78" class="thin"/>
+  <circle cx="110" cy="84" r="6" class="k-pen"/>
+  <rect x="205" y="18" width="150" height="44" rx="8" class="f3"/><text x="280" y="36" text-anchor="middle" class="tb">② TV를 봤다</text><text x="280" y="54" text-anchor="middle">watched TV</text>
+  <line x1="280" y1="62" x2="280" y2="78" class="thin"/>
+  <circle cx="280" cy="84" r="6" class="k-red"/>
+  <text x="110" y="104" text-anchor="middle" class="mut">먼저</text>
+  <text x="280" y="104" text-anchor="middle" class="mut">나중</text>
+  <text x="196" y="136" text-anchor="middle">I did my homework <tspan class="tp">before</tspan> I watched TV.</text>
+  <text x="196" y="160" text-anchor="middle">= I watched TV <tspan class="tr">after</tspan> I did my homework.</text></svg>

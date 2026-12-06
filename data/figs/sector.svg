@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="반지름 r, 중심각 x도, 호의 길이 l인 부채꼴">
+    <path d="M100 170 L175 40.1 A150 150 0 0 1 250 170 Z" class="f1"/>
+    <path d="M118 170 A18 18 0 0 0 109 154.4" fill="none" stroke="currentColor" stroke-width="1.5"/>
+    <text x="124" y="160">x°</text><text x="175" y="188" text-anchor="middle">r</text>
+    <text x="246" y="88">l</text><text x="178" y="140" text-anchor="middle">넓이 S</text></svg>

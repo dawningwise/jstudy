@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 226" role="img" aria-label="국가 권력을 입법권(국회), 행정권(정부), 사법권(법원)으로 나누고 서로 견제하여 균형을 이룸">
+  <rect x="125" y="10" width="110" height="50" rx="6" class="f1"/>
+  <text x="180" y="31" text-anchor="middle" class="tb">입법권</text>
+  <text x="180" y="48" text-anchor="middle">국회</text>
+  <rect x="14" y="166" width="110" height="50" rx="6" class="f1"/>
+  <text x="69" y="187" text-anchor="middle" class="tb">행정권</text>
+  <text x="69" y="204" text-anchor="middle">정부</text>
+  <rect x="236" y="166" width="110" height="50" rx="6" class="f1"/>
+  <text x="291" y="187" text-anchor="middle" class="tb">사법권</text>
+  <text x="291" y="204" text-anchor="middle">법원</text>
+  <line x1="141.944" y1="68.8955" x2="90.0562" y2="157.105"/>
+  <polygon points="86.0,164.0 86.7,154.0 94.4,158.5" class="k-ink"/>
+  <polygon points="146.0,62.0 145.3,72.0 137.6,67.5" class="k-ink"/>
+  <line x1="218.056" y1="68.8955" x2="269.944" y2="157.105"/>
+  <polygon points="274.0,164.0 265.6,158.5 273.3,154.0" class="k-ink"/>
+  <polygon points="214.0,62.0 222.4,67.5 214.7,72.0" class="k-ink"/>
+  <line x1="134" y1="191" x2="226" y2="191"/>
+  <polygon points="234.0,191.0 225.0,195.5 225.0,186.5" class="k-ink"/>
+  <polygon points="126.0,191.0 135.0,186.5 135.0,195.5" class="k-ink"/>
+  <text x="96" y="104" text-anchor="end" class="tb">견제</text>
+  <text x="264" y="104" class="tb">견제</text>
+  <text x="180" y="183" text-anchor="middle" class="tb">견제</text>
+  <text x="180" y="128" text-anchor="middle" class="tp">견제와 균형</text>
+</svg>

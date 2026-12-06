@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 196" role="img" aria-label="인권의 특징 (가) 태어날 때부터 가짐, (나) 모든 사람이 누림, (다) 함부로 빼앗을 수 없음, (라) 영원히 보장됨">
+  <circle cx="190" cy="98" r="34" class="f2"/>
+  <text x="190" y="103" text-anchor="middle" class="tl">인권</text>
+  <rect x="10" y="12" width="150" height="48" rx="6" class="f0"/>
+  <text x="85" y="32" text-anchor="middle" class="tb">(가)</text>
+  <text x="85" y="49" text-anchor="middle">태어날 때부터 가짐</text>
+  <rect x="220" y="12" width="150" height="48" rx="6" class="f0"/>
+  <text x="295" y="32" text-anchor="middle" class="tb">(나)</text>
+  <text x="295" y="49" text-anchor="middle">모든 사람이 누림</text>
+  <rect x="10" y="136" width="150" height="48" rx="6" class="f0"/>
+  <text x="85" y="156" text-anchor="middle" class="tb">(다)</text>
+  <text x="85" y="173" text-anchor="middle">함부로 빼앗을 수 없음</text>
+  <rect x="220" y="136" width="150" height="48" rx="6" class="f0"/>
+  <text x="295" y="156" text-anchor="middle" class="tb">(라)</text>
+  <text x="295" y="173" text-anchor="middle">영원히 보장됨</text>
+  <line x1="168.932" y1="71.314" x2="160" y2="60"/>
+  <line x1="211.068" y1="71.314" x2="220" y2="60"/>
+  <line x1="168.932" y1="124.686" x2="160" y2="136"/>
+  <line x1="211.068" y1="124.686" x2="220" y2="136"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 222" role="img" aria-label="'하늘이 맑다'를 형태소 4개(하늘, 이, 맑-, -다)와 단어 3개(하늘, 이, 맑다)로 나눈 그림. 맑-은 의존이면서 실질 형태소">
+  <text x="10" y="18" class="tb">하늘이 맑다 → 형태소 4개</text>
+  <rect x="95" y="28" width="70" height="36" rx="8" class="f1"/><text x="130" y="51" text-anchor="middle" class="tb">하늘</text>
+  <text x="130" y="88" text-anchor="middle" class="tp">자립</text>
+  <text x="130" y="110" text-anchor="middle" class="tp">실질</text>
+  <rect x="171" y="28" width="50" height="36" rx="8" class="f1"/><text x="196" y="51" text-anchor="middle" class="tb">이</text>
+  <text x="196" y="88" text-anchor="middle">의존</text>
+  <text x="196" y="110" text-anchor="middle">형식</text>
+  <rect x="227" y="28" width="60" height="36" rx="8" class="f3"/><text x="257" y="51" text-anchor="middle" class="tb">맑-</text>
+  <text x="257" y="88" text-anchor="middle">의존</text>
+  <text x="257" y="110" text-anchor="middle" class="tp">실질</text>
+  <rect x="293" y="28" width="60" height="36" rx="8" class="f1"/><text x="323" y="51" text-anchor="middle" class="tb">-다</text>
+  <text x="323" y="88" text-anchor="middle">의존</text>
+  <text x="323" y="110" text-anchor="middle">형식</text>
+  <text x="10" y="88" class="mut">자립/의존</text>
+  <text x="10" y="110" class="mut">실질/형식</text>
+  <line x1="10" y1="122" x2="360" y2="122" class="grid"/>
+  <path d="M95 132 V140 H165 V132" class="ln"/>
+  <text x="130" y="160" text-anchor="middle" class="tb">하늘</text>
+  <path d="M171 132 V140 H221 V132" class="ln"/>
+  <text x="196" y="160" text-anchor="middle" class="tb">이</text>
+  <path d="M227 132 V140 H353 V132" class="ln"/>
+  <text x="290" y="160" text-anchor="middle" class="tb">맑다</text>
+  <text x="10" y="160" class="mut">단어 3개</text>
+  <text x="10" y="192" class="tr">'맑-'은 의존 형태소이면서 실질 형태소</text>
+  <text x="10" y="212" class="mut">조사 '이'는 단어로 세고, 어미 '-다'는 앞말에 붙여 세요</text></svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 200" role="img" aria-label="영양소의 기능: 에너지(탄수화물 4, 단백질 4, 지방 9kcal), 몸 구성(단백질, 무기질), 기능 조절(무기질, 비타민, 물)">
+  <rect x="6" y="10" width="118" height="132" rx="8" class="f3"/>
+  <text x="65" y="34" text-anchor="middle" class="tb">에너지</text>
+  <line x1="16" y1="44" x2="114" y2="44" class="thin"/>
+  <text x="65" y="68" text-anchor="middle">탄수화물 4kcal</text>
+  <text x="65" y="92" text-anchor="middle">단백질 4kcal</text>
+  <text x="65" y="116" text-anchor="middle">지방 9kcal</text>
+  <rect x="130" y="10" width="118" height="132" rx="8" class="f1"/>
+  <text x="189" y="34" text-anchor="middle" class="tb">몸 구성</text>
+  <line x1="140" y1="44" x2="238" y2="44" class="thin"/>
+  <text x="189" y="68" text-anchor="middle">단백질</text>
+  <text x="189" y="92" text-anchor="middle">무기질</text>
+  <rect x="254" y="10" width="118" height="132" rx="8" class="f2"/>
+  <text x="313" y="34" text-anchor="middle" class="tb">기능 조절</text>
+  <line x1="264" y1="44" x2="362" y2="44" class="thin"/>
+  <text x="313" y="68" text-anchor="middle">무기질</text>
+  <text x="313" y="92" text-anchor="middle">비타민</text>
+  <text x="313" y="116" text-anchor="middle">물</text>
+  <text x="190" y="168" text-anchor="middle" class="mut">1g당 에너지: 지방 9 &gt; 탄수화물 = 단백질 4</text>
+  <text x="190" y="190" text-anchor="middle" class="tr">무기질·비타민은 에너지를 내지 않아요</text></svg>

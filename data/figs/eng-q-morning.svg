@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 114" role="img" aria-label="7시에 아침을 먹고(eat breakfast), 7시 20분에 이를 닦음(brush my teeth)">
+  <line x1="20" y1="84" x2="366" y2="84"/><polygon points="372.0,84.0 364.9,87.8 364.9,80.2" class="k-ink"/>
+  <text x="372" y="104" text-anchor="end" class="mut">시간</text>
+  <rect x="35" y="18" width="150" height="44" rx="8" class="f1"/><text x="110" y="36" text-anchor="middle" class="tb">아침 먹기</text><text x="110" y="54" text-anchor="middle">eat breakfast</text>
+  <line x1="110" y1="62" x2="110" y2="78" class="thin"/>
+  <circle cx="110" cy="84" r="6" class="k-pen"/>
+  <text x="110" y="104" text-anchor="middle" class="mut">7:00</text>
+  <rect x="205" y="18" width="150" height="44" rx="8" class="f3"/><text x="280" y="36" text-anchor="middle" class="tb">이 닦기</text><text x="280" y="54" text-anchor="middle">brush my teeth</text>
+  <line x1="280" y1="62" x2="280" y2="78" class="thin"/>
+  <circle cx="280" cy="84" r="6" class="k-red"/>
+  <text x="280" y="104" text-anchor="middle" class="mut">7:20</text></svg>

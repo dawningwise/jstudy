@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 138" role="img" aria-label="달의 위상 변화: 삭, 초승달(오른쪽이 가늘게 밝음), 상현달(오른쪽 반원), 보름달, 하현달(왼쪽 반원), 그믐달(왼쪽이 가늘게 밝음)">
+    <circle cx="34" cy="34" r="20" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/>
+    <text x="34" y="76" text-anchor="middle" class="tb">삭</text>
+    <text x="34" y="94" text-anchor="middle" class="mut">1일</text>
+    <circle cx="96" cy="34" r="20" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(96 34)" d="M0 -20 A20 20 0 0 1 0 20 A12.0 20 0 0 0 0 -20 Z" fill="#ffe15a"/>
+    <text x="96" y="76" text-anchor="middle" class="tb">초승달</text>
+    <text x="96" y="94" text-anchor="middle" class="mut">2~3일</text>
+    <circle cx="158" cy="34" r="20" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(158 34)" d="M0 -20 A20 20 0 0 1 0 20 Z" fill="#ffe15a"/>
+    <text x="158" y="76" text-anchor="middle" class="tb">상현달</text>
+    <text x="158" y="94" text-anchor="middle" class="mut">7~8일</text>
+    <circle cx="220" cy="34" r="20" fill="#ffe15a" stroke="var(--sub)" stroke-width="1.5"/>
+    <text x="220" y="76" text-anchor="middle" class="tb">망(보름달)</text>
+    <text x="220" y="94" text-anchor="middle" class="mut">15일</text>
+    <circle cx="282" cy="34" r="20" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(282 34)" d="M0 -20 A20 20 0 0 0 0 20 Z" fill="#ffe15a"/>
+    <text x="282" y="76" text-anchor="middle" class="tb">하현달</text>
+    <text x="282" y="94" text-anchor="middle" class="mut">22~23일</text>
+    <circle cx="344" cy="34" r="20" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(344 34)" d="M0 -20 A20 20 0 0 0 0 20 A12.0 20 0 0 1 0 -20 Z" fill="#ffe15a"/>
+    <text x="344" y="76" text-anchor="middle" class="tb">그믐달</text>
+    <text x="344" y="94" text-anchor="middle" class="mut">27~28일</text>
+    <line x1="20" y1="112" x2="353" y2="112" class="ln thin"/><polygon points="360,112 352,116 352,108" class="k-sub"/>
+    <text x="190" y="130" text-anchor="middle" class="mut">음력 날짜 (우리나라에서 본 모양)</text></svg>

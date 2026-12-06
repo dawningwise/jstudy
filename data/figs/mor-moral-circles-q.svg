@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 204" role="img" aria-label="도덕적 고려 대상의 범위를 나타낸 반원: 안쪽부터 (가) 사람, (나) 개·새 같은 동물, (다) 나무·풀 같은 식물, (라) 흙·물·공기">
+  <path d="M10 196 A190 190 0 0 1 390 196 Z" class="f4"/>
+  <path d="M55 196 A145 145 0 0 1 345 196 Z" class="f2"/>
+  <path d="M100 196 A100 100 0 0 1 300 196 Z" class="f0"/>
+  <path d="M145 196 A55 55 0 0 1 255 196 Z" class="f1"/>
+  <text x="200" y="160" text-anchor="middle" class="tl">(가)</text>
+  <text x="200" y="184" text-anchor="middle">사람</text>
+  <text x="200" y="118" text-anchor="middle" class="tl">(나)</text>
+  <text x="200" y="74" text-anchor="middle" class="tl">(다)</text>
+  <text x="200" y="32" text-anchor="middle" class="tl">(라)</text>
+  <text x="122" y="188" text-anchor="middle">개</text>
+  <text x="278" y="188" text-anchor="middle">새</text>
+  <text x="77" y="188" text-anchor="middle">나무</text>
+  <text x="322" y="188" text-anchor="middle">풀</text>
+  <text x="32" y="188" text-anchor="middle">흙·물</text>
+  <text x="368" y="188" text-anchor="middle">공기</text>
+</svg>

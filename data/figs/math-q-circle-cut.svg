@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 224" role="img" aria-label="반지름이 4 cm인 원에서 중심각이 90도인 부채꼴을 잘라 내고 남은 색칠한 부분">
+  <path d="M160 112 L160 22 A90 90 0 1 0 250 112 Z" class="f1"/>
+  <path d="M250 112 A90 90 0 0 0 160 22" class="ln thin dash"/>
+  <polyline points="170.5,112 170.5,101.5 160,101.5" class="ln"/>
+  <circle cx="160" cy="112" r="3" class="k-ink"/>
+  <text x="154" y="130" text-anchor="end" class="tb">O</text>
+  <text x="205" y="130" text-anchor="middle">4 cm</text>
+  <text x="220" y="40" class="mut">잘라 낸 부분</text>
+</svg>

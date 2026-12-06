@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 268" role="img" aria-label="태양의 구조: 표면인 광구에 흑점과 쌀알 무늬, 광구 바로 위 붉은 채층, 바깥의 코로나, 솟아오르는 홍염, 흑점 근처의 폭발 플레어">
+    <defs><radialGradient id="cor" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#ffd43b" stop-opacity="0.75"/><stop offset="1" stop-color="#ffd43b" stop-opacity="0"/></radialGradient></defs>
+    <circle cx="170" cy="135" r="120" fill="url(#cor)"/>
+    <circle cx="170" cy="135" r="86" fill="#f76707"/>
+    <circle cx="170" cy="135" r="80" fill="#ffb703"/>
+    <path d="M100.4 88 C68.9 66.8 116.5 25.3 133.2 59.5" fill="none" stroke="#e03131" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="138" cy="190" r="6" fill="#7a4a00"/>
+    <circle cx="150" cy="196" r="4" fill="#7a4a00"/>
+    <circle cx="200" cy="178" r="7" fill="#7a4a00"/>
+    <circle cx="212" cy="184" r="4" fill="#7a4a00"/>
+    <polygon points="222,159 219.6,164.8 213.4,165.2 218.2,169.2 216.7,175.3 222,172 227.3,175.3 225.8,169.2 230.6,165.2 224.4,164.8" fill="#fff3bf" stroke="#e8590c" stroke-width="1"/>
+    <circle cx="332" cy="214" r="28" fill="#f59f00"/>
+    <circle cx="318" cy="202" r="6.5" fill="#ffd8a8"/>
+    <circle cx="332" cy="198" r="6.5" fill="#ffd8a8"/>
+    <circle cx="346" cy="204" r="6.5" fill="#ffd8a8"/>
+    <circle cx="314" cy="216" r="6.5" fill="#ffd8a8"/>
+    <circle cx="328" cy="212" r="6.5" fill="#ffd8a8"/>
+    <circle cx="342" cy="218" r="6.5" fill="#ffd8a8"/>
+    <circle cx="352" cy="222" r="6.5" fill="#ffd8a8"/>
+    <circle cx="320" cy="228" r="6.5" fill="#ffd8a8"/>
+    <circle cx="334" cy="228" r="6.5" fill="#ffd8a8"/>
+    <circle cx="332" cy="214" r="28" fill="none" class="ln"/>
+    <line x1="193" y1="204" x2="304" y2="214" class="ln thin dash"/>
+    <circle cx="186" cy="204" r="7" fill="none" class="ln thin"/>
+    <text x="332" y="258" text-anchor="middle">쌀알 무늬(확대)</text>
+    <text x="42" y="40" text-anchor="end" class="tb">홍염</text>
+    <line x1="46" y1="36" x2="95.1" y2="51.8" class="ln thin"/>
+    <text x="42" y="104" text-anchor="end" class="tb">채층</text>
+    <line x1="46" y1="100" x2="92" y2="106.6" class="ln thin"/>
+    <text x="42" y="152" text-anchor="end" class="tb">광구</text>
+    <line x1="46" y1="148" x2="112" y2="140" class="ln thin"/>
+    <text x="42" y="218" text-anchor="end" class="tb">흑점</text>
+    <line x1="46" y1="214" x2="134" y2="192" class="ln thin"/>
+    <text x="304" y="40" class="tb">코로나</text>
+    <line x1="300" y1="36" x2="243.5" y2="61.5" class="ln thin"/>
+    <text x="304" y="132" class="tb">플레어</text>
+    <line x1="300" y1="128" x2="230" y2="164" class="ln thin"/></svg>

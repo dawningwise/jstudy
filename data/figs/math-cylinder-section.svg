@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 196" role="img" aria-label="원기둥을 회전축에 수직으로 자르면 단면은 원, 회전축을 포함하여 자르면 직사각형">
+  <text x="95" y="20" text-anchor="middle" class="tb">회전축에 수직으로</text>
+  <path d="M14 52 L14 150 A46 12 0 0 0 106 150 L106 52 A46 12 0 0 0 14 52 Z" class="f0"/>
+  <path d="M14 150 A46 12 0 0 1 106 150" class="ln thin dash"/>
+  <ellipse cx="60" cy="52" rx="46" ry="12" class="f0"/>
+  <ellipse cx="60" cy="95" rx="46" ry="12" class="f2"/>
+  <line x1="112" y1="95" x2="119.6" y2="95" class="ln"/><polygon points="126,95 118,98.6 118,91.4" class="k-ink"/>
+  <circle cx="152" cy="95" r="22" class="f2"/>
+  <text x="152" y="139" text-anchor="middle" class="tp">원</text>
+  <line x1="60" y1="38" x2="60" y2="168" class="thin dash"/>
+  <text x="285" y="20" text-anchor="middle" class="tb">회전축을 포함하여</text>
+  <path d="M204 52 L204 150 A46 12 0 0 0 296 150 L296 52 A46 12 0 0 0 204 52 Z" class="f0"/>
+  <path d="M204 150 A46 12 0 0 1 296 150" class="ln thin dash"/>
+  <ellipse cx="250" cy="52" rx="46" ry="12" class="f0"/>
+  <rect x="204" y="52" width="92" height="98" class="f3"/>
+  <line x1="302" y1="98" x2="307.6" y2="98" class="ln"/><polygon points="314,98 306,101.6 306,94.4" class="k-ink"/>
+  <rect x="324" y="72" width="36" height="54" class="f3"/>
+  <text x="342" y="148" text-anchor="middle" class="tp">직사각형</text>
+  <line x1="250" y1="38" x2="250" y2="168" class="thin dash"/>
+  <text x="190" y="184" text-anchor="middle" class="mut">축을 포함한 단면은 회전축에 대하여 선대칭</text>
+</svg>

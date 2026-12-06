@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 182" role="img" aria-label="태양광은 태양 전지가 빛을 바로 전기로 바꾸고, 태양열은 집열판으로 열을 모아 온수와 난방에 이용">
+  <text x="10" y="51" class="tl">태양광</text>
+  <text x="10" y="141" class="tl">태양열</text>
+  <line x1="10" y1="92" x2="370" y2="92" class="grid"/>
+  <circle cx="92" cy="45" r="13" class="f2"/>
+  <line x1="109" y1="45" x2="115" y2="45"/>
+  <line x1="104" y1="57" x2="108.3" y2="61.3"/>
+  <line x1="92" y1="62" x2="92" y2="68"/>
+  <line x1="80" y1="57" x2="75.7" y2="61.3"/>
+  <line x1="75" y1="45" x2="69" y2="45"/>
+  <line x1="80" y1="33" x2="75.7" y2="28.7"/>
+  <line x1="92" y1="28" x2="92" y2="22"/>
+  <line x1="104" y1="33" x2="108.3" y2="28.7"/>
+  <circle cx="92" cy="135" r="13" class="f2"/>
+  <line x1="109" y1="135" x2="115" y2="135"/>
+  <line x1="104" y1="147" x2="108.3" y2="151.3"/>
+  <line x1="92" y1="152" x2="92" y2="158"/>
+  <line x1="80" y1="147" x2="75.7" y2="151.3"/>
+  <line x1="75" y1="135" x2="69" y2="135"/>
+  <line x1="80" y1="123" x2="75.7" y2="118.7"/>
+  <line x1="92" y1="118" x2="92" y2="112"/>
+  <line x1="104" y1="123" x2="108.3" y2="118.7"/>
+  <line x1="120" y1="45" x2="142" y2="45"/><polygon points="148.0,45.0 140.9,48.8 140.9,41.2" class="k-ink"/>
+  <rect x="150" y="25" width="80" height="40" rx="3" class="f1"/>
+  <line x1="170" y1="25" x2="170" y2="65" class="thin"/>
+  <line x1="190" y1="25" x2="190" y2="65" class="thin"/>
+  <line x1="210" y1="25" x2="210" y2="65" class="thin"/>
+  <line x1="150" y1="45" x2="230" y2="45" class="thin"/>
+  <text x="190" y="82" text-anchor="middle" class="mut">태양 전지</text>
+  <line x1="234" y1="45" x2="256" y2="45"/><polygon points="262.0,45.0 254.9,48.8 254.9,41.2" class="k-ink"/>
+  <rect x="266" y="25" width="96" height="40" rx="8" class="f3"/><text x="314" y="50" text-anchor="middle" class="tb">빛 → 전기</text>
+  <line x1="120" y1="135" x2="142" y2="135"/><polygon points="148.0,135.0 140.9,138.8 140.9,131.2" class="k-ink"/>
+  <rect x="150" y="115" width="80" height="40" rx="3" class="f2"/>
+  <path d="M158 123 H222 V131 H158 V139 H222 V147 H158" class="s-red"/>
+  <text x="190" y="172" text-anchor="middle" class="mut">집열판</text>
+  <line x1="234" y1="135" x2="256" y2="135"/><polygon points="262.0,135.0 254.9,138.8 254.9,131.2" class="k-ink"/>
+  <rect x="266" y="115" width="96" height="40" rx="8" class="f0"/><text x="314" y="140" text-anchor="middle" class="tb">열 → 온수·난방</text></svg>

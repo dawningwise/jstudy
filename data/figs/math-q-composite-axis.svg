@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 196" role="img" aria-label="직사각형 위에 직각삼각형을 붙인 모양의 평면도형과 회전축 l">
+  <line x1="130" y1="14" x2="130" y2="186" class="thin dash"/>
+  <polygon points="130,28 130,168 200,168 200,98" class="f1"/>
+  <line x1="130" y1="98" x2="200" y2="98" class="thin dash"/>
+  <polyline points="140,168 140,158 130,158" class="ln thin"/>
+  <polyline points="190,168 190,158 200,158" class="ln thin"/>
+  <text x="122" y="26" text-anchor="end" class="tb">l</text>
+</svg>

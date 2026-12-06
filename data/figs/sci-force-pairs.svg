@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 200" role="img" aria-label="평형을 이루는 두 힘: 책상 위의 책은 중력과 책상이 떠받치는 힘, 물에 뜬 배는 중력과 부력, 일정한 속력으로 내려오는 낙하산은 중력과 공기 저항">
+    <line x1="124" y1="10" x2="124" y2="196" class="grid"/>
+    <line x1="248" y1="10" x2="248" y2="196" class="grid"/>
+    <rect x="12" y="124" width="100" height="9" class="f4"/>
+    <line x1="20" y1="133" x2="20" y2="172"/><line x1="104" y1="133" x2="104" y2="172"/>
+    <rect x="40" y="108" width="44" height="16" class="f2"/>
+    <line x1="62" y1="116" x2="62" y2="77" class="s-pen"/><polygon points="62,70 66,78 58,78" class="k-pen"/>
+    <text x="62" y="60" text-anchor="middle" class="tp">떠받치는 힘</text>
+    <line x1="62" y1="116" x2="62" y2="155" class="s-red"/><polygon points="62,162 58,154 66,154" class="k-red"/>
+    <text x="70" y="158" class="tr">중력</text>
+    <text x="62" y="190" text-anchor="middle" class="mut">책상 위의 책</text>
+    <rect x="130" y="120" width="112" height="52" class="f1"/>
+    <path d="M160 106 L214 106 L204 128 L170 128 Z" class="f2"/>
+    <line x1="187" y1="117" x2="187" y2="78" class="s-pen"/><polygon points="187,71 191,79 183,79" class="k-pen"/>
+    <text x="187" y="60" text-anchor="middle" class="tp">부력</text>
+    <line x1="187" y1="117" x2="187" y2="156" class="s-red"/><polygon points="187,163 183,155 191,155" class="k-red"/>
+    <text x="195" y="158" class="tr">중력</text>
+    <text x="186" y="190" text-anchor="middle" class="mut">물에 뜬 배</text>
+    <path d="M282 96 A28 24 0 0 1 338 96 Z" class="f3"/>
+    <path d="M282 96 L306 128 M338 96 L314 128" class="ln thin"/>
+    <rect x="304" y="126" width="12" height="16" rx="3" class="f2"/>
+    <line x1="310" y1="72" x2="310" y2="43" class="s-pen"/><polygon points="310,36 314,44 306,44" class="k-pen"/>
+    <text x="318" y="50" class="tp">공기 저항</text>
+    <line x1="310" y1="134" x2="310" y2="163" class="s-red"/><polygon points="310,170 306,162 314,162" class="k-red"/>
+    <text x="318" y="164" class="tr">중력</text>
+    <text x="310" y="190" text-anchor="middle" class="mut">낙하산(속력 일정)</text></svg>

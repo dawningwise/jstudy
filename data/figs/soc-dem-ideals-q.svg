@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 186" role="img" aria-label="민주주의 이념의 관계: 자유와 평등이 근본 이념 (가)를 실현하기 위한 이념임">
+  <rect x="110" y="12" width="180" height="54" rx="10" class="f2"/>
+  <text x="200" y="35" text-anchor="middle" class="tl">(가)</text>
+  <text x="200" y="52" text-anchor="middle" class="mut">근본 이념</text>
+  <rect x="36" y="122" width="132" height="52" rx="6" class="f1"/>
+  <text x="102" y="144" text-anchor="middle" class="tb">자유</text>
+  <text x="102" y="161" text-anchor="middle">간섭받지 않음</text>
+  <rect x="232" y="122" width="132" height="52" rx="6" class="f1"/>
+  <text x="298" y="144" text-anchor="middle" class="tb">평등</text>
+  <text x="298" y="161" text-anchor="middle">차별받지 않음</text>
+  <line x1="102" y1="120" x2="144.46" y2="75.7711" class="s-pen"/>
+  <polygon points="150.0,70.0 147.0,79.6 140.5,73.4" class="k-pen"/>
+  <line x1="298" y1="120" x2="255.54" y2="75.7711" class="s-pen"/>
+  <polygon points="250.0,70.0 259.5,73.4 253.0,79.6" class="k-pen"/>
+  <text x="200" y="100" text-anchor="middle" class="mut">실현하기 위한 이념</text>
+</svg>

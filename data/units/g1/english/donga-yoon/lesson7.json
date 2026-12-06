@@ -1,0 +1,850 @@
+{
+  "id": "g1-eng-donga-yoon-l7",
+  "summary": "Lesson 7의 핵심은 **목적을 나타내는 to부정사(~하기 위해)**, **접속사 when·before·after**, 그리고 **관심·장래 희망** 묻고 답하기예요. Reading 본문은 교과서와 학습지로 꼭 따로 복습하세요.",
+  "cards": [
+    {
+      "title": "Lesson 7 한눈에 보기",
+      "map": {
+        "label": "Lesson 7 개요",
+        "leaves": [
+          "Find Your Dream",
+          "Reading: Let's Make a Movie!",
+          "교과서 108~123쪽"
+        ]
+      },
+      "table": {
+        "head": [
+          "구분",
+          "내용"
+        ],
+        "rows": [
+          [
+            "주제",
+            "관심·적성에 맞는 진로 탐색"
+          ],
+          [
+            "Reading",
+            "Let's Make a Movie!"
+          ],
+          [
+            "문법 1",
+            "to부정사 (목적: ~하기 위해)"
+          ],
+          [
+            "문법 2",
+            "접속사 when (+ before, after)"
+          ],
+          [
+            "의사소통",
+            "관심 묻고 답하기, 장래 희망 묻고 답하기"
+          ]
+        ]
+      }
+    },
+    {
+      "title": "to부정사: 목적 (~하기 위해)",
+      "map": {
+        "label": "목적의 to부정사",
+        "leaves": [
+          "문장 뒤에 **to + 동사원형** = ~하기 위해",
+          "= in order to",
+          "Why? 질문의 답으로 자주 쓰임"
+        ]
+      },
+      "body": [
+        "문장이 끝난 뒤에 붙는 **to + 동사원형**이 '~하기 위해'라는 **목적**을 나타내요.",
+        "I went to the library **to borrow** a book. (나는 책을 빌리기 위해 도서관에 갔다.)",
+        "She practices every day **to win** the contest. (그녀는 대회에서 이기기 위해 매일 연습한다.)",
+        "We got up early **to see** the sunrise. (우리는 해돋이를 보기 위해 일찍 일어났다.)",
+        "같은 뜻으로 **in order to**를 쓸 수도 있어요.",
+        "A: Why did you go to the market? B: (I went there) **To buy** some fruit."
+      ],
+      "figure": "eng-to-purpose"
+    },
+    {
+      "title": "Lesson 6 to부정사와 구별하기",
+      "map": {
+        "label": "to부정사 구별",
+        "leaves": [
+          "want to ~ = ~하는 것을 (목적어)",
+          "문장 뒤 to ~ = ~하기 위해 (목적)",
+          "해석해서 구별"
+        ]
+      },
+      "body": [
+        "to부정사는 쓰임에 따라 해석이 달라요. 시험에서 '쓰임이 다른 하나'를 고르는 문제가 자주 나와요."
+      ],
+      "table": {
+        "head": [
+          "쓰임",
+          "해석",
+          "예문"
+        ],
+        "rows": [
+          [
+            "동사의 목적어 (L6)",
+            "~하는 것을, ~하기를",
+            "I want to be a singer."
+          ],
+          [
+            "목적 (L7)",
+            "~하기 위해",
+            "I sing every day to be a singer."
+          ]
+        ]
+      },
+      "after": [
+        "구별법: to부정사를 빼도 문장이 완성되면 **목적**이에요. (I sing every day. ← 완성) / I want. ← 미완성이라 **목적어** 쓰임"
+      ],
+      "figure": "eng-to-uses"
+    },
+    {
+      "title": "접속사 when (~할 때)",
+      "map": {
+        "label": "접속사 when",
+        "leaves": [
+          "when + 주어 + 동사 = ~할 때",
+          "앞에 오면 쉼표(,)",
+          "의문사 when(언제)과 구분"
+        ]
+      },
+      "body": [
+        "접속사 when은 '**~할 때**'라는 뜻으로, 뒤에 '주어 + 동사'가 와요.",
+        "**When I was young**, I wanted to be a pilot. (나는 어렸을 때 조종사가 되고 싶었다.)",
+        "I feel happy **when I listen to music**. (나는 음악을 들을 때 행복하다.)",
+        "when절이 문장 **앞**에 오면 보통 쉼표(,)를 써요. 뒤에 오면 쉼표 없이 써요.",
+        "구분하기: **When** is your birthday? → '언제'라는 뜻의 **의문사**예요."
+      ],
+      "figure": "eng-when-clause"
+    },
+    {
+      "title": "접속사 before, after",
+      "map": {
+        "label": "before·after",
+        "leaves": [
+          "before + 주어 + 동사 = ~하기 전에",
+          "after + 주어 + 동사 = ~한 후에",
+          "일의 순서를 잘 따지기"
+        ]
+      },
+      "body": [
+        "**before**: ~하기 전에 / **after**: ~한 후에",
+        "I wash my hands **before I eat** lunch. (나는 점심을 먹기 전에 손을 씻는다.)",
+        "**After I finished** my homework, I watched TV. (나는 숙제를 끝낸 후에 TV를 봤다.)",
+        "두 일의 순서를 바꿔 같은 뜻으로 쓸 수 있어요.",
+        "I did my homework **before** I played games. = I played games **after** I did my homework."
+      ],
+      "figure": "eng-before-after"
+    },
+    {
+      "title": "관심 묻고 답하기",
+      "map": {
+        "label": "관심 묻기",
+        "leaves": [
+          "What are you interested in?",
+          "I'm interested in + 명사/-ing",
+          "in 뒤 동사는 **-ing**"
+        ]
+      },
+      "body": [
+        "A: **What are you interested in?** (너는 무엇에 관심이 있니?)",
+        "B: **I'm interested in** science. / I'm interested in **drawing**.",
+        "in은 전치사라서 뒤에 동사가 오면 **-ing** 형태로 써요. (interested in cook ✗ → interested in cooking ○)",
+        "비슷한 표현: Are you interested in sports? / I'm into music."
+      ]
+    },
+    {
+      "title": "장래 희망 묻고 답하기",
+      "map": {
+        "label": "장래 희망",
+        "leaves": [
+          "What do you want to be in the future?",
+          "I want to be a(n) + 직업",
+          "What's your dream?"
+        ]
+      },
+      "body": [
+        "A: **What do you want to be in the future?** (너는 장래에 무엇이 되고 싶니?)",
+        "B: **I want to be** a movie director. (나는 영화감독이 되고 싶어.)",
+        "다른 표현: What's your dream job? / My dream is to be a(n) ~.",
+        "직업 앞에는 a 또는 an을 써요. (a chef, an actor, an engineer)"
+      ]
+    },
+    {
+      "title": "직업 관련 표현",
+      "map": {
+        "label": "직업 표현",
+        "leaves": [
+          "director 감독, actor 배우",
+          "designer, chef, vet",
+          "engineer, scientist"
+        ]
+      },
+      "body": [
+        "Lesson 7 주제와 관련된 직업 표현이에요. 교과서 단어장도 꼭 함께 보세요."
+      ],
+      "table": {
+        "head": [
+          "영어",
+          "뜻"
+        ],
+        "rows": [
+          [
+            "director",
+            "감독"
+          ],
+          [
+            "actor",
+            "배우"
+          ],
+          [
+            "writer",
+            "작가"
+          ],
+          [
+            "designer",
+            "디자이너"
+          ],
+          [
+            "chef",
+            "요리사"
+          ],
+          [
+            "vet",
+            "수의사"
+          ],
+          [
+            "engineer",
+            "기술자, 공학자"
+          ],
+          [
+            "scientist",
+            "과학자"
+          ],
+          [
+            "photographer",
+            "사진작가"
+          ],
+          [
+            "firefighter",
+            "소방관"
+          ]
+        ]
+      }
+    },
+    {
+      "kind": "warn",
+      "title": "자주 틀리는 부분",
+      "map": {
+        "label": "주의",
+        "leaves": [
+          "want to be ≠ 목적 (목적어 쓰임)",
+          "When is ~? = 의문사",
+          "interested **in** + -ing"
+        ]
+      },
+      "body": [
+        "I want **to be** a chef.의 to be는 목적이 아니라 want의 **목적어**예요.",
+        "**When** is the test?의 when은 '언제'라는 의문사, 접속사 when은 '~할 때'예요.",
+        "interested 뒤 전치사는 **in**, in 뒤 동사는 **-ing**: interested in cooking",
+        "interesting(재미있는)과 interested(관심 있는)를 헷갈리지 마세요."
+      ]
+    }
+  ],
+  "questions": [
+    {
+      "id": "q1",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nShe went to the market ______ some fruit.",
+      "choices": [
+        "buy",
+        "buying",
+        "to buy",
+        "bought",
+        "buys"
+      ],
+      "answer": 3,
+      "explain": "'과일을 사기 위해'라는 목적을 나타내므로 to buy"
+    },
+    {
+      "id": "q2",
+      "type": "choice",
+      "q": "[ ] 안 to부정사의 쓰임이 나머지 넷과 다른 것은?",
+      "choices": [
+        "I went to the park [to walk] my dog.",
+        "He studies hard [to pass] the test.",
+        "She wants [to be] a singer.",
+        "We got up early [to see] the sunrise.",
+        "They saved money [to buy] a gift."
+      ],
+      "answer": 3,
+      "explain": "She wants [to be] a singer.의 to be는 want의 목적어(~하기를), 나머지는 모두 목적(~하기 위해)을 나타내요.",
+      "explainFigure": "eng-to-uses"
+    },
+    {
+      "id": "q3",
+      "type": "choice",
+      "q": "우리말을 영어로 바르게 옮긴 것은?\n나는 사진을 찍기 위해 카메라를 샀다.",
+      "choices": [
+        "I bought a camera take pictures.",
+        "I bought a camera to take pictures.",
+        "I bought a camera taking pictures.",
+        "I bought a camera to taking pictures.",
+        "I bought a camera for take pictures."
+      ],
+      "answer": 2,
+      "explain": "목적은 to + 동사원형: to take pictures"
+    },
+    {
+      "id": "q4",
+      "type": "short",
+      "q": "우리말에 맞게 빈칸에 알맞은 한 단어를 쓰세요.\n그는 꿈을 이루기 위해 매일 연습한다.\nHe practices every day ______ achieve his dream.",
+      "answer": [
+        "to"
+      ],
+      "explain": "목적의 to부정사: to achieve"
+    },
+    {
+      "id": "q5",
+      "type": "ox",
+      "q": "I want to be a chef.에서 to be는 '~하기 위해'라는 목적을 나타낸다.",
+      "answer": "X",
+      "explain": "want의 목적어(~가 되기를)예요. 목적의 to부정사가 아니에요."
+    },
+    {
+      "id": "q6",
+      "type": "choice",
+      "q": "when의 쓰임이 나머지 넷과 다른 것은?",
+      "choices": [
+        "When I was a child, I liked robots.",
+        "I feel happy when I listen to music.",
+        "When is your birthday?",
+        "Call me when you get home.",
+        "He was surprised when he saw the news."
+      ],
+      "answer": 3,
+      "explain": "When is your birthday?의 When은 '언제'라는 의문사, 나머지는 '~할 때'라는 접속사예요."
+    },
+    {
+      "id": "q7",
+      "type": "choice",
+      "q": "두 빈칸에 공통으로 알맞은 것은? (대소문자 무시)\n• ______ I was ten, I moved to Incheon.\n• I'm happy ______ my friends visit me.",
+      "choices": [
+        "because",
+        "when",
+        "but",
+        "so",
+        "that"
+      ],
+      "answer": 2,
+      "explain": "'~했을 때', '~할 때'라는 뜻의 접속사 when"
+    },
+    {
+      "id": "q8",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nI wash my hands ______ I eat lunch. (점심을 먹기 전에)",
+      "choices": [
+        "after",
+        "before",
+        "when",
+        "but",
+        "so"
+      ],
+      "answer": 2,
+      "explain": "before + 주어 + 동사: ~하기 전에"
+    },
+    {
+      "id": "q9",
+      "type": "choice",
+      "q": "두 문장이 같은 뜻이 되도록 빈칸에 알맞은 것은?\nI finished my homework. Then I watched TV.\n= ______ I finished my homework, I watched TV.",
+      "choices": [
+        "Before",
+        "After",
+        "Because",
+        "If",
+        "But"
+      ],
+      "answer": 2,
+      "explain": "숙제를 끝낸 '후에' TV를 봤으므로 After"
+    },
+    {
+      "id": "q10",
+      "type": "choice",
+      "q": "대화의 빈칸에 알맞은 것은?\nA: What are you interested in?\nB: ______",
+      "choices": [
+        "I'm interested in drawing.",
+        "I want to be a doctor.",
+        "I'm fine, thank you.",
+        "Yes, I am.",
+        "I went to the museum."
+      ],
+      "answer": 1,
+      "explain": "관심을 묻는 말에는 I'm interested in ~.으로 답해요."
+    },
+    {
+      "id": "q11",
+      "type": "choice",
+      "q": "대화의 빈칸에 알맞은 것은?\nA: ______\nB: I want to be a movie director.",
+      "choices": [
+        "What are you doing now?",
+        "What do you want to be in the future?",
+        "What did you do yesterday?",
+        "Where do you want to go?",
+        "How do you go to school?"
+      ],
+      "answer": 2,
+      "explain": "장래 희망을 묻는 표현: What do you want to be in the future?"
+    },
+    {
+      "id": "q12",
+      "type": "short",
+      "q": "빈칸에 알맞은 한 단어를 쓰세요.\nI'm interested ______ science.",
+      "answer": [
+        "in"
+      ],
+      "explain": "be interested in: ~에 관심이 있다"
+    },
+    {
+      "id": "q13",
+      "type": "choice",
+      "q": "어법상 옳은 문장은?",
+      "choices": [
+        "I'm interested in cook.",
+        "I'm interested in cooking.",
+        "I'm interesting in cooking.",
+        "I interested in cooking.",
+        "I'm interested on cooking."
+      ],
+      "answer": 2,
+      "explain": "be동사 + interested + in + 동사-ing"
+    },
+    {
+      "id": "q14",
+      "type": "choice",
+      "q": "다음 설명에 해당하는 직업은?\na person who makes movies and tells actors what to do",
+      "choices": [
+        "actor",
+        "director",
+        "writer",
+        "designer",
+        "chef"
+      ],
+      "answer": 2,
+      "explain": "영화를 만들고 배우에게 무엇을 할지 알려 주는 사람은 director(감독)예요."
+    },
+    {
+      "id": "q15",
+      "type": "ox",
+      "q": "When I get home, I'll call you.처럼 when절이 문장 앞에 오면 보통 쉼표를 쓴다.",
+      "answer": "O",
+      "explain": "when절이 앞에 오면 쉼표(,)를 쓰고, 뒤에 오면 쉼표 없이 써요."
+    },
+    {
+      "id": "q16",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nI got up early ______ the sunrise.",
+      "choices": [
+        "see",
+        "to see",
+        "seeing",
+        "saw",
+        "to seeing"
+      ],
+      "answer": 2,
+      "explain": "'해돋이를 보기 위해'라는 목적은 to + 동사원형으로 나타내요."
+    },
+    {
+      "id": "q17",
+      "type": "choice",
+      "q": "to부정사가 '~하기 위해'라는 목적의 뜻으로 쓰인 문장은?",
+      "choices": [
+        "I want to be a doctor.",
+        "She hopes to visit Paris.",
+        "He went to the store to buy milk.",
+        "We plan to meet at six.",
+        "They decided to stay home."
+      ],
+      "answer": 3,
+      "explain": "to buy milk는 가게에 간 목적이에요. 나머지는 동사의 목적어(~하는 것을)로 쓰였어요."
+    },
+    {
+      "id": "q18",
+      "type": "choice",
+      "q": "대화의 빈칸에 알맞은 것은?\nA: Why did you go to the library?\nB: ______",
+      "choices": [
+        "To borrow some books.",
+        "Because borrow some books.",
+        "For borrow some books.",
+        "To borrowing some books.",
+        "Borrow some books yesterday."
+      ],
+      "answer": 1,
+      "explain": "이유를 묻는 Why에 목적을 나타내는 To + 동사원형으로 답할 수 있어요."
+    },
+    {
+      "id": "q19",
+      "type": "choice",
+      "q": "when이 '~할 때'라는 뜻의 접속사로 쓰인 문장은?",
+      "choices": [
+        "When is your birthday?",
+        "When did you arrive?",
+        "I was happy when I saw her.",
+        "When does the movie start?",
+        "When can we meet?"
+      ],
+      "answer": 3,
+      "explain": "when 뒤에 주어 + 동사가 와서 '~할 때'를 뜻해요. 나머지는 '언제'라는 의문사예요."
+    },
+    {
+      "id": "q20",
+      "type": "choice",
+      "q": "우리말을 영어로 바르게 옮긴 것은?\n나는 저녁을 먹은 후에 산책을 했다.",
+      "choices": [
+        "I took a walk before I ate dinner.",
+        "I took a walk after I ate dinner.",
+        "I ate dinner after I took a walk.",
+        "I took a walk when I ate dinner.",
+        "After I took a walk, I ate dinner."
+      ],
+      "answer": 2,
+      "explain": "'~한 후에'는 after예요. 저녁을 먹은 것이 먼저, 산책이 나중이에요."
+    },
+    {
+      "id": "q21",
+      "type": "choice",
+      "q": "두 문장이 같은 뜻이 되도록 빈칸에 알맞은 것은?\nI brush my teeth after I eat breakfast.\n= I eat breakfast ______ I brush my teeth.",
+      "choices": [
+        "after",
+        "before",
+        "when",
+        "because",
+        "so"
+      ],
+      "answer": 2,
+      "explain": "아침을 먹고 → 이를 닦아요. 순서를 바꾸면 '이를 닦기 전에 아침을 먹는다'가 되므로 before예요."
+    },
+    {
+      "id": "q22",
+      "type": "ox",
+      "q": "I'm interested in cook.은 어법상 옳은 문장이다.",
+      "answer": "X",
+      "explain": "in은 전치사라서 뒤에 동사가 오면 -ing 형태로 써요. I'm interested in cooking."
+    },
+    {
+      "id": "q23",
+      "type": "choice",
+      "q": "빈칸에 들어갈 말을 순서대로 바르게 짝 지은 것은?\n• I'm ______ in music.\n• The movie was very ______.",
+      "choices": [
+        "interested - interesting",
+        "interesting - interested",
+        "interested - interested",
+        "interesting - interesting",
+        "interest - interesting"
+      ],
+      "answer": 1,
+      "explain": "사람이 관심 있을 때는 interested, 무언가가 재미있을 때는 interesting이에요."
+    },
+    {
+      "id": "q24",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nHe wants to be ______ engineer.",
+      "choices": [
+        "a",
+        "an",
+        "the",
+        "to",
+        "any"
+      ],
+      "answer": 2,
+      "explain": "engineer는 모음 소리로 시작하므로 an을 써요."
+    },
+    {
+      "id": "q25",
+      "type": "choice",
+      "q": "'vet'의 뜻으로 알맞은 것은?",
+      "choices": [
+        "요리사",
+        "수의사",
+        "감독",
+        "작가",
+        "기술자"
+      ],
+      "answer": 2,
+      "explain": "vet은 동물을 치료하는 수의사예요."
+    },
+    {
+      "id": "q26",
+      "type": "choice",
+      "q": "대화의 빈칸에 알맞은 것은?\nA: What's your dream job?\nB: ______",
+      "choices": [
+        "I want to be a writer.",
+        "Yes, I do.",
+        "I'm interested in.",
+        "It's a dream.",
+        "No, thanks."
+      ],
+      "answer": 1,
+      "explain": "장래 희망을 물으면 I want to be a(n) ~.으로 답해요."
+    },
+    {
+      "id": "q27",
+      "type": "ox",
+      "q": "My dream is to be a designer.는 장래 희망을 말하는 표현이다.",
+      "answer": "O",
+      "explain": "My dream is to be a(n) ~.은 '내 꿈은 ~가 되는 것이다'라는 뜻이에요."
+    },
+    {
+      "id": "q28",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nHe saved money ______ a new bike.",
+      "choices": [
+        "buying",
+        "buys",
+        "to buy",
+        "buy",
+        "bought"
+      ],
+      "answer": 3,
+      "explain": "'새 자전거를 사기 위해'라는 목적은 to + 동사원형이에요."
+    },
+    {
+      "id": "q29",
+      "type": "choice",
+      "q": "우리말을 영어로 바르게 옮긴 것은?\n그녀는 영어를 배우기 위해 캐나다에 갔다.",
+      "choices": [
+        "She went to Canada to learn English.",
+        "She learned English to went to Canada.",
+        "She went to Canada for learn English.",
+        "She went to Canada learning English.",
+        "She went to Canada learn English."
+      ],
+      "answer": 1,
+      "explain": "목적을 나타내는 to + 동사원형을 문장 뒤에 써요."
+    },
+    {
+      "id": "q30",
+      "type": "choice",
+      "q": "두 문장이 같은 뜻이 되도록 빈칸에 알맞은 것은?\nI study hard in order to pass the exam.\n= I study hard ______ pass the exam.",
+      "choices": [
+        "and",
+        "for",
+        "to",
+        "so",
+        "because"
+      ],
+      "answer": 3,
+      "explain": "in order to = to (~하기 위해)"
+    },
+    {
+      "id": "q31",
+      "type": "choice",
+      "q": "대화의 빈칸에 알맞은 것은?\nA: Why are you saving money?\nB: ______",
+      "choices": [
+        "I'm interested in money.",
+        "For buying to a gift.",
+        "Yes, I am.",
+        "To buy a gift for my mom.",
+        "Because buy a gift."
+      ],
+      "answer": 4,
+      "explain": "Why에 대해 목적을 나타내는 To + 동사원형으로 답할 수 있어요."
+    },
+    {
+      "id": "q32",
+      "type": "choice",
+      "q": "밑줄 친 to부정사의 쓰임이 I want [to be] a vet.와 같은 것은?",
+      "choices": [
+        "I got up early [to catch] the bus.",
+        "We ran [to see] the parade.",
+        "She hopes [to travel] abroad.",
+        "They study [to pass] the test.",
+        "He went out [to buy] bread."
+      ],
+      "answer": 3,
+      "explain": "want, hope 뒤의 to부정사는 목적어(~하기를)예요. 나머지는 목적(~하기 위해)이에요."
+    },
+    {
+      "id": "q33",
+      "type": "choice",
+      "q": "우리말을 영어로 바르게 옮긴 것은?\n나는 피곤할 때 음악을 듣는다.",
+      "choices": [
+        "I listen to music before I am tired.",
+        "When I listen to music I am tired.",
+        "I listen to music when am I tired.",
+        "I listen to music when I am tired.",
+        "I am tired when listen to music."
+      ],
+      "answer": 4,
+      "explain": "when + 주어 + 동사 = ~할 때"
+    },
+    {
+      "id": "q34",
+      "type": "choice",
+      "q": "문장 부호까지 바르게 쓴 문장은?",
+      "choices": [
+        "When I got home, I took a shower.",
+        "When, I got home I took a shower.",
+        "When I got, home I took a shower.",
+        "When I got home I, took a shower.",
+        "I took a shower, when I got home."
+      ],
+      "answer": 1,
+      "explain": "when절이 문장 앞에 오면 when절이 끝난 곳에 쉼표를 써요."
+    },
+    {
+      "id": "q35",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nWash your hands ______ you eat. (먹기 전에)",
+      "choices": [
+        "before",
+        "when",
+        "after",
+        "so",
+        "because"
+      ],
+      "answer": 1,
+      "explain": "'~하기 전에'는 before예요."
+    },
+    {
+      "id": "q36",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\n______ I finished dinner, I walked my dog. (저녁을 먹은 후에)",
+      "choices": [
+        "So",
+        "After",
+        "Because",
+        "Before",
+        "Why"
+      ],
+      "answer": 2,
+      "explain": "'~한 후에'는 after예요."
+    },
+    {
+      "id": "q37",
+      "type": "choice",
+      "q": "다음 문장과 뜻이 같은 것은?\nI did my homework before I watched TV.",
+      "choices": [
+        "I watched TV before I did my homework.",
+        "I did my homework after I watched TV.",
+        "I did my homework when I watched TV.",
+        "I didn't watch TV.",
+        "I watched TV after I did my homework."
+      ],
+      "answer": 5,
+      "explain": "숙제 → TV 순서이므로, 'TV를 숙제한 후에 봤다'와 같아요."
+    },
+    {
+      "id": "q38",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nI'm interested in ______.",
+      "choices": [
+        "draw",
+        "drew",
+        "to draw",
+        "drawing",
+        "draws"
+      ],
+      "answer": 4,
+      "explain": "전치사 in 뒤에는 동명사(-ing)가 와요."
+    },
+    {
+      "id": "q39",
+      "type": "choice",
+      "q": "A: What are you interested in? 에 대한 대답으로 알맞지 않은 것은?",
+      "choices": [
+        "Yes, I'm interested.",
+        "I'm interested in cooking.",
+        "I'm into science.",
+        "I'm interested in music.",
+        "I'm interested in playing soccer."
+      ],
+      "answer": 1,
+      "explain": "What으로 물었으므로 Yes/No로 답할 수 없어요."
+    },
+    {
+      "id": "q40",
+      "type": "choice",
+      "q": "'What do you want to be in the future?'와 뜻이 비슷한 것은?",
+      "choices": [
+        "Where do you live?",
+        "What do you like to eat?",
+        "What's your dream job?",
+        "How old are you?",
+        "What are you doing?"
+      ],
+      "answer": 3,
+      "explain": "둘 다 장래 희망을 묻는 표현이에요."
+    },
+    {
+      "id": "q41",
+      "type": "choice",
+      "q": "다음 설명에 해당하는 직업은?\na person who cooks food in a restaurant",
+      "choices": [
+        "director",
+        "vet",
+        "actor",
+        "chef",
+        "writer"
+      ],
+      "answer": 4,
+      "explain": "식당에서 음식을 만드는 사람은 chef(요리사)예요."
+    },
+    {
+      "id": "q42",
+      "type": "choice",
+      "q": "다음 설명에 해당하는 직업은?\na person who writes stories or books",
+      "choices": [
+        "writer",
+        "vet",
+        "designer",
+        "engineer",
+        "chef"
+      ],
+      "answer": 1,
+      "explain": "이야기나 책을 쓰는 사람은 writer(작가)예요."
+    },
+    {
+      "id": "q43",
+      "type": "choice",
+      "q": "빈칸에 알맞은 것은?\nMy dream is to be ______ actor.",
+      "choices": [
+        "to",
+        "the",
+        "a",
+        "some",
+        "an"
+      ],
+      "answer": 5,
+      "explain": "actor는 모음 소리로 시작하므로 an을 써요."
+    },
+    {
+      "id": "q44",
+      "type": "ox",
+      "q": "When is your birthday?에서 When은 '~할 때'라는 뜻의 접속사이다.",
+      "answer": "X",
+      "explain": "여기서 When은 '언제'라는 의문사예요."
+    },
+    {
+      "id": "q45",
+      "type": "ox",
+      "q": "in order to는 '~하기 위해'라는 목적의 뜻을 나타낸다.",
+      "answer": "O",
+      "explain": "in order to = to (목적)"
+    },
+    {
+      "id": "q46",
+      "type": "choice",
+      "q": "그림의 순서에 맞게 빈칸에 알맞은 것은?\nI brush my teeth ______ I eat breakfast.",
+      "figure": "eng-q-morning",
+      "choices": [
+        "after",
+        "before",
+        "when",
+        "because",
+        "so"
+      ],
+      "answer": 1,
+      "explain": "아침을 먹고(7:00) 나서 이를 닦아요(7:20). 이를 닦는 것은 아침을 먹은 '후'이므로 after예요. = I eat breakfast before I brush my teeth."
+    }
+  ]
+}

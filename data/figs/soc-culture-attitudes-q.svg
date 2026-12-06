@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 200" role="img" aria-label="다른 문화를 바라보는 세 태도 (가) (나) (다): (가)는 우리 문화를 더 높게, (나)는 다른 문화를 더 높게, (다)는 두 문화를 같은 높이에서 맥락 속에 이해함">
+  <text x="200" y="18" text-anchor="middle" class="mut">블록이 높을수록 더 낫다고 여김</text>
+  <rect x="12" y="66" width="48" height="84" rx="4" class="f1"/>
+  <text x="36" y="104" text-anchor="middle" class="tb">우리</text>
+  <text x="36" y="121" text-anchor="middle" class="tb">문화</text>
+  <rect x="70" y="110" width="48" height="40" rx="4" class="f2"/>
+  <text x="94" y="126" text-anchor="middle" class="tb">다른</text>
+  <text x="94" y="143" text-anchor="middle" class="tb">문화</text>
+  <line x1="8" y1="150" x2="122" y2="150"/>
+  <text x="36" y="58" text-anchor="middle" class="tr">최고!</text>
+  <text x="65" y="174" text-anchor="middle" class="tb">(가)</text>
+  <rect x="147" y="110" width="48" height="40" rx="4" class="f1"/>
+  <text x="171" y="126" text-anchor="middle" class="tb">우리</text>
+  <text x="171" y="143" text-anchor="middle" class="tb">문화</text>
+  <rect x="205" y="66" width="48" height="84" rx="4" class="f2"/>
+  <text x="229" y="104" text-anchor="middle" class="tb">다른</text>
+  <text x="229" y="121" text-anchor="middle" class="tb">문화</text>
+  <line x1="143" y1="150" x2="257" y2="150"/>
+  <text x="229" y="58" text-anchor="middle" class="tr">최고!</text>
+  <text x="200" y="174" text-anchor="middle" class="tb">(나)</text>
+  <rect x="282" y="90" width="48" height="60" rx="4" class="f1"/>
+  <text x="306" y="116" text-anchor="middle" class="tb">우리</text>
+  <text x="306" y="133" text-anchor="middle" class="tb">문화</text>
+  <rect x="340" y="90" width="48" height="60" rx="4" class="f2"/>
+  <text x="364" y="116" text-anchor="middle" class="tb">다른</text>
+  <text x="364" y="133" text-anchor="middle" class="tb">문화</text>
+  <line x1="278" y1="150" x2="392" y2="150"/>
+  <text x="335" y="80" text-anchor="middle" class="tp">맥락 속 이해</text>
+  <text x="335" y="174" text-anchor="middle" class="tb">(다)</text>
+</svg>

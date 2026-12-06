@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 186" role="img" aria-label="원뿔의 높이 h는 꼭짓점에서 밑면에 수직인 선분, 모선 l은 꼭짓점과 밑면의 둘레를 잇는 선분으로 높이보다 길다">
+  <path d="M120 20 L30 140 A90 16 0 0 0 210 140 Z" class="f1"/>
+  <path d="M30 140 A90 16 0 0 1 210 140" class="ln thin dash"/>
+  <line x1="120" y1="20" x2="120" y2="140" class="s-pen"/>
+  <line x1="120" y1="20" x2="210" y2="140" class="s-red"/>
+  <line x1="120" y1="140" x2="210" y2="140"/>
+  <polyline points="120,131 129,131 129,140" class="ln thin"/>
+  <circle cx="120" cy="140" r="2.5" class="k-ink"/>
+  <text x="112" y="90" text-anchor="end" class="tp">높이 h</text>
+  <text x="179" y="76" class="tr">모선 l</text>
+  <text x="165" y="174" text-anchor="middle">r</text>
+  <text x="236" y="150" class="tb">모선 l &gt; 높이 h</text>
+</svg>

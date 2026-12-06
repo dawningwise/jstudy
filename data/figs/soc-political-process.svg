@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 166" role="img" aria-label="정치 과정: 개인·집단의 요구와 지지가 투입되어 정책 결정 기구(국회·정부)가 정책·법률을 산출하고, 평가와 반응이 환류되어 새 요구가 됨">
+  <rect x="8" y="30" width="90" height="56" rx="6" class="f0"/>
+  <text x="53" y="54" text-anchor="middle" class="tb">개인·집단</text>
+  <text x="53" y="71" text-anchor="middle" class="mut">요구·지지</text>
+  <rect x="148" y="30" width="114" height="56" rx="6" class="f1"/>
+  <text x="205" y="54" text-anchor="middle" class="tb">정책 결정 기구</text>
+  <text x="205" y="71" text-anchor="middle">(국회·정부)</text>
+  <rect x="312" y="30" width="80" height="56" rx="6" class="f0"/>
+  <text x="352" y="54" text-anchor="middle" class="tb">정책·법률</text>
+  <text x="352" y="71" text-anchor="middle" class="mut">실행</text>
+  <line x1="98" y1="58" x2="139" y2="58"/>
+  <polygon points="147.0,58.0 138.0,62.5 138.0,53.5" class="k-ink"/>
+  <line x1="262" y1="58" x2="303" y2="58"/>
+  <polygon points="311.0,58.0 302.0,62.5 302.0,53.5" class="k-ink"/>
+  <text x="123" y="50" text-anchor="middle" class="tb">투입</text>
+  <text x="287" y="50" text-anchor="middle" class="tb">산출</text>
+  <polyline points="352,86 352,124 53,124 53,96" class="ln"/>
+  <polygon points="53.0,88.0 57.5,97.0 48.5,97.0" class="k-ink"/>
+  <text x="203" y="148" text-anchor="middle" class="tb">환류: 평가·반응이 새 요구로</text>
+</svg>

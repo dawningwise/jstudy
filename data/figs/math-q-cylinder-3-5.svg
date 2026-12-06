@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 176" role="img" aria-label="밑면의 반지름이 3 cm, 높이가 5 cm인 원기둥">
+  <path d="M84 40 L84 150 A66 14 0 0 0 216 150 L216 40 A66 14 0 0 0 84 40 Z" class="f1"/>
+  <path d="M84 150 A66 14 0 0 1 216 150" class="ln thin dash"/>
+  <ellipse cx="150" cy="40" rx="66" ry="14" class="f1"/>
+  <line x1="150" y1="40" x2="216" y2="40" class="ln"/>
+  <circle cx="150" cy="40" r="2.5" class="k-ink"/>
+  <text x="183" y="20" text-anchor="middle">3 cm</text>
+  <text x="226" y="100">5 cm</text>
+</svg>

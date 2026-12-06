@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 200" role="img" aria-label="부채꼴의 둘레는 호의 길이 l에 반지름 r 두 개를 더한 것">
+  <path d="M110 175 L200 67.8 A140 140 0 0 0 85.7 37.1 Z" class="f1"/>
+  <line x1="110" y1="175" x2="200" y2="67.8" class="s-pen"/>
+  <line x1="110" y1="175" x2="85.7" y2="37.1" class="s-pen"/>
+  <path d="M200 67.8 A140 140 0 0 0 85.7 37.1" class="s-red"/>
+  <path d="M122.9 159.7 A20 20 0 0 0 106.5 155.3" class="ln"/>
+  <text x="120" y="147" text-anchor="middle">x°</text>
+  <text x="87.8" y="110.1" text-anchor="end" class="tp">r</text>
+  <text x="167" y="131.4" class="tp">r</text>
+  <text x="157.9" y="28.2" text-anchor="middle" class="tr">호 l</text>
+  <text x="214" y="110" class="tb">둘레</text>
+  <text x="214" y="134">= 호 l + r + r</text>
+  <text x="214" y="158" class="tp">(반지름 2개!)</text>
+</svg>

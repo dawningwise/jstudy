@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 190" role="img" aria-label="반지름이 9 cm, 호의 길이가 6π cm이고 중심각이 x도인 부채꼴">
+  <path d="M160 160 L263.9 100 A120 120 0 0 0 56.1 100 Z" class="f1"/>
+  <path d="M263.9 100 A120 120 0 0 0 56.1 100" class="s-red"/>
+  <path d="M175.6 151 A18 18 0 0 0 144.4 151" class="ln"/>
+  <text x="160" y="134" text-anchor="middle">x°</text>
+  <text x="220" y="148">9 cm</text>
+  <text x="160" y="32" text-anchor="middle" class="tr">6π cm</text>
+  <circle cx="160" cy="160" r="2.5" class="k-ink"/>
+</svg>

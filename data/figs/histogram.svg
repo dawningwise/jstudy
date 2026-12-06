@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 220" role="img" aria-label="통학 시간 히스토그램과 도수분포다각형: 0~10분 4명, 10~20분 9명, 20~30분 5명, 30~40분 2명">
+  <line x1="56" y1="148" x2="316" y2="148" class="grid"/>
+  <text x="50" y="152" text-anchor="end" class="mut">2</text>
+  <line x1="56" y1="120" x2="316" y2="120" class="grid"/>
+  <text x="50" y="124" text-anchor="end" class="mut">4</text>
+  <line x1="56" y1="92" x2="316" y2="92" class="grid"/>
+  <text x="50" y="96" text-anchor="end" class="mut">6</text>
+  <line x1="56" y1="64" x2="316" y2="64" class="grid"/>
+  <text x="50" y="68" text-anchor="end" class="mut">8</text>
+  <line x1="56" y1="36" x2="316" y2="36" class="grid"/>
+  <text x="50" y="40" text-anchor="end" class="mut">10</text>
+  <line x1="56" y1="176" x2="316" y2="176"/>
+  <line x1="56" y1="176" x2="56" y2="26"/>
+  <line x1="81" y1="176" x2="81" y2="180" class="thin"/>
+  <text x="81" y="194" text-anchor="middle">0</text>
+  <line x1="131" y1="176" x2="131" y2="180" class="thin"/>
+  <text x="131" y="194" text-anchor="middle">10</text>
+  <line x1="181" y1="176" x2="181" y2="180" class="thin"/>
+  <text x="181" y="194" text-anchor="middle">20</text>
+  <line x1="231" y1="176" x2="231" y2="180" class="thin"/>
+  <text x="231" y="194" text-anchor="middle">30</text>
+  <line x1="281" y1="176" x2="281" y2="180" class="thin"/>
+  <text x="281" y="194" text-anchor="middle">40</text>
+  <text x="316" y="212" text-anchor="end" class="mut">통학 시간(분)</text>
+  <text x="52" y="18" text-anchor="middle" class="mut">도수(명)</text>
+  <rect x="81" y="120" width="50" height="56" class="f1"/>
+  <rect x="131" y="50" width="50" height="126" class="f1"/>
+  <rect x="181" y="106" width="50" height="70" class="f1"/>
+  <rect x="231" y="148" width="50" height="28" class="f1"/>
+  <polyline points="56,176 106,120 156,50 206,106 256,148 306,176" class="poly"/>
+  <circle cx="56" cy="176" r="3" class="k-red"/>
+  <circle cx="106" cy="120" r="3" class="k-red"/>
+  <circle cx="156" cy="50" r="3" class="k-red"/>
+  <circle cx="206" cy="106" r="3" class="k-red"/>
+  <circle cx="256" cy="148" r="3" class="k-red"/>
+  <circle cx="306" cy="176" r="3" class="k-red"/>
+</svg>

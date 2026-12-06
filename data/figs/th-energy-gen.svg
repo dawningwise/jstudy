@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 398 182" role="img" aria-label="발전 원리: 풍력은 바람이 날개를 돌려 발전기 회전, 수력은 댐에서 떨어지는 물의 힘, 조력은 밀물과 썰물 때 바다와 호수의 높이 차이 이용">
+  <line x1="80" y1="130" x2="80" y2="54"/>
+  <rect x="77" y="44" width="28" height="12" rx="3" class="f4"/>
+  <circle cx="80" cy="50" r="4" class="k-ink"/>
+  <polygon points="85.0,50.0 80.0,10.0 75.0,50.0" class="f0"/>
+  <polygon points="77.5,54.3 114.6,70.0 82.5,45.7" class="f0"/>
+  <polygon points="77.5,45.7 45.4,70.0 82.5,54.3" class="f0"/>
+  <line x1="9" y1="40" x2="32" y2="40" class="s-pen"/><polygon points="37.0,40.0 30.8,43.3 30.8,36.7" class="k-pen"/>
+  <line x1="9" y1="62" x2="32" y2="62" class="s-pen"/><polygon points="37.0,62.0 30.8,65.3 30.8,58.7" class="k-pen"/>
+  <line x1="9" y1="84" x2="32" y2="84" class="s-pen"/><polygon points="37.0,84.0 30.8,87.3 30.8,80.7" class="k-pen"/>
+  <text x="111" y="36" text-anchor="middle">발전기</text>
+  <polygon points="142,56 185,56 177,126 142,126" class="f1"/>
+  <polygon points="187,40 199,40 213,126 177,126" class="f4"/>
+  <rect x="213" y="118" width="48" height="8" rx="0" class="f1"/>
+  <text x="159" y="96" text-anchor="middle" class="tp">물</text>
+  <line x1="181" y1="102" x2="220.124" y2="110.892" class="s-pen"/><polygon points="225.0,112.0 218.2,113.8 219.7,107.4" class="k-pen"/>
+  <circle cx="237" cy="106" r="9" class="f0"/>
+  <text x="237" y="86" text-anchor="middle">발전기</text>
+  <text x="193" y="34" text-anchor="middle" class="mut">댐</text>
+  <polygon points="274,60 327,60 327,126 274,126" class="f1"/>
+  <polygon points="337,92 390,92 390,126 337,126" class="f1"/>
+  <rect x="327" y="44" width="10" height="82" rx="0" class="f4"/>
+  <line x1="337" y1="60" x2="390" y2="60" class="thin dash"/>
+  <line x1="382" y1="76" x2="382" y2="66" class="thin"/><polygon points="382.0,62.0 384.8,67.3 379.2,67.3" class="k-ink"/>
+  <line x1="382" y1="76" x2="382" y2="86" class="thin"/><polygon points="382.0,90.0 379.2,84.7 384.8,84.7" class="k-ink"/>
+  <text x="299" y="94" text-anchor="middle" class="tp">바다</text>
+  <text x="369" y="108" text-anchor="middle" class="tp">호수</text>
+  <line x1="309" y1="112" x2="348" y2="112" class="s-pen"/><polygon points="353.0,112.0 346.8,115.3 346.8,108.7" class="k-pen"/>
+  <circle cx="332" cy="112" r="7" class="f0"/>
+  <text x="68" y="152" text-anchor="middle" class="tb">풍력</text>
+  <text x="68" y="172" text-anchor="middle" class="mut">바람 → 날개 회전</text>
+  <text x="200" y="152" text-anchor="middle" class="tb">수력</text>
+  <text x="200" y="172" text-anchor="middle" class="mut">떨어지는 물의 힘</text>
+  <text x="332" y="152" text-anchor="middle" class="tb">조력</text>
+  <text x="332" y="172" text-anchor="middle" class="mut">밀물·썰물 높이 차</text>
+  <line x1="132" y1="20" x2="132" y2="175" class="grid"/>
+  <line x1="264" y1="20" x2="264" y2="175" class="grid"/></svg>

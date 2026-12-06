@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 209" role="img" aria-label="반지름 r, 높이 2r인 원기둥과 그 안에 꼭 맞는 구, 원뿔의 부피 비는 3 대 2 대 1">
+  <path d="M8 30 L8 122 A46 11 0 0 0 100 122 L100 30 A46 11 0 0 0 8 30 Z" class="f1"/>
+  <path d="M8 122 A46 11 0 0 1 100 122" class="ln thin dash"/>
+  <ellipse cx="54" cy="30" rx="46" ry="11" class="f1"/>
+  <text x="54" y="155" text-anchor="middle" class="tb">원기둥</text>
+  <text x="54" y="175" text-anchor="middle">2πr³</text>
+  <text x="54" y="199" text-anchor="middle" class="tr">3</text>
+  <path d="M120 30 L120 122 M212 30 L212 122" class="ln thin dash"/>
+  <ellipse cx="166" cy="30" rx="46" ry="11" class="ln thin dash"/>
+  <path d="M120 122 A46 11 0 0 0 212 122" class="ln thin dash"/>
+  <path d="M120 122 A46 11 0 0 1 212 122" class="ln thin dash"/>
+  <circle cx="166" cy="76" r="46" class="f1"/>
+  <path d="M120 76 A46 11 0 0 1 212 76" class="ln thin dash"/>
+  <path d="M120 76 A46 11 0 0 0 212 76" class="ln thin"/>
+  <text x="166" y="155" text-anchor="middle" class="tb">구</text>
+  <text x="166" y="175" text-anchor="middle">4/3 πr³</text>
+  <text x="166" y="199" text-anchor="middle" class="tr">2</text>
+  <path d="M232 30 L232 122 M324 30 L324 122" class="ln thin dash"/>
+  <ellipse cx="278" cy="30" rx="46" ry="11" class="ln thin dash"/>
+  <path d="M232 122 A46 11 0 0 0 324 122" class="ln thin dash"/>
+  <path d="M232 122 A46 11 0 0 1 324 122" class="ln thin dash"/>
+  <path d="M278 30 L232 122 A46 11 0 0 0 324 122 Z" class="f1"/>
+  <path d="M232 122 A46 11 0 0 1 324 122" class="ln thin dash"/>
+  <text x="278" y="155" text-anchor="middle" class="tb">원뿔</text>
+  <text x="278" y="175" text-anchor="middle">2/3 πr³</text>
+  <text x="278" y="199" text-anchor="middle" class="tr">1</text>
+  <text x="110" y="199" text-anchor="middle" class="tr">:</text>
+  <text x="222" y="199" text-anchor="middle" class="tr">:</text>
+  <line x1="332" y1="30" x2="332" y2="122" class="thin"/>
+  <text x="336" y="81">2r</text>
+</svg>

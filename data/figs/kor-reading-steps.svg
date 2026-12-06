@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 252" role="img" aria-label="추론하며 읽는 순서: 글의 정보 확인, 배경지식 떠올리기, 의도와 관점 추론, 근거 점검. 맞지 않으면 처음부터 다시 확인">
+  <rect x="20" y="10" width="250" height="48" rx="8" class="f0"/><text x="145" y="30" text-anchor="middle" class="tb">① 글의 정보 확인</text><text x="145" y="48" text-anchor="middle" class="mut">제목·핵심어·반복 표현</text>
+  <line x1="145" y1="58" x2="145" y2="65"/><polygon points="145.0,71.0 141.2,63.9 148.8,63.9" class="k-ink"/>
+  <rect x="20" y="72" width="250" height="48" rx="8" class="f0"/><text x="145" y="92" text-anchor="middle" class="tb">② 배경지식 떠올리기</text><text x="145" y="110" text-anchor="middle" class="mut">내가 이미 아는 것</text>
+  <line x1="145" y1="120" x2="145" y2="127"/><polygon points="145.0,133.0 141.2,125.9 148.8,125.9" class="k-ink"/>
+  <rect x="20" y="134" width="250" height="48" rx="8" class="f2"/><text x="145" y="154" text-anchor="middle" class="tb">③ 의도·관점 추론</text><text x="145" y="172" text-anchor="middle" class="mut">왜? 어떤 입장에서?</text>
+  <line x1="145" y1="182" x2="145" y2="189"/><polygon points="145.0,195.0 141.2,187.9 148.8,187.9" class="k-ink"/>
+  <rect x="20" y="196" width="250" height="48" rx="8" class="f0"/><text x="145" y="216" text-anchor="middle" class="tb">④ 근거 점검</text><text x="145" y="234" text-anchor="middle" class="mut">정보와 맞나? 타당한가?</text>
+  <path d="M270 220 H300 V34 H278" class="ln dash"/>
+  <polygon points="272.0,34.0 279.1,30.2 279.1,37.8" class="k-ink"/>
+  <text x="306" y="120" class="mut">다시</text>
+  <text x="306" y="138" class="mut">확인</text></svg>

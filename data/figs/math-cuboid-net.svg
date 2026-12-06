@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 258" role="img" aria-label="가로 3, 세로 4, 높이 5인 직육면체의 전개도: 밑면 2개와, 가로 3+4+3+4=14, 세로 5인 옆면">
+  <rect x="30" y="86" width="60" height="100" class="f1"/>
+  <text x="60" y="178" text-anchor="middle">3</text>
+  <rect x="90" y="86" width="80" height="100" class="f1"/>
+  <text x="130" y="178" text-anchor="middle">4</text>
+  <rect x="170" y="86" width="60" height="100" class="f1"/>
+  <text x="200" y="178" text-anchor="middle">3</text>
+  <rect x="230" y="86" width="80" height="100" class="f1"/>
+  <text x="270" y="178" text-anchor="middle">4</text>
+  <rect x="90" y="26" width="80" height="60" class="f2"/>
+  <rect x="90" y="186" width="80" height="60" class="f2"/>
+  <text x="130" y="61" text-anchor="middle" class="tb">밑면</text>
+  <text x="130" y="221" text-anchor="middle" class="tb">밑면</text>
+  <text x="318" y="141">5</text>
+  <text x="270" y="136" text-anchor="middle" class="tb">옆면</text>
+  <text x="260" y="221" text-anchor="middle" class="tp">옆넓이 = 14 × 5</text>
+  <text x="84" y="61" text-anchor="end">3</text>
+  <text x="130" y="20" text-anchor="middle">4</text>
+</svg>

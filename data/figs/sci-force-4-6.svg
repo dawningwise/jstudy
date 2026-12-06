@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" role="img" aria-label="한 물체에 오른쪽으로 4 N과 오른쪽으로 6 N의 힘이 함께 작용하는 모습">
+    <rect x="130" y="35" width="40" height="40" class="f2"/>
+    <line x1="170" y1="47" x2="225" y2="47" class="s-pen"/><polygon points="234,47 224,52 224,42" class="k-pen"/>
+    <text x="240" y="51">4 N</text>
+    <line x1="170" y1="63" x2="257" y2="63" class="s-pen"/><polygon points="266,63 256,68 256,58" class="k-pen"/>
+    <text x="272" y="67">6 N</text>
+    <line x1="20" y1="75" x2="300" y2="75" class="thin"/></svg>

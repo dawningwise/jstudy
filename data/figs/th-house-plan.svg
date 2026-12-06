@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 248" role="img" aria-label="집 평면도의 공간 구분: 침실·공부방은 개인, 거실·식당은 공동, 부엌은 가사 작업, 욕실은 생리 위생, 현관·복도는 이동 공간">
+  <rect x="10" y="10" width="120" height="100" rx="0" class="f1"/>
+  <text x="70" y="65" text-anchor="middle" class="tb">침실</text>
+  <rect x="130" y="10" width="70" height="100" rx="0" class="f4"/>
+  <text x="165" y="65" text-anchor="middle" class="tb">욕실</text>
+  <rect x="200" y="10" width="80" height="100" rx="0" class="f3"/>
+  <text x="240" y="65" text-anchor="middle" class="tb">부엌</text>
+  <rect x="280" y="10" width="90" height="100" rx="0" class="f2"/>
+  <text x="325" y="65" text-anchor="middle" class="tb">식당</text>
+  <rect x="10" y="110" width="120" height="100" rx="0" class="f1"/>
+  <text x="70" y="165" text-anchor="middle" class="tb">공부방</text>
+  <rect x="200" y="110" width="170" height="100" rx="0" class="f2"/>
+  <text x="285" y="165" text-anchor="middle" class="tb">거실</text>
+  <rect x="130" y="110" width="70" height="100" rx="0" class="f0"/>
+  <line x1="130" y1="160" x2="200" y2="160" class="thin dash"/>
+  <text x="165" y="140" text-anchor="middle" class="tb">복도</text>
+  <text x="165" y="190" text-anchor="middle" class="tb">현관</text>
+  <line x1="145" y1="210" x2="185" y2="210" class="s-red"/>
+  <rect x="14" y="226" width="14" height="14" rx="2" class="f1"/>
+  <text x="33" y="238">개인</text>
+  <rect x="73" y="226" width="14" height="14" rx="2" class="f2"/>
+  <text x="92" y="238">공동</text>
+  <rect x="132" y="226" width="14" height="14" rx="2" class="f3"/>
+  <text x="151" y="238">가사 작업</text>
+  <rect x="221" y="226" width="14" height="14" rx="2" class="f4"/>
+  <text x="240" y="238">생리 위생</text>
+  <rect x="310" y="226" width="14" height="14" rx="2" class="f0"/>
+  <text x="329" y="238">이동</text></svg>

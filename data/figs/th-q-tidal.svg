@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 226" role="img" aria-label="방조제를 사이에 두고 바다 쪽 물이 높고 안쪽 물이 낮아, 높이 차로 물이 흐르며 발전기를 돌리는 그림">
+  <polygon points="48.0,96.0 132.8,96.0 132.8,201.60000000000002 48.0,201.60000000000002" class="f1"/>
+  <polygon points="148.8,147.20000000000002 233.60000000000002,147.20000000000002 233.60000000000002,201.60000000000002 148.8,201.60000000000002" class="f1"/>
+  <rect x="132.8" y="70.4" width="16" height="131.2" rx="0" class="f4"/>
+  <line x1="148.8" y1="96" x2="233.6" y2="96" class="thin dash"/>
+  <line x1="220.8" y1="121.6" x2="220.8" y2="104.2" class="thin"/><polygon points="220.8,99.2 224.1,105.4 217.5,105.4" class="k-ink"/>
+  <line x1="220.8" y1="121.6" x2="220.8" y2="139" class="thin"/><polygon points="220.8,144.0 217.5,137.8 224.1,137.8" class="k-ink"/>
+  <text x="212.8" y="133" text-anchor="end">높이 차</text>
+  <text x="88" y="144" text-anchor="middle" class="tp">바다</text>
+  <text x="190.4" y="166.4" text-anchor="middle" class="tp">방조제 안쪽</text>
+  <text x="140.8" y="57.6" text-anchor="middle" class="mut">방조제</text>
+  <line x1="104" y1="185.6" x2="171.6" y2="185.6" class="s-pen"/><polygon points="177.6,185.6 170.5,189.4 170.5,181.8" class="k-pen"/>
+  <circle cx="140.8" cy="185.60000000000002" r="10" class="f0"/>
+  <text x="140.8" y="219.6" text-anchor="middle">발전기</text></svg>

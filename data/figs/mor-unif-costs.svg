@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 220" role="img" aria-label="통일 전후의 비용과 편익: 분단 비용은 분단이 이어지는 동안 계속 드는 소모적 비용, 평화 비용은 분단 상태에서 평화를 유지하는 비용, 통일 비용은 통일 후 일시적·투자적 비용, 통일 편익은 통일 후 오래 지속되는 이익">
+  <text x="220" y="18" text-anchor="middle" class="tb">통일</text>
+  <line x1="220" y1="26" x2="220" y2="192" class="dash"/>
+  <text x="8" y="52.5" class="tb">분단 비용</text>
+  <text x="8" y="92.5" class="tb">평화 비용</text>
+  <text x="8" y="132.5" class="tb">통일 비용</text>
+  <text x="8" y="172.5" class="tb">통일 편익</text>
+  <rect x="84" y="34" width="136" height="28" rx="3" class="f3"/>
+  <text x="152" y="52.5" text-anchor="middle">계속·소모적</text>
+  <rect x="84" y="74" width="136" height="28" rx="3" class="f4"/>
+  <text x="152" y="92.5" text-anchor="middle">전쟁 막고 평화 유지</text>
+  <rect x="220" y="114" width="96" height="28" rx="3" class="f2"/>
+  <text x="268" y="132.5" text-anchor="middle">일시적·투자적</text>
+  <rect x="220" y="154" width="172" height="28" rx="3" class="f1"/>
+  <text x="306" y="172.5" text-anchor="middle">통일 후 오래 지속되는 이익</text>
+  <line x1="84" y1="198" x2="384" y2="198"/>
+  <polygon points="392.0,198.0 383.0,202.5 383.0,193.5" class="k-ink"/>
+  <text x="152" y="214" text-anchor="middle" class="mut">분단 상태</text>
+  <text x="306" y="214" text-anchor="middle" class="mut">통일 이후</text>
+</svg>

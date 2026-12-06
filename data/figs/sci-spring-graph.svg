@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 236" role="img" aria-label="용수철에 매단 추의 무게와 늘어난 길이 그래프: 원점을 지나는 직선으로 1 N마다 2 cm씩 늘어난다">
+    <line x1="108" y1="190" x2="108" y2="40" class="grid"/>
+    <line x1="152" y1="190" x2="152" y2="40" class="grid"/>
+    <line x1="196" y1="190" x2="196" y2="40" class="grid"/>
+    <line x1="240" y1="190" x2="240" y2="40" class="grid"/>
+    <line x1="284" y1="190" x2="284" y2="40" class="grid"/>
+    <line x1="64" y1="160" x2="284" y2="160" class="grid"/>
+    <line x1="64" y1="130" x2="284" y2="130" class="grid"/>
+    <line x1="64" y1="100" x2="284" y2="100" class="grid"/>
+    <line x1="64" y1="70" x2="284" y2="70" class="grid"/>
+    <line x1="64" y1="40" x2="284" y2="40" class="grid"/>
+    <line x1="64" y1="190" x2="299" y2="190" class="ln"/><polygon points="306,190 298,194 298,186" class="k-ink"/>
+    <line x1="64" y1="190" x2="64" y2="29" class="ln"/><polygon points="64,22 68,30 60,30" class="k-ink"/>
+    <line x1="64" y1="190" x2="284" y2="40" class="s-pen"/>
+    <circle cx="108" cy="160" r="3.5" class="k-pen"/>
+    <circle cx="152" cy="130" r="3.5" class="k-pen"/>
+    <circle cx="196" cy="100" r="3.5" class="k-pen"/>
+    <circle cx="240" cy="70" r="3.5" class="k-pen"/>
+    <circle cx="284" cy="40" r="3.5" class="k-pen"/>
+    <text x="64" y="208" text-anchor="middle">0</text>
+    <text x="108" y="208" text-anchor="middle">1</text>
+    <text x="152" y="208" text-anchor="middle">2</text>
+    <text x="196" y="208" text-anchor="middle">3</text>
+    <text x="240" y="208" text-anchor="middle">4</text>
+    <text x="284" y="208" text-anchor="middle">5</text>
+    <text x="56" y="164" text-anchor="end">2</text>
+    <text x="56" y="134" text-anchor="end">4</text>
+    <text x="56" y="104" text-anchor="end">6</text>
+    <text x="56" y="74" text-anchor="end">8</text>
+    <text x="56" y="44" text-anchor="end">10</text>
+    <text x="56" y="194" text-anchor="end">0</text>
+    <text x="308" y="228" text-anchor="end">추의 무게(N)</text>
+    <text x="72" y="22">늘어난 길이(cm)</text></svg>

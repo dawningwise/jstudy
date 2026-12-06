@@ -1,0 +1,9 @@
+{
+  "name": "중학 시험공부 노트",
+  "short_name": "시험공부",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f3f1ea",
+  "theme_color": "#2350d8",
+  "lang": "ko"
+}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 172" role="img" aria-label="비행기 날개 단면 주위로 공기가 흐르고, 날개에 위쪽으로 힘 (가)가 작용하는 그림">
+  <path d="M80.0 104.0 C90.0 72.0 180.0 68.0 260.0 108.0 C180.0 112.0 100.0 120.0 80.0 104.0 Z" class="f0"/>
+  <path d="M30 32 Q150 21.0 310 42" class="thin ln"/>
+  <polygon points="310.0,42.0 303.5,44.5 304.3,38.0" class="k-ink"/>
+  <path d="M30 54 Q150 48.0 310 64" class="thin ln"/>
+  <polygon points="310.0,64.0 303.5,66.5 304.3,60.0" class="k-ink"/>
+  <path d="M30 138 Q170 140 310 134" class="thin ln"/>
+  <polygon points="310.0,134.0 303.9,137.5 303.7,130.9" class="k-ink"/>
+  <path d="M30 156 Q170 158 310 152" class="thin ln"/>
+  <polygon points="310.0,152.0 303.9,155.5 303.7,148.9" class="k-ink"/>
+  <text x="30" y="18" class="mut">공기의 흐름</text>
+  <line x1="170" y1="86" x2="170" y2="20" class="s-red"/><polygon points="170.0,12.0 174.7,20.8 165.3,20.8" class="k-red"/>
+  <text x="180" y="24" class="tb">(가)</text></svg>

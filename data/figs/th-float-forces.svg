@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 412 192" role="img" aria-label="배는 물이 밀어 올리는 부력, 비행기는 날개에서 생기는 양력, 로켓은 가스를 뒤로 뿜는 작용의 반작용으로 움직임">
+  <rect x="8" y="100" width="120" height="34" rx="0" class="f1"/>
+  <path d="M30 84 L106 84 L96 110 L40 110 Z" class="f0"/>
+  <line x1="68" y1="84" x2="68" y2="58"/>
+  <path d="M70 60 L92 78 L70 78 Z" class="f0"/>
+  <line x1="68" y1="128" x2="68" y2="118" class="s-pen"/><polygon points="68.0,112.0 71.8,119.1 64.2,119.1" class="k-pen"/>
+  <text x="68" y="160" text-anchor="middle" class="tb">배</text>
+  <text x="68" y="180" text-anchor="middle" class="tp">부력</text>
+  <path d="M150.5 92.0 C156.0 74.4 205.5 72.2 249.5 94.2 C205.5 96.4 161.5 100.8 150.5 92.0 Z" class="f0"/>
+  <path d="M138 70 Q180 58 262 76" class="thin ln"/>
+  <path d="M138 104 Q200 104 262 100" class="thin ln"/>
+  <line x1="200" y1="84" x2="200" y2="47" class="s-pen"/><polygon points="200.0,40.0 204.2,47.9 195.8,47.9" class="k-pen"/>
+  <text x="200" y="160" text-anchor="middle" class="tb">비행기</text>
+  <text x="200" y="180" text-anchor="middle" class="tp">양력</text>
+  <path d="M330 22 Q344 36 342 60 L342 104 L318 104 L318 60 Q316 36 330 22 Z" class="f0"/>
+  <path d="M318 86 L308 106 L318 102 Z" class="f4"/>
+  <path d="M342 86 L352 106 L342 102 Z" class="f4"/>
+  <path d="M321 106 L330 134 L339 106 Z" class="f3"/>
+  <line x1="300" y1="112" x2="300" y2="134" class="s-red"/><polygon points="300.0,140.0 296.2,132.9 303.8,132.9" class="k-red"/>
+  <line x1="360" y1="72" x2="360" y2="46" class="s-pen"/><polygon points="360.0,40.0 363.8,47.1 356.2,47.1" class="k-pen"/>
+  <text x="294" y="132" text-anchor="end" class="tr">작용</text>
+  <text x="366" y="60" class="tp">반작용</text>
+  <text x="330" y="160" text-anchor="middle" class="tb">로켓</text>
+  <text x="330" y="180" text-anchor="middle" class="tp">작용·반작용</text>
+  <line x1="136" y1="20" x2="136" y2="185" class="grid"/>
+  <line x1="266" y1="20" x2="266" y2="185" class="grid"/></svg>

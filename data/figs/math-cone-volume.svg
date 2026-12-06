@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 194" role="img" aria-label="밑넓이와 높이가 같은 원뿔 그릇으로 물을 3번 부으면 원기둥 그릇이 가득 찬다: 뿔의 부피는 기둥의 3분의 1">
+  <path d="M70 40 L24 150 A46 12 0 0 0 116 150 Z" class="f2"/>
+  <path d="M24 150 A46 12 0 0 1 116 150" class="ln thin dash"/>
+  <path d="M184 40 L184 150 A46 12 0 0 0 276 150 L276 40 A46 12 0 0 0 184 40 Z" class="f0"/>
+  <path d="M184 150 A46 12 0 0 1 276 150" class="ln thin dash"/>
+  <ellipse cx="230" cy="40" rx="46" ry="12" class="f0"/>
+  <path d="M184 113.3 A46 12 0 0 0 276 113.3" class="ln thin dash"/>
+  <path d="M184 76.7 A46 12 0 0 0 276 76.7" class="ln thin dash"/>
+  <text x="284" y="136.7" class="tp">1번</text>
+  <text x="284" y="100" class="tp">2번</text>
+  <text x="284" y="63.3" class="tp">3번</text>
+  <line x1="132" y1="96" x2="161.6" y2="96" class="ln"/><polygon points="168,96 160,99.6 160,92.4" class="k-ink"/>
+  <text x="150" y="86" text-anchor="middle" class="mut">물 붓기</text>
+  <text x="70" y="184" text-anchor="middle" class="tb">뿔</text>
+  <text x="230" y="184" text-anchor="middle" class="tb">기둥</text>
+  <text x="165" y="20" text-anchor="middle">밑넓이와 높이가 같으면 3번에 가득</text>
+</svg>

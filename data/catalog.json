@@ -1,0 +1,370 @@
+{
+  "year": 2026,
+  "defaults": {
+    "school": "incheon-seochang",
+    "grade": 1
+  },
+  "subjects": {
+    "korean": {
+      "name": "국어",
+      "color": "#d9480f"
+    },
+    "math": {
+      "name": "수학",
+      "color": "#2350d8"
+    },
+    "english": {
+      "name": "영어",
+      "color": "#7b3fe4"
+    },
+    "science": {
+      "name": "과학",
+      "color": "#0c8599"
+    },
+    "social": {
+      "name": "사회",
+      "color": "#b7791f"
+    },
+    "moral": {
+      "name": "도덕",
+      "color": "#2f9e44"
+    },
+    "techhome": {
+      "name": "기술·가정",
+      "color": "#5c7cfa"
+    }
+  },
+  "publishers": {
+    "common": "출판사 공통",
+    "chunjaetb-jeong": "천재교과서 (정호웅)",
+    "miraen-hwang": "미래엔 (황선욱)",
+    "donga-yoon": "동아출판 (윤정미)",
+    "miraen-kim": "미래엔 (김태일)",
+    "miraen-son": "미래엔 (손영찬)",
+    "donga-noh": "동아출판 (노영준)",
+    "donga-wang": "동아출판 (왕석순)"
+  },
+  "schools": [
+    {
+      "id": "incheon-seochang",
+      "name": "인천서창중학교",
+      "short": "서창중",
+      "region": "인천",
+      "file": "data/schools/incheon-seochang.json"
+    }
+  ],
+  "units": [
+    {
+      "id": "g1-math-circle-sector",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "원과 부채꼴",
+      "file": "data/units/g1/math/common/circle-sector.json",
+      "refs": {
+        "miraen-hwang": "Ⅵ-4 원과 부채꼴, Ⅵ-5 부채꼴의 호의 길이와 넓이 (196~203쪽)"
+      }
+    },
+    {
+      "id": "g1-math-polyhedron-solid",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "다면체와 회전체",
+      "file": "data/units/g1/math/common/polyhedron-solid.json",
+      "refs": {
+        "miraen-hwang": "Ⅶ-1 다면체, Ⅶ-2 회전체 (212~222쪽)"
+      }
+    },
+    {
+      "id": "g1-math-solid-measure",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "입체도형의 겉넓이와 부피",
+      "file": "data/units/g1/math/common/solid-measure.json",
+      "refs": {
+        "miraen-hwang": "Ⅶ-3 기둥과 뿔의 부피 ~ Ⅶ-5 구의 부피와 겉넓이 (223~236쪽)"
+      }
+    },
+    {
+      "id": "g1-math-statistics",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "자료의 정리와 해석",
+      "file": "data/units/g1/math/common/statistics.json",
+      "refs": {
+        "miraen-hwang": "Ⅷ-1 대푯값 ~ Ⅷ-4 상대도수와 그 그래프 (244~266쪽)"
+      }
+    },
+    {
+      "id": "g1-sci-force",
+      "grade": 1,
+      "semester": 2,
+      "subject": "science",
+      "publisher": "common",
+      "title": "힘의 작용",
+      "file": "data/units/g1/science/common/force.json",
+      "refs": {
+        "miraen-kim": "Ⅴ 힘의 작용 — 1 여러 가지 힘, 2 힘과 물체의 운동 (152~193쪽)"
+      }
+    },
+    {
+      "id": "g1-sci-solar-system",
+      "grade": 1,
+      "semester": 2,
+      "subject": "science",
+      "publisher": "common",
+      "title": "태양계",
+      "file": "data/units/g1/science/common/solar-system.json",
+      "refs": {
+        "miraen-kim": "Ⅶ 태양계 — 1 태양계 구성 천체와 태양의 활동, 2 지구와 달의 운동 (224~261쪽)"
+      }
+    },
+    {
+      "id": "g1-eng-donga-yoon-l6",
+      "grade": 1,
+      "semester": 2,
+      "subject": "english",
+      "publisher": "donga-yoon",
+      "title": "Lesson 6 Good for the Earth, Good for Us",
+      "file": "data/units/g1/english/donga-yoon/lesson6.json",
+      "refs": {
+        "donga-yoon": "Lesson 6 (92~107쪽)"
+      }
+    },
+    {
+      "id": "g1-eng-donga-yoon-l7",
+      "grade": 1,
+      "semester": 2,
+      "subject": "english",
+      "publisher": "donga-yoon",
+      "title": "Lesson 7 Find Your Dream",
+      "file": "data/units/g1/english/donga-yoon/lesson7.json",
+      "refs": {
+        "donga-yoon": "Lesson 7 (108~123쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-culture",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "다양한 문화의 이해",
+      "file": "data/units/g1/social/common/culture.json",
+      "refs": {
+        "miraen-son": "Ⅷ 다양한 문화의 이해 (150~165쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-democracy",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "민주주의와 시민",
+      "file": "data/units/g1/social/common/democracy.json",
+      "refs": {
+        "miraen-son": "Ⅸ 민주주의와 시민 (168~183쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-election",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "정치과정과 시민 참여",
+      "file": "data/units/g1/social/common/election.json",
+      "refs": {
+        "miraen-son": "Ⅹ 정치과정과 시민 참여 (186~201쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-law",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "일상생활과 법",
+      "file": "data/units/g1/social/common/law.json",
+      "refs": {
+        "miraen-son": "Ⅺ 일상생활과 법 (204~219쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-rights",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "인권과 기본권",
+      "file": "data/units/g1/social/common/rights.json",
+      "refs": {
+        "miraen-son": "Ⅻ 인권과 기본권 (222~238쪽)"
+      }
+    },
+    {
+      "id": "g1-kor-jeong-1-2-u2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "korean",
+      "publisher": "chunjaetb-jeong",
+      "title": "2. 추론하며 읽고 듣기",
+      "file": "data/units/g1/korean/chunjaetb-jeong/unit2-inference.json",
+      "refs": {
+        "chunjaetb-jeong": "국어 1-2 2단원 추론하며 읽고 듣기 (80~119쪽)"
+      }
+    },
+    {
+      "id": "g1-kor-jeong-1-2-u3",
+      "grade": 1,
+      "semester": 2,
+      "subject": "korean",
+      "publisher": "chunjaetb-jeong",
+      "title": "3. 단어의 세계",
+      "file": "data/units/g1/korean/chunjaetb-jeong/unit3-words.json",
+      "refs": {
+        "chunjaetb-jeong": "국어 1-2 3단원 단어의 세계 (120~165쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-3-1",
+      "grade": 1,
+      "semester": 2,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅲ-1 인권은 왜 소중한가?",
+      "file": "data/units/g1/moral/donga-noh/3-1-human-rights.json",
+      "refs": {
+        "donga-noh": "도덕① Ⅲ-1 인권은 왜 소중한가? (116~127쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-3-2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅲ-2 다양한 문화와 어떻게 공존할까?",
+      "file": "data/units/g1/moral/donga-noh/3-2-culture.json",
+      "refs": {
+        "donga-noh": "도덕① Ⅲ-2 다양한 문화와 어떻게 공존할까? (130~145쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-3-3",
+      "grade": 1,
+      "semester": 2,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅲ-3 통일은 어떤 의미가 있을까?",
+      "file": "data/units/g1/moral/donga-noh/3-3-unification.json",
+      "refs": {
+        "donga-noh": "도덕① Ⅲ-3 통일은 어떤 의미가 있을까? (148~163쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-4-1",
+      "grade": 1,
+      "semester": 2,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅳ-1 도덕적 고려의 대상은 어디까지일까?",
+      "file": "data/units/g1/moral/donga-noh/4-1-moral-consideration.json",
+      "refs": {
+        "donga-noh": "도덕① Ⅳ-1 도덕적 고려의 대상은 어디까지일까? (168~179쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-4-2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅳ-2 생명체는 왜 소중한가?",
+      "file": "data/units/g1/moral/donga-noh/4-2-life.json",
+      "refs": {
+        "donga-noh": "도덕① Ⅳ-2 생명체는 왜 소중한가? (182~193쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-2-2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[가정] Ⅱ-2 청소년의 영양과 식생활",
+      "file": "data/units/g1/techhome/donga-wang/2-2-nutrition.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅱ-2 청소년의 영양과 식생활 (58~69쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-2-3",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[가정] Ⅱ-3 청소년의 의복과 자기표현",
+      "file": "data/units/g1/techhome/donga-wang/2-3-clothing.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅱ-3 청소년의 의복과 자기표현 (70~83쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-2-4",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[가정] Ⅱ-4 주생활과 주거 공간 구성",
+      "file": "data/units/g1/techhome/donga-wang/2-4-housing.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅱ-4 주생활과 주거 공간 구성 (84~96쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-3-2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[가정] Ⅲ-2 청소년의 소비 생활",
+      "file": "data/units/g1/techhome/donga-wang/3-2-consumer.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅲ-2 청소년의 소비 생활 (112~126쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-6-1",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[기술] Ⅵ-1 친환경 에너지의 이해",
+      "file": "data/units/g1/techhome/donga-wang/6-1-green-energy.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅵ-1 친환경 에너지의 이해 (206~209쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-6-2",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "[기술] Ⅵ-2 수송 기술의 이해",
+      "file": "data/units/g1/techhome/donga-wang/6-2-transport.json",
+      "refs": {
+        "donga-wang": "기술·가정① Ⅵ-2 수송 기술의 이해 (218~228쪽)"
+      }
+    }
+  ]
+}

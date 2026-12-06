@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 138" role="img" aria-label="같은 시각에 관측한 태양: 1일째, 3일째, 5일째로 갈수록 흑점의 위치가 왼쪽(동)에서 오른쪽(서)으로 옮겨 간다">
+    <circle cx="60" cy="64" r="44" fill="#ffb703"/>
+    <ellipse cx="26.3" cy="56" rx="3.9" ry="6" fill="#7a4a00"/>
+    <text x="60" y="128" text-anchor="middle">1일째</text>
+    <circle cx="170" cy="64" r="44" fill="#ffb703"/>
+    <ellipse cx="155" cy="56" rx="5.6" ry="6" fill="#7a4a00"/>
+    <text x="170" y="128" text-anchor="middle">3일째</text>
+    <circle cx="280" cy="64" r="44" fill="#ffb703"/>
+    <ellipse cx="287.6" cy="56" rx="5.9" ry="6" fill="#7a4a00"/>
+    <text x="280" y="128" text-anchor="middle">5일째</text>
+    <text x="14" y="20" text-anchor="middle" class="mut">동</text>
+    <text x="326" y="20" text-anchor="middle" class="mut">서</text></svg>

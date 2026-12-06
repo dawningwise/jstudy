@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 238" role="img" aria-label="같은 유권자(A당 지지 10명, B당 지지 15명)를 반듯하게 나누면 A당 2곳 B당 3곳에서 이기지만, 게리맨더링으로 선거구를 이상하게 나누면 A당이 3곳에서 이김">
+  <text x="90" y="24" text-anchor="middle" class="tb">반듯하게 나눈 선거구</text>
+  <rect x="30" y="36" width="24" height="24" class="f2"/>
+  <rect x="54" y="36" width="24" height="24" class="f4"/>
+  <rect x="78" y="36" width="24" height="24" class="f0"/>
+  <rect x="102" y="36" width="24" height="24" class="f2"/>
+  <rect x="126" y="36" width="24" height="24" class="f4"/>
+  <rect x="30" y="60" width="24" height="24" class="f2"/>
+  <rect x="54" y="60" width="24" height="24" class="f4"/>
+  <rect x="78" y="60" width="24" height="24" class="f0"/>
+  <rect x="102" y="60" width="24" height="24" class="f2"/>
+  <rect x="126" y="60" width="24" height="24" class="f4"/>
+  <rect x="30" y="84" width="24" height="24" class="f2"/>
+  <rect x="54" y="84" width="24" height="24" class="f4"/>
+  <rect x="78" y="84" width="24" height="24" class="f0"/>
+  <rect x="102" y="84" width="24" height="24" class="f2"/>
+  <rect x="126" y="84" width="24" height="24" class="f4"/>
+  <rect x="30" y="108" width="24" height="24" class="f2"/>
+  <rect x="54" y="108" width="24" height="24" class="f4"/>
+  <rect x="78" y="108" width="24" height="24" class="f0"/>
+  <rect x="102" y="108" width="24" height="24" class="f2"/>
+  <rect x="126" y="108" width="24" height="24" class="f4"/>
+  <rect x="30" y="132" width="24" height="24" class="f2"/>
+  <rect x="54" y="132" width="24" height="24" class="f4"/>
+  <rect x="78" y="132" width="24" height="24" class="f0"/>
+  <rect x="102" y="132" width="24" height="24" class="f2"/>
+  <rect x="126" y="132" width="24" height="24" class="f4"/>
+  <circle cx="42" cy="48" r="6" class="k-pen"/>
+  <circle cx="66" cy="48" r="6" class="k-pen"/>
+  <circle cx="90" cy="48" r="5.5" class="ln"/>
+  <circle cx="114" cy="48" r="5.5" class="ln"/>
+  <circle cx="138" cy="48" r="5.5" class="ln"/>
+  <circle cx="42" cy="72" r="6" class="k-pen"/>
+  <circle cx="66" cy="72" r="6" class="k-pen"/>
+  <circle cx="90" cy="72" r="5.5" class="ln"/>
+  <circle cx="114" cy="72" r="5.5" class="ln"/>
+  <circle cx="138" cy="72" r="5.5" class="ln"/>
+  <circle cx="42" cy="96" r="6" class="k-pen"/>
+  <circle cx="66" cy="96" r="6" class="k-pen"/>
+  <circle cx="90" cy="96" r="5.5" class="ln"/>
+  <circle cx="114" cy="96" r="5.5" class="ln"/>
+  <circle cx="138" cy="96" r="5.5" class="ln"/>
+  <circle cx="42" cy="120" r="6" class="k-pen"/>
+  <circle cx="66" cy="120" r="6" class="k-pen"/>
+  <circle cx="90" cy="120" r="5.5" class="ln"/>
+  <circle cx="114" cy="120" r="5.5" class="ln"/>
+  <circle cx="138" cy="120" r="5.5" class="ln"/>
+  <circle cx="42" cy="144" r="6" class="k-pen"/>
+  <circle cx="66" cy="144" r="6" class="k-pen"/>
+  <circle cx="90" cy="144" r="5.5" class="ln"/>
+  <circle cx="114" cy="144" r="5.5" class="ln"/>
+  <circle cx="138" cy="144" r="5.5" class="ln"/>
+  <path d="M54 36L54 60 M30 36L30 60 M30 36L54 36 M78 36L78 60 M54 36L78 36 M102 36L102 60 M78 36L102 36 M126 36L126 60 M102 36L126 36 M150 36L150 60 M126 36L150 36 M54 60L54 84 M30 60L30 84 M78 60L78 84 M102 60L102 84 M126 60L126 84 M150 60L150 84 M54 84L54 108 M30 84L30 108 M78 84L78 108 M102 84L102 108 M126 84L126 108 M150 84L150 108 M54 108L54 132 M30 108L30 132 M78 108L78 132 M102 108L102 132 M126 108L126 132 M150 108L150 132 M54 132L54 156 M30 156L54 156 M30 132L30 156 M78 132L78 156 M54 156L78 156 M102 132L102 156 M78 156L102 156 M126 132L126 156 M102 156L126 156 M150 132L150 156 M126 156L150 156" class="s-red" stroke-linecap="square"/>
+  <text x="90" y="180" text-anchor="middle" class="tb">A당 2곳 : B당 3곳</text>
+  <text x="286" y="24" text-anchor="middle" class="tr">게리맨더링</text>
+  <rect x="226" y="36" width="24" height="24" class="f4"/>
+  <rect x="250" y="36" width="24" height="24" class="f4"/>
+  <rect x="274" y="36" width="24" height="24" class="f4"/>
+  <rect x="298" y="36" width="24" height="24" class="f4"/>
+  <rect x="226" y="60" width="24" height="24" class="f4"/>
+  <rect x="250" y="60" width="24" height="24" class="f2"/>
+  <rect x="226" y="84" width="24" height="24" class="f2"/>
+  <rect x="250" y="84" width="24" height="24" class="f2"/>
+  <rect x="274" y="60" width="24" height="24" class="f2"/>
+  <rect x="298" y="60" width="24" height="24" class="f2"/>
+  <rect x="226" y="108" width="24" height="24" class="f4"/>
+  <rect x="250" y="108" width="24" height="24" class="f4"/>
+  <rect x="226" y="132" width="24" height="24" class="f4"/>
+  <rect x="274" y="108" width="24" height="24" class="f4"/>
+  <rect x="298" y="108" width="24" height="24" class="f4"/>
+  <rect x="322" y="36" width="24" height="24" class="f0"/>
+  <rect x="322" y="60" width="24" height="24" class="f0"/>
+  <rect x="322" y="84" width="24" height="24" class="f0"/>
+  <rect x="298" y="84" width="24" height="24" class="f0"/>
+  <rect x="274" y="84" width="24" height="24" class="f0"/>
+  <rect x="250" y="132" width="24" height="24" class="f2"/>
+  <rect x="274" y="132" width="24" height="24" class="f2"/>
+  <rect x="298" y="132" width="24" height="24" class="f2"/>
+  <rect x="322" y="132" width="24" height="24" class="f2"/>
+  <rect x="322" y="108" width="24" height="24" class="f2"/>
+  <circle cx="238" cy="48" r="6" class="k-pen"/>
+  <circle cx="262" cy="48" r="6" class="k-pen"/>
+  <circle cx="286" cy="48" r="5.5" class="ln"/>
+  <circle cx="310" cy="48" r="5.5" class="ln"/>
+  <circle cx="238" cy="72" r="6" class="k-pen"/>
+  <circle cx="262" cy="72" r="6" class="k-pen"/>
+  <circle cx="238" cy="96" r="6" class="k-pen"/>
+  <circle cx="262" cy="96" r="6" class="k-pen"/>
+  <circle cx="286" cy="72" r="5.5" class="ln"/>
+  <circle cx="310" cy="72" r="5.5" class="ln"/>
+  <circle cx="238" cy="120" r="6" class="k-pen"/>
+  <circle cx="262" cy="120" r="6" class="k-pen"/>
+  <circle cx="238" cy="144" r="6" class="k-pen"/>
+  <circle cx="286" cy="120" r="5.5" class="ln"/>
+  <circle cx="310" cy="120" r="5.5" class="ln"/>
+  <circle cx="334" cy="48" r="5.5" class="ln"/>
+  <circle cx="334" cy="72" r="5.5" class="ln"/>
+  <circle cx="334" cy="96" r="5.5" class="ln"/>
+  <circle cx="310" cy="96" r="5.5" class="ln"/>
+  <circle cx="286" cy="96" r="5.5" class="ln"/>
+  <circle cx="262" cy="144" r="6" class="k-pen"/>
+  <circle cx="286" cy="144" r="5.5" class="ln"/>
+  <circle cx="310" cy="144" r="5.5" class="ln"/>
+  <circle cx="334" cy="144" r="5.5" class="ln"/>
+  <circle cx="334" cy="120" r="5.5" class="ln"/>
+  <path d="M226 36L226 60 M226 36L250 36 M250 60L274 60 M250 36L274 36 M274 60L298 60 M274 36L298 36 M322 36L322 60 M298 60L322 60 M298 36L322 36 M250 60L250 84 M226 84L250 84 M226 60L226 84 M226 108L250 108 M226 84L226 108 M274 84L274 108 M250 108L274 108 M274 84L298 84 M322 60L322 84 M298 84L322 84 M226 108L226 132 M250 132L274 132 M250 132L250 156 M226 156L250 156 M226 132L226 156 M274 132L298 132 M322 108L322 132 M298 132L322 132 M346 36L346 60 M322 36L346 36 M346 60L346 84 M346 84L346 108 M322 108L346 108 M298 108L322 108 M274 108L298 108 M250 156L274 156 M274 156L298 156 M298 156L322 156 M346 132L346 156 M322 156L346 156 M346 108L346 132" class="s-red" stroke-linecap="square"/>
+  <text x="286" y="180" text-anchor="middle" class="tr">A당 3곳 : B당 2곳</text>
+  <circle cx="70" cy="204" r="6" class="k-pen"/>
+  <text x="81" y="208.5">A당 지지 10명</text>
+  <circle cx="216" cy="204" r="5.5" class="ln"/>
+  <text x="227" y="208.5">B당 지지 15명</text>
+  <line x1="110" y1="228" x2="140" y2="228" class="s-red"/>
+  <text x="150" y="232.5">선거구 경계 (한 선거구 = 5칸)</text>
+</svg>

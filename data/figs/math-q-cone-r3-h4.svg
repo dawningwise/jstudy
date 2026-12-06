@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 184" role="img" aria-label="밑면의 반지름이 3 cm, 높이가 4 cm인 원뿔">
+  <path d="M160 20 L70 140 A90 16 0 0 0 250 140 Z" class="f1"/>
+  <path d="M70 140 A90 16 0 0 1 250 140" class="ln thin dash"/>
+  <circle cx="160" cy="140" r="2.5" class="k-ink"/>
+  <line x1="160" y1="140" x2="250" y2="140"/>
+  <text x="205" y="174" text-anchor="middle">3 cm</text>
+  <line x1="160" y1="20" x2="160" y2="140" class="ln dash"/>
+  <polyline points="160,131 169,131 169,140" class="ln thin"/>
+  <text x="152" y="90" text-anchor="end">4 cm</text>
+</svg>

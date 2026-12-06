@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 100" role="img" aria-label="한 물체에 오른쪽으로 5 N, 왼쪽으로 3 N의 힘이 작용하는 모습">
+    <rect x="130" y="35" width="40" height="40" class="f2"/>
+    <line x1="170" y1="55" x2="241" y2="55" class="s-pen"/><polygon points="250,55 240,60 240,50" class="k-pen"/>
+    <text x="256" y="59">5 N</text>
+    <line x1="130" y1="55" x2="91" y2="55" class="s-pen"/><polygon points="82,55 92,50 92,60" class="k-pen"/>
+    <text x="76" y="59" text-anchor="end">3 N</text>
+    <line x1="20" y1="75" x2="300" y2="75" class="thin"/></svg>

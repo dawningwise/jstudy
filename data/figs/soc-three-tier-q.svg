@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 172" role="img" aria-label="심급 제도: 1심 판결에 불복하면 (가)를 거쳐 2심, 2심 판결에 불복하면 (나)를 거쳐 3심 대법원으로">
+  <rect x="10" y="112" width="110" height="50" rx="6" class="f0"/>
+  <text x="65" y="133" text-anchor="middle" class="tb">1심</text>
+  <text x="65" y="150" text-anchor="middle">지방 법원</text>
+  <rect x="145" y="66" width="110" height="50" rx="6" class="f0"/>
+  <text x="200" y="87" text-anchor="middle" class="tb">2심</text>
+  <text x="200" y="104" text-anchor="middle">고등 법원 등</text>
+  <rect x="280" y="20" width="110" height="50" rx="6" class="f1"/>
+  <text x="335" y="41" text-anchor="middle" class="tb">3심</text>
+  <text x="335" y="58" text-anchor="middle">대법원</text>
+  <polyline points="65,112 65,91 136,91" class="ln"/>
+  <polygon points="144.0,91.0 135.0,95.5 135.0,86.5" class="k-ink"/>
+  <polyline points="200,66 200,45 271,45" class="ln"/>
+  <polygon points="279.0,45.0 270.0,49.5 270.0,40.5" class="k-ink"/>
+  <text x="104" y="84" text-anchor="middle" class="tb">(가)</text>
+  <text x="239" y="38" text-anchor="middle" class="tb">(나)</text>
+  <text x="328" y="134" text-anchor="middle" class="mut">판결에 불복하면</text>
+  <text x="328" y="152" text-anchor="middle" class="mut">윗급 법원으로</text>
+</svg>

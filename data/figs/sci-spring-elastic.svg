@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 162" role="img" aria-label="벽에 고정한 용수철을 손으로 오른쪽으로 당기면 용수철의 탄성력은 왼쪽으로 작용한다">
+    <rect x="20" y="40" width="12" height="80" class="f4"/>
+    <polyline points="32,80 44,80 51.6,70 66.8,90 82,70 97.2,90 112.4,70 127.6,90 142.8,70 158,90 173.2,70 188.4,90 196,80 204,80" class="ln"/>
+    <rect x="204" y="68" width="14" height="24" rx="3" class="f2"/>
+    <line x1="218" y1="80" x2="297" y2="80" class="s-red"/><polygon points="306,80 296,85 296,75" class="k-red"/>
+    <text x="262" y="66" text-anchor="middle" class="tr">손이 당기는 힘</text>
+    <line x1="211" y1="106" x2="140" y2="106" class="s-pen"/><polygon points="131,106 141,101 141,111" class="k-pen"/>
+    <text x="171" y="128" text-anchor="middle" class="tp">탄성력</text>
+    <text x="170" y="152" text-anchor="middle" class="mut">탄성력은 변형시킨 힘과 반대 방향</text></svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 196" role="img" aria-label="평균은 고르게 나눈 값: 4, 8, 6, 2에서 넘치는 부분을 모자란 곳에 옮기면 모두 5가 된다">
+  <line x1="30" y1="170" x2="256" y2="170"/>
+  <rect x="40" y="106" width="40" height="64" class="f1"/>
+  <rect x="40" y="90" width="40" height="16" class="ln dash"/>
+  <text x="60" y="188" text-anchor="middle" class="tb">4</text>
+  <rect x="94" y="90" width="40" height="80" class="f1"/>
+  <rect x="94" y="42" width="40" height="48" class="f3"/>
+  <text x="114" y="188" text-anchor="middle" class="tb">8</text>
+  <rect x="148" y="90" width="40" height="80" class="f1"/>
+  <rect x="148" y="74" width="40" height="16" class="f3"/>
+  <text x="168" y="188" text-anchor="middle" class="tb">6</text>
+  <rect x="202" y="138" width="40" height="32" class="f1"/>
+  <rect x="202" y="90" width="40" height="48" class="ln dash"/>
+  <text x="222" y="188" text-anchor="middle" class="tb">2</text>
+  <line x1="30" y1="90" x2="250" y2="90" class="s-red"/>
+  <text x="256" y="95" class="tr">평균 5</text>
+  <text x="262" y="124">넘치는 만큼(빨강)을</text>
+  <text x="262" y="142">모자란 곳(점선)에</text>
+  <text x="262" y="160">옮기면 모두 5</text>
+  <text x="262" y="36" class="mut">(4+8+6+2)÷4</text>
+  <text x="262" y="54" class="mut">= 20÷4 = 5</text>
+</svg>

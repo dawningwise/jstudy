@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 234" role="img" aria-label="기본권의 구조: (가)를 바탕으로 자유권, 평등권, 참정권, 사회권, 청구권이 세워져 있음">
+  <polygon points="14,64 386,64 200,10" class="f2"/>
+  <text x="200" y="42" text-anchor="middle" class="tl">기본권</text>
+  <text x="200" y="59" text-anchor="middle" class="mut">헌법이 보장하는 인권</text>
+  <rect x="14" y="70" width="72" height="100" rx="3" class="f1"/>
+  <text x="50" y="99" text-anchor="middle" class="tb">자유권</text>
+  <text x="50" y="133" text-anchor="middle">자유롭게</text>
+  <text x="50" y="150" text-anchor="middle">생활</text>
+  <rect x="89" y="70" width="72" height="100" rx="3" class="f1"/>
+  <text x="125" y="99" text-anchor="middle" class="tb">평등권</text>
+  <text x="125" y="133" text-anchor="middle">차별받지</text>
+  <text x="125" y="150" text-anchor="middle">않음</text>
+  <rect x="164" y="70" width="72" height="100" rx="3" class="f1"/>
+  <text x="200" y="99" text-anchor="middle" class="tb">참정권</text>
+  <text x="200" y="133" text-anchor="middle">정치에</text>
+  <text x="200" y="150" text-anchor="middle">참여</text>
+  <rect x="239" y="70" width="72" height="100" rx="3" class="f1"/>
+  <text x="275" y="99" text-anchor="middle" class="tb">사회권</text>
+  <text x="275" y="133" text-anchor="middle">인간다운</text>
+  <text x="275" y="150" text-anchor="middle">생활 요구</text>
+  <rect x="314" y="70" width="72" height="100" rx="3" class="f1"/>
+  <text x="350" y="99" text-anchor="middle" class="tb">청구권</text>
+  <text x="350" y="133" text-anchor="middle">침해 시</text>
+  <text x="350" y="150" text-anchor="middle">구제 요구</text>
+  <rect x="14" y="176" width="372" height="50" rx="3" class="f2"/>
+  <text x="200" y="197" text-anchor="middle" class="tl">(가)</text>
+  <text x="200" y="214" text-anchor="middle" class="mut">모든 기본권의 바탕</text>
+</svg>

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 196" role="img" aria-label="밑면에 정육면체 8개를 깔고 3층으로 쌓으면 24개: 기둥의 부피는 밑넓이 곱하기 높이">
+  <polygon points="43,158.4 147,182.8 147,155.4 43,131" class="f2"/>
+  <polygon points="147,182.8 177,161.6 177,134.2 147,155.4" class="f2"/>
+  <polygon points="43,131 147,155.4 147,128 43,103.6" class="f1"/>
+  <polygon points="147,155.4 177,134.2 177,106.8 147,128" class="f1"/>
+  <polygon points="43,103.6 147,128 147,100.6 43,76.1" class="f1"/>
+  <polygon points="147,128 177,106.8 177,79.4 147,100.6" class="f1"/>
+  <polygon points="43,76.1 147,100.6 177,79.4 73,55" class="f1"/>
+  <line x1="69" y1="164.5" x2="69" y2="82.2" class="thin"/>
+  <line x1="69" y1="82.2" x2="99" y2="61.1" class="thin"/>
+  <line x1="95" y1="170.6" x2="95" y2="88.3" class="thin"/>
+  <line x1="95" y1="88.3" x2="125" y2="67.2" class="thin"/>
+  <line x1="121" y1="176.7" x2="121" y2="94.4" class="thin"/>
+  <line x1="121" y1="94.4" x2="151" y2="73.3" class="thin"/>
+  <line x1="162" y1="172.2" x2="162" y2="90" class="thin"/>
+  <line x1="58" y1="65.6" x2="162" y2="90" class="thin"/>
+  <line x1="43" y1="131" x2="147" y2="155.4" class="thin"/>
+  <line x1="147" y1="155.4" x2="177" y2="134.2" class="thin"/>
+  <line x1="43" y1="103.6" x2="147" y2="128" class="thin"/>
+  <line x1="147" y1="128" x2="177" y2="106.8" class="thin"/>
+  <text x="226" y="52" class="tb">한 층 = 밑넓이</text>
+  <text x="226" y="72">4 × 2 = 8개</text>
+  <text x="226" y="104" class="tb">높이만큼 쌓기</text>
+  <text x="226" y="124">3층</text>
+  <text x="226" y="160" class="tr">부피 = 8 × 3</text>
+  <text x="270" y="180" class="tr">= 24</text>
+</svg>

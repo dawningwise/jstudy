@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="밑면은 한 변이 6 cm인 정사각형이고 옆면은 높이가 5 cm인 이등변삼각형인 정사각뿔">
+  <polygon points="74.6,169 215.5,179.2 160,59.8" class="f1" stroke-linejoin="round"/>
+  <polygon points="160,59.8 215.5,179.2 245.4,131" class="f1" stroke-linejoin="round"/>
+  <polygon points="104.5,120.8 74.6,169 160,59.8" class="f1" stroke-linejoin="round"/>
+  <line x1="104.5" y1="120.8" x2="245.4" y2="131" class="thin dash"/>
+  <line x1="215.5" y1="179.2" x2="245.4" y2="131" class="ln"/>
+  <line x1="215.5" y1="179.2" x2="74.6" y2="169" class="ln"/>
+  <line x1="74.6" y1="169" x2="104.5" y2="120.8" class="ln"/>
+  <line x1="215.5" y1="179.2" x2="160" y2="59.8" class="ln"/>
+  <line x1="74.6" y1="169" x2="160" y2="59.8" class="ln"/>
+  <line x1="245.4" y1="131" x2="160" y2="59.8" class="ln"/>
+  <line x1="104.5" y1="120.8" x2="160" y2="59.8" class="ln"/>
+  <line x1="160" y1="59.8" x2="145" y2="174.1" class="s-red"/>
+  <polyline points="137.1,173.5 138.1,165.6 146.1,166.2" class="ln thin"/>
+  <text x="154.4" y="159.8" class="tr">5 cm</text>
+  <text x="115" y="196.1" text-anchor="middle">6 cm</text>
+  <text x="240.4" y="171.1">6 cm</text>
+</svg>

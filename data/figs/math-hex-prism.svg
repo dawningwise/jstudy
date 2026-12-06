@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 200" role="img" aria-label="육각기둥">
+  <polygon points="201,175.4 216,154.4 216,52.2 201,73.2" class="f1" stroke-linejoin="round"/>
+  <polygon points="145,78.8 145,181 201,175.4 201,73.2" class="f1" stroke-linejoin="round"/>
+  <polygon points="104,63.4 104,165.6 145,181 145,78.8" class="f1" stroke-linejoin="round"/>
+  <polygon points="145,78.8 201,73.2 216,52.2 175,36.8 119,42.5 104,63.4" class="f2" stroke-linejoin="round"/>
+  <line x1="104" y1="165.6" x2="119" y2="144.6" class="thin dash"/>
+  <line x1="119" y1="144.6" x2="175" y2="139" class="thin dash"/>
+  <line x1="216" y1="154.4" x2="175" y2="139" class="thin dash"/>
+  <line x1="175" y1="139" x2="175" y2="36.8" class="thin dash"/>
+  <line x1="119" y1="144.6" x2="119" y2="42.5" class="thin dash"/>
+  <line x1="216" y1="154.4" x2="201" y2="175.4" class="ln"/>
+  <line x1="201" y1="175.4" x2="145" y2="181" class="ln"/>
+  <line x1="145" y1="181" x2="104" y2="165.6" class="ln"/>
+  <line x1="216" y1="154.4" x2="216" y2="52.2" class="ln"/>
+  <line x1="216" y1="52.2" x2="201" y2="73.2" class="ln"/>
+  <line x1="201" y1="175.4" x2="201" y2="73.2" class="ln"/>
+  <line x1="216" y1="52.2" x2="175" y2="36.8" class="ln"/>
+  <line x1="145" y1="181" x2="145" y2="78.8" class="ln"/>
+  <line x1="201" y1="73.2" x2="145" y2="78.8" class="ln"/>
+  <line x1="104" y1="165.6" x2="104" y2="63.4" class="ln"/>
+  <line x1="145" y1="78.8" x2="104" y2="63.4" class="ln"/>
+  <line x1="104" y1="63.4" x2="119" y2="42.5" class="ln"/>
+  <line x1="119" y1="42.5" x2="175" y2="36.8" class="ln"/>
+</svg>

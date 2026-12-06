@@ -1,0 +1,168 @@
+/* VOICE: 친근하고 또렷하게. 중1이 혼자 써도 길을 잃지 않는 공부 노트
+   IDEA: 문제집 한 권. 파란 볼펜으로 풀고 선생님 빨간 펜으로 채점(맞으면 동그라미, 틀리면 빗금)
+   PICTURE: 첫 화면은 D-day 시험 카드와 과목 타일, 문제 화면은 채점되는 종이 한 장
+   COLOUR/TYPE: 종이 흰색 위 볼펜 파랑 #2350d8, 채점 빨강 #e0393e, 형광펜 노랑 #ffe15a / Gothic A1 + Nanum Pen Script
+   LAYOUT: 한 열 최대 720px, 아래 고정 탭 4개(홈·학습·시험대비·오답노트) */
+:root{color-scheme:light dark;
+  --bg:light-dark(#f3f1ea,#121419);
+  --paper:light-dark(#fff,#1c1f26);
+  --ink:light-dark(#1a1b1f,#eceef3);
+  --sub:light-dark(#5b5f6b,#a2a7b4);
+  --line:light-dark(#e2dfd5,#2f333d);
+  --deep:light-dark(#2350d8,#2b48b5);
+  --pen:light-dark(#2350d8,#8fa9ff);
+  --soft:light-dark(#e9eeff,#222a45);
+  --red:light-dark(#e0393e,#ff6d71);
+  --hl:light-dark(#ffe15a,#5c4d00);
+  --warn:light-dark(#fff6d6,#29251a);
+}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;overflow-x:clip;word-break:keep-all;overflow-wrap:anywhere}
+a{color:inherit}
+.top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;gap:12px;padding:calc(10px + env(safe-area-inset-top)) max(16px,env(safe-area-inset-right)) 10px max(16px,env(safe-area-inset-left));background:var(--deep);color:#fff}
+.brand{font-weight:800;text-decoration:none;font-size:17px;min-height:32px;display:flex;align-items:center}
+#who{font-size:14px;opacity:.9}
+main{max-width:720px;margin:0 auto;padding:12px max(16px,env(safe-area-inset-left)) calc(96px + env(safe-area-inset-bottom))}
+.tabs{position:fixed;left:0;right:0;bottom:0;z-index:5;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));background:var(--paper);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom)}
+.tabs a{display:flex;align-items:center;justify-content:center;min-height:58px;text-decoration:none;font-size:15px;color:var(--sub);font-weight:600}
+.tabs a.on{color:var(--pen);box-shadow:inset 0 3px 0 var(--pen)}
+h1{font-size:32px;line-height:1.1;margin:6px 0 6px;text-wrap:balance}
+h2{font-size:20px;margin:28px 0 10px}
+h3{font-size:18px;line-height:1.35;margin:0 0 10px;display:flex;gap:8px;align-items:center}
+.sub{color:var(--sub);font-size:14px;margin:0 0 14px}
+.refline{display:inline-block;margin:-6px 0 12px;padding:4px 10px;border-radius:8px;background:var(--soft);color:var(--pen);font-size:14px;font-weight:700}
+.lead{font-size:17px;margin:0 0 8px}
+small{color:var(--sub);font-size:13px}
+mark{background:linear-gradient(transparent 50%,var(--hl) 50%);color:inherit;padding:0 2px}
+.loading,.empty{padding:28px 16px;text-align:center;color:var(--sub);background:var(--paper);border:1px dashed var(--line);border-radius:14px;margin:12px 0}
+
+.setup{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.setup label{flex:1 1 140px;display:grid;gap:4px;font-size:13px;color:var(--sub)}
+select,input{font:inherit;font-size:16px;min-height:44px;padding:8px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);width:100%}
+:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+
+.exam{display:block;text-decoration:none;background:var(--deep);color:#fff;border-radius:20px;padding:20px;margin:0 0 12px;position:relative;overflow:hidden}
+.exam::after{content:"";position:absolute;right:-40px;top:-40px;width:180px;height:180px;border-radius:50%;border:24px solid rgba(255,255,255,.08)}
+.exam-t span{display:block;font-size:14px;opacity:.85}
+.exam-t b{font-size:26px;line-height:1.2}
+.dday{font-family:"Nanum Pen Script",cursive;font-size:clamp(64px,22vw,104px);line-height:.9;margin:10px 0 8px;color:#ffe15a}
+.exam-s{display:flex;flex-wrap:wrap;gap:6px}
+.exam-s span{font-size:13px;padding:3px 10px;border-radius:99px;background:rgba(255,255,255,.18)}
+.exam .note{margin:14px 0 0;font-size:13px;background:rgba(0,0,0,.2);padding:8px 10px;border-radius:8px}
+
+.subjects{display:grid;grid-template-columns:repeat(auto-fill,minmax(140px,1fr));gap:10px}
+.subj{display:grid;gap:2px;padding:16px;border-radius:14px;background:var(--paper);border:1px solid var(--line);text-decoration:none;min-height:84px}
+.subj b{font-size:18px;display:flex;align-items:center;gap:8px}
+.subj b::before{content:"";width:12px;height:12px;border-radius:50%;background:var(--c)}
+.subj span{font-size:13px;color:var(--sub)}
+.wrongbox{display:block;margin-top:16px;padding:16px;border-radius:14px;background:var(--paper);border:1.5px solid var(--red);text-decoration:none}
+.wrongbox b{color:var(--red)}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding:2px 2px 6px;margin-bottom:8px}
+.chips a{flex:none;display:flex;align-items:center;padding:0 18px;min-height:44px;border-radius:99px;background:var(--paper);border:1px solid var(--line);text-decoration:none;font-weight:600}
+.chips a.on{background:var(--deep);color:#fff;border-color:var(--deep)}
+.units{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.units a{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:center;padding:16px;background:var(--paper);border:1px solid var(--line);border-radius:14px;text-decoration:none}
+.units .bar{grid-column:1/-1}
+.tag{font-size:12px;padding:2px 8px;border-radius:6px;background:var(--soft);color:var(--pen);font-weight:700;white-space:nowrap}
+.bar{height:8px;border-radius:9px;background:var(--line);overflow:hidden}
+.bar i{display:block;height:100%;background:var(--pen);border-radius:9px;transition:width .4s}
+.back{display:inline-flex;align-items:center;min-height:44px;color:var(--sub);text-decoration:none;font-size:14px}
+
+.card{scroll-margin-top:72px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:18px;margin:12px 0}
+.card p{margin:0 0 8px}
+.card.warn{background:var(--warn);border-color:light-dark(#efd677,#4d4214)}
+.no{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--deep);color:#fff;font-size:14px;flex:none}
+.card.warn .no{background:var(--red)}
+/* 마인드맵: 세로 줄기에서 가지가 뻗고, 가지마다 잎이 오른쪽으로 달린다 */
+.mm{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:16px 14px 10px;margin:14px 0}
+.mm-head{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between}
+.mm-root{display:inline-block;padding:10px 16px;border-radius:14px;background:var(--deep);color:#fff;font-weight:800;font-size:17px;line-height:1.3}
+.mm-toggle{min-height:44px;padding:0 14px;border-radius:99px;border:1.5px solid var(--line);background:var(--paper);color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.mm-toggle[aria-pressed=true]{background:var(--hl);border-color:var(--hl)}
+.mm-br{list-style:none;margin:0 0 0 22px;padding:10px 0 0;border-left:3px solid var(--line)}
+.mm-br>li{position:relative;display:grid;grid-template-columns:minmax(0,9.5em) minmax(0,1fr);gap:8px 12px;align-items:center;padding:8px 0 8px 18px}
+.mm-br>li::before{content:"";position:absolute;left:0;top:50%;width:18px;border-top:3px solid var(--c)}
+.mm-node{min-height:44px;padding:6px 12px;border-radius:12px;border:2.5px solid var(--c);background:var(--paper);color:var(--ink);font:inherit;font-weight:800;font-size:15px;line-height:1.3;text-align:left;cursor:pointer}
+.mm-node:active{background:var(--soft)}
+.mm-node.warn{border-style:dashed}
+.mm-lf{list-style:none;margin:0;padding:2px 0 2px 12px;border-left:2px solid var(--c);display:grid;gap:4px}
+.mm-leaf{display:block;width:100%;text-align:left;min-height:32px;padding:4px 8px;border:0;border-radius:8px;background:none;color:var(--ink);font:inherit;font-size:14px;line-height:1.4;cursor:default}
+.mm.hiding .mm-leaf{cursor:pointer;color:transparent;background:var(--soft);user-select:none}
+.mm.hiding .mm-leaf mark{background:none}
+.mm.hiding .mm-leaf.shown{color:var(--ink);background:var(--warn)}
+.mm-tip{margin:8px 0 0;font-size:13px;color:var(--sub)}
+@media (max-width:420px){.mm-br>li{grid-template-columns:minmax(0,1fr)}.mm-br>li::before{top:30px}.mm-lf{margin-left:4px}}
+.formula{margin:10px 0;padding:12px 14px;border-radius:10px;background:var(--soft);font-weight:700;display:grid;gap:4px}
+/* 그림(data/figs/*.svg): 색은 아래 클래스만 써서 밝은/어두운 화면 모두 읽히게 */
+.fig{margin:12px 0 0;text-align:center}
+.fig svg{display:block;margin:0 auto;width:100%;max-width:340px;height:auto;overflow:visible}
+.fig text{fill:currentColor;font-size:13px;font-family:inherit}
+.fig .tb{font-weight:800}.fig .tl{font-size:15px;font-weight:800}.fig .mut{fill:var(--sub)}
+.fig .tp{fill:var(--pen);font-weight:700}.fig .tr{fill:var(--red);font-weight:700}
+.fig line,.fig .ln{stroke:currentColor;stroke-width:1.5;fill:none}
+.fig .thin{stroke-width:1}.fig .dash{stroke-dasharray:5 4}.fig .grid{stroke:var(--line);stroke-width:1}
+.fig .f0{fill:var(--paper);stroke:currentColor;stroke-width:1.5}
+.fig .f1{fill:var(--soft);stroke:var(--pen);stroke-width:2}
+.fig .f2{fill:var(--hl);stroke:var(--ink);stroke-width:1.5}
+.fig .f3{fill:var(--warn);stroke:var(--red);stroke-width:2}
+.fig .f4{fill:var(--line);stroke:var(--sub);stroke-width:1.5}
+.fig .s-pen{stroke:var(--pen);stroke-width:2.5;fill:none}.fig .s-red{stroke:var(--red);stroke-width:2.5;fill:none}
+.fig .k-pen{fill:var(--pen)}.fig .k-red{fill:var(--red)}.fig .k-ink{fill:currentColor}.fig .k-sub{fill:var(--sub)}
+.fig .poly{stroke:var(--red);stroke-width:2.5;fill:none}
+.explain .fig{margin-top:10px}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;margin:8px 0;font-size:15px}
+th,td{border:1px solid var(--line);padding:6px 10px;text-align:center;white-space:nowrap}
+th{background:var(--soft)}
+
+.dock{position:sticky;bottom:calc(62px + env(safe-area-inset-bottom));padding:14px 0 4px;background:linear-gradient(transparent,var(--bg) 35%);z-index:2}
+.btn{display:flex;align-items:center;justify-content:center;width:100%;min-height:52px;padding:10px 18px;border:0;border-radius:14px;background:var(--deep);color:#fff;font:inherit;font-weight:800;font-size:17px;text-decoration:none;cursor:pointer}
+.btn.ghost{background:var(--paper);color:var(--ink);border:1.5px solid var(--line)}
+.btn:disabled{opacity:.5}
+.row{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}.row>*{flex:1 1 160px}
+
+.qtop{display:flex;justify-content:space-between;align-items:center;font-weight:700}
+.paper{position:relative;margin-top:12px;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:24px 18px 18px}
+.qfrom{font-size:13px;color:var(--sub);margin:0 0 4px;padding-left:44px}
+.qtext{font-size:18px;margin:0 0 16px}
+.qtext b{color:var(--pen);margin-right:4px}
+.choices{display:grid;gap:8px}
+.ch{display:flex;gap:10px;align-items:flex-start;text-align:left;width:100%;min-height:52px;padding:12px 14px;border:1.5px solid var(--line);border-radius:12px;background:var(--paper);color:var(--ink);font:inherit;font-size:17px;cursor:pointer}
+.ch span{color:var(--pen);font-weight:800}
+.ch:not(:disabled):active{background:var(--soft)}
+.ch:disabled{cursor:default}
+.ch.right{border-color:var(--pen);background:var(--soft);font-weight:700}
+.ch.picked{border-color:var(--red);text-decoration:line-through;text-decoration-color:var(--red)}
+.ox{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ox .ch{justify-content:center;font-size:36px;font-weight:800;min-height:96px;align-items:center}
+.short{display:flex;gap:8px}.short .btn{width:auto;flex:none;min-height:44px}
+.mark{position:absolute;top:8px;left:4px;width:70px;height:70px;pointer-events:none;animation:draw .35s ease-out}
+.mark.o{border:5px solid var(--red);border-radius:50%;rotate:-12deg}
+.mark.x::before{content:"";position:absolute;left:32px;top:-8px;width:6px;height:86px;background:var(--red);border-radius:3px;rotate:35deg}
+@keyframes draw{from{opacity:0;scale:1.5}}
+.res{margin:18px 0 8px;font-size:17px}
+.res b{font-family:"Nanum Pen Script",cursive;font-size:32px;color:var(--red);margin-right:8px}
+.explain{padding:12px 14px;border-radius:10px;background:var(--warn);margin-bottom:14px}
+.explain b{color:var(--red);margin-right:6px}
+.end{text-align:center}
+.score{font-size:28px;font-weight:800}
+.pen{font-family:"Nanum Pen Script",cursive;color:var(--red);font-size:110px;line-height:1}
+
+.checklist{list-style:none;padding:0;margin:8px 0 0;display:grid;gap:12px}
+.checklist li{display:grid;grid-template-columns:minmax(0,1fr) auto auto;gap:4px 10px;align-items:center}
+.checklist li .bar{grid-column:1/-1}
+.checklist .ttl{font-weight:600;min-height:40px;display:flex;align-items:center}
+.checklist li.done .ttl{text-decoration:line-through;text-decoration-color:var(--red)}
+.mini{display:flex;align-items:center;font-size:14px;color:var(--pen);font-weight:700;padding:0 14px;border:1.5px solid var(--pen);border-radius:99px;min-height:40px;text-decoration:none;white-space:nowrap}
+.wl{padding-left:22px;margin:0}.wl li{margin-bottom:10px}
+.foot{margin-top:24px;font-size:13px;color:var(--sub);text-align:center}
+.linkbtn{background:none;border:0;color:var(--sub);text-decoration:underline;font:inherit;font-size:13px;min-height:44px;cursor:pointer}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+@media (max-width:600px){h1{font-size:28px}.paper{padding:24px 14px 16px}}
+.submock{margin-top:12px;min-height:48px;font-size:16px}
+.reset{margin:28px 0 12px;padding:16px;border:1px dashed var(--line);border-radius:14px;background:var(--paper)}
+.reset p{margin:0 0 10px}.reset-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.btn.danger{background:var(--red);color:#fff}

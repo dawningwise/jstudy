@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 236" role="img" aria-label="통학 시간 상대도수의 분포 그래프: 1반은 0.12, 0.4, 0.32, 0.16이고 2반은 0.1, 0.2, 0.4, 0.3">
+  <line x1="56" y1="156" x2="306" y2="156" class="grid"/>
+  <text x="50" y="160" text-anchor="end" class="mut">0.1</text>
+  <line x1="56" y1="122" x2="306" y2="122" class="grid"/>
+  <text x="50" y="126" text-anchor="end" class="mut">0.2</text>
+  <line x1="56" y1="88" x2="306" y2="88" class="grid"/>
+  <text x="50" y="92" text-anchor="end" class="mut">0.3</text>
+  <line x1="56" y1="54" x2="306" y2="54" class="grid"/>
+  <text x="50" y="58" text-anchor="end" class="mut">0.4</text>
+  <line x1="56" y1="190" x2="306" y2="190"/>
+  <line x1="56" y1="190" x2="56" y2="31"/>
+  <line x1="80" y1="190" x2="80" y2="194" class="thin"/>
+  <text x="80" y="208" text-anchor="middle">0</text>
+  <line x1="128" y1="190" x2="128" y2="194" class="thin"/>
+  <text x="128" y="208" text-anchor="middle">10</text>
+  <line x1="176" y1="190" x2="176" y2="194" class="thin"/>
+  <text x="176" y="208" text-anchor="middle">20</text>
+  <line x1="224" y1="190" x2="224" y2="194" class="thin"/>
+  <text x="224" y="208" text-anchor="middle">30</text>
+  <line x1="272" y1="190" x2="272" y2="194" class="thin"/>
+  <text x="272" y="208" text-anchor="middle">40</text>
+  <text x="306" y="226" text-anchor="end" class="mut">통학 시간(분)</text>
+  <text x="52" y="23" text-anchor="middle" class="mut">상대도수</text>
+  <polyline points="56,190 104,149.2 152,54 200,81.2 248,135.6 296,190" class="s-pen"/>
+  <circle cx="56" cy="190" r="3.5" class="k-pen"/>
+  <circle cx="104" cy="149.2" r="3.5" class="k-pen"/>
+  <circle cx="152" cy="54" r="3.5" class="k-pen"/>
+  <circle cx="200" cy="81.2" r="3.5" class="k-pen"/>
+  <circle cx="248" cy="135.6" r="3.5" class="k-pen"/>
+  <circle cx="296" cy="190" r="3.5" class="k-pen"/>
+  <polyline points="56,190 104,156 152,122 200,54 248,88 296,190" class="poly"/>
+  <rect x="52.5" y="186.5" width="7" height="7" class="k-red"/>
+  <rect x="100.5" y="152.5" width="7" height="7" class="k-red"/>
+  <rect x="148.5" y="118.5" width="7" height="7" class="k-red"/>
+  <rect x="196.5" y="50.5" width="7" height="7" class="k-red"/>
+  <rect x="244.5" y="84.5" width="7" height="7" class="k-red"/>
+  <rect x="292.5" y="186.5" width="7" height="7" class="k-red"/>
+  <line x1="240" y1="28" x2="262" y2="28" class="s-pen"/>
+  <circle cx="251" cy="28" r="3.5" class="k-pen"/>
+  <text x="268" y="33" class="tp">1반 (25명)</text>
+  <line x1="240" y1="48" x2="262" y2="48" class="poly"/>
+  <rect x="247.5" y="44.5" width="7" height="7" class="k-red"/>
+  <text x="268" y="53" class="tr">2반 (30명)</text>
+</svg>

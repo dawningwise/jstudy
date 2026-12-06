@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 230" role="img" aria-label="지구 위 여러 곳에 놓인 물체에 작용하는 중력: 모두 지구 중심을 향한다">
+    <circle cx="170" cy="122" r="70" fill="#4dabf7"/>
+    <circle cx="170" cy="122" r="3" class="k-ink"/>
+    <circle cx="170" cy="40" r="7" class="f2"/>
+    <line x1="170" y1="92" x2="170" y2="122" class="ln thin dash"/>
+    <line x1="170" y1="48" x2="170" y2="83" class="s-red"/><polygon points="170,92 165,82 175,82" class="k-red"/>
+    <circle cx="99" cy="163" r="7" class="f2"/>
+    <line x1="144" y1="137" x2="170" y2="122" class="ln thin dash"/>
+    <line x1="105.9" y1="159" x2="136.2" y2="141.5" class="s-red"/><polygon points="144,137 137.9,146.3 132.9,137.7" class="k-red"/>
+    <circle cx="241" cy="163" r="7" class="f2"/>
+    <line x1="196" y1="137" x2="170" y2="122" class="ln thin dash"/>
+    <line x1="234.1" y1="159" x2="203.8" y2="141.5" class="s-red"/><polygon points="196,137 207.1,137.7 202.1,146.3" class="k-red"/>
+    <text x="184" y="44" class="tr">중력</text>
+    <text x="170" y="218" text-anchor="middle" class="tb">어느 곳에서나 중력은 지구 중심(●) 방향</text></svg>

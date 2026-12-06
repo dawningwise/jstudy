@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 214" role="img" aria-label="사각기둥, 사각뿔, 사각뿔대 비교: 옆면이 각각 직사각형, 삼각형, 사다리꼴">
+  <polygon points="48.3,87.9 48.3,162.1 99.6,153.1 99.6,79" class="f1" stroke-linejoin="round"/>
+  <polygon points="24.4,68.7 24.4,142.9 48.3,162.1 48.3,87.9" class="f1" stroke-linejoin="round"/>
+  <polygon points="48.3,87.9 99.6,79 75.7,59.7 24.4,68.7" class="f2" stroke-linejoin="round"/>
+  <line x1="99.6" y1="153.1" x2="75.7" y2="133.9" class="thin dash"/>
+  <line x1="24.4" y1="142.9" x2="75.7" y2="133.9" class="thin dash"/>
+  <line x1="75.7" y1="133.9" x2="75.7" y2="59.7" class="thin dash"/>
+  <line x1="99.6" y1="153.1" x2="48.3" y2="162.1" class="ln"/>
+  <line x1="48.3" y1="162.1" x2="24.4" y2="142.9" class="ln"/>
+  <line x1="48.3" y1="162.1" x2="48.3" y2="87.9" class="ln"/>
+  <line x1="99.6" y1="153.1" x2="99.6" y2="79" class="ln"/>
+  <line x1="99.6" y1="79" x2="48.3" y2="87.9" class="ln"/>
+  <line x1="99.6" y1="79" x2="75.7" y2="59.7" class="ln"/>
+  <line x1="24.4" y1="142.9" x2="24.4" y2="68.7" class="ln"/>
+  <line x1="48.3" y1="87.9" x2="24.4" y2="68.7" class="ln"/>
+  <line x1="24.4" y1="68.7" x2="75.7" y2="59.7" class="ln"/>
+  <text x="62" y="182" text-anchor="middle" class="tb">사각기둥</text>
+  <text x="62" y="202" text-anchor="middle" class="tp">옆면: 직사각형</text>
+  <polygon points="173.3,162.1 224.6,153.1 187,73.8" class="f1" stroke-linejoin="round"/>
+  <polygon points="149.4,142.9 173.3,162.1 187,73.8" class="f1" stroke-linejoin="round"/>
+  <line x1="224.6" y1="153.1" x2="200.7" y2="133.9" class="thin dash"/>
+  <line x1="149.4" y1="142.9" x2="200.7" y2="133.9" class="thin dash"/>
+  <line x1="200.7" y1="133.9" x2="187" y2="73.8" class="thin dash"/>
+  <line x1="224.6" y1="153.1" x2="173.3" y2="162.1" class="ln"/>
+  <line x1="173.3" y1="162.1" x2="149.4" y2="142.9" class="ln"/>
+  <line x1="224.6" y1="153.1" x2="187" y2="73.8" class="ln"/>
+  <line x1="173.3" y1="162.1" x2="187" y2="73.8" class="ln"/>
+  <line x1="149.4" y1="142.9" x2="187" y2="73.8" class="ln"/>
+  <text x="187" y="182" text-anchor="middle" class="tb">사각뿔</text>
+  <text x="187" y="202" text-anchor="middle" class="tp">옆면: 삼각형</text>
+  <polygon points="298.3,162.1 349.6,153.1 330.8,98.6 305.2,103.1" class="f1" stroke-linejoin="round"/>
+  <polygon points="274.4,142.9 298.3,162.1 305.2,103.1 293.2,93.5" class="f1" stroke-linejoin="round"/>
+  <polygon points="305.2,103.1 330.8,98.6 318.8,89 293.2,93.5" class="f2" stroke-linejoin="round"/>
+  <line x1="349.6" y1="153.1" x2="325.7" y2="133.9" class="thin dash"/>
+  <line x1="274.4" y1="142.9" x2="325.7" y2="133.9" class="thin dash"/>
+  <line x1="325.7" y1="133.9" x2="318.8" y2="89" class="thin dash"/>
+  <line x1="349.6" y1="153.1" x2="298.3" y2="162.1" class="ln"/>
+  <line x1="298.3" y1="162.1" x2="274.4" y2="142.9" class="ln"/>
+  <line x1="349.6" y1="153.1" x2="330.8" y2="98.6" class="ln"/>
+  <line x1="330.8" y1="98.6" x2="305.2" y2="103.1" class="ln"/>
+  <line x1="298.3" y1="162.1" x2="305.2" y2="103.1" class="ln"/>
+  <line x1="330.8" y1="98.6" x2="318.8" y2="89" class="ln"/>
+  <line x1="305.2" y1="103.1" x2="293.2" y2="93.5" class="ln"/>
+  <line x1="274.4" y1="142.9" x2="293.2" y2="93.5" class="ln"/>
+  <line x1="293.2" y1="93.5" x2="318.8" y2="89" class="ln"/>
+  <text x="312" y="182" text-anchor="middle" class="tb">사각뿔대</text>
+  <text x="312" y="202" text-anchor="middle" class="tp">옆면: 사다리꼴</text>
+</svg>

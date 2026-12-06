@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 296" role="img" aria-label="평면도형을 회전축 둘레로 1회전: 직사각형은 원기둥, 직각삼각형은 원뿔, 사다리꼴은 원뿔대, 반원은 구">
+  <line x1="22" y1="14" x2="22" y2="120" class="thin dash"/>
+  <rect x="22" y="28" width="30" height="80" class="f1"/>
+  <path d="M100 34 L100 108 A30 8 0 0 0 160 108 L160 34 A30 8 0 0 0 100 34 Z" class="f1"/>
+  <path d="M100 108 A30 8 0 0 1 160 108" class="ln thin dash"/>
+  <ellipse cx="130" cy="34" rx="30" ry="8" class="f1"/>
+  <line x1="130" y1="14" x2="130" y2="120" class="thin dash"/>
+  <line x1="66" y1="68" x2="79.6" y2="68" class="ln"/><polygon points="86,68 78,71.6 78,64.4" class="k-ink"/>
+  <text x="40" y="138" text-anchor="middle">직사각형</text>
+  <text x="130" y="138" text-anchor="middle" class="tb">원기둥</text>
+  <line x1="212" y1="14" x2="212" y2="120" class="thin dash"/>
+  <polygon points="212,28 212,108 246,108" class="f1"/>
+  <path d="M320 28 L286 108 A34 9 0 0 0 354 108 Z" class="f1"/>
+  <path d="M286 108 A34 9 0 0 1 354 108" class="ln thin dash"/>
+  <line x1="320" y1="14" x2="320" y2="120" class="thin dash"/>
+  <line x1="256" y1="68" x2="269.6" y2="68" class="ln"/><polygon points="276,68 268,71.6 268,64.4" class="k-ink"/>
+  <text x="230" y="138" text-anchor="middle">직각삼각형</text>
+  <text x="320" y="138" text-anchor="middle" class="tb">원뿔</text>
+  <line x1="22" y1="164" x2="22" y2="270" class="thin dash"/>
+  <polygon points="22,178 22,258 60,258 40,178" class="f1"/>
+  <path d="M112 183 L92 258 A38 9 0 0 0 168 258 L148 183 A18 5 0 0 0 112 183 Z" class="f1"/>
+  <path d="M92 258 A38 9 0 0 1 168 258" class="ln thin dash"/>
+  <ellipse cx="130" cy="183" rx="18" ry="5" class="f1"/>
+  <line x1="130" y1="164" x2="130" y2="270" class="thin dash"/>
+  <line x1="66" y1="218" x2="79.6" y2="218" class="ln"/><polygon points="86,218 78,221.6 78,214.4" class="k-ink"/>
+  <text x="40" y="288" text-anchor="middle">사다리꼴</text>
+  <text x="130" y="288" text-anchor="middle" class="tb">원뿔대</text>
+  <line x1="212" y1="164" x2="212" y2="270" class="thin dash"/>
+  <path d="M212 180 A38 38 0 0 1 212 256 Z" class="f1"/>
+  <circle cx="320" cy="218" r="38" class="f1"/>
+  <path d="M282 218 A38 9 0 0 1 358 218" class="ln thin dash"/>
+  <path d="M282 218 A38 9 0 0 0 358 218" class="ln thin"/>
+  <line x1="320" y1="164" x2="320" y2="270" class="thin dash"/>
+  <line x1="256" y1="218" x2="269.6" y2="218" class="ln"/><polygon points="276,218 268,221.6 268,214.4" class="k-ink"/>
+  <text x="230" y="288" text-anchor="middle">반원</text>
+  <text x="320" y="288" text-anchor="middle" class="tb">구</text>
+</svg>

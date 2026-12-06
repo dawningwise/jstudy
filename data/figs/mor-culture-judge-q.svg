@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 214" role="img" aria-label="다른 문화를 평가하는 과정: (가)(인간 존엄성·생명 존중)에 어긋나지 않으면 맥락 속에서 이해하고, 어긋나면 전통이라도 비판하고 개선함">
+  <rect x="115" y="8" width="150" height="32" rx="6" class="f0"/>
+  <text x="190" y="28.5" text-anchor="middle">다른 문화를 만나면</text>
+  <line x1="190" y1="40" x2="190" y2="50"/>
+  <polygon points="190.0,58.0 185.5,49.0 194.5,49.0" class="k-ink"/>
+  <rect x="60" y="60" width="260" height="52" rx="6" class="f2"/>
+  <text x="190" y="82" text-anchor="middle" class="tb">(가)에 어긋나는가?</text>
+  <text x="190" y="99" text-anchor="middle" class="mut">(인간 존엄성·생명 존중)</text>
+  <line x1="130" y1="112" x2="104.957" y2="143.721"/>
+  <polygon points="100.0,150.0 102.0,140.1 109.1,145.7" class="k-ink"/>
+  <line x1="250" y1="112" x2="275.043" y2="143.721"/>
+  <polygon points="280.0,150.0 270.9,145.7 278.0,140.1" class="k-ink"/>
+  <text x="106" y="136" text-anchor="end" class="tb">아니요</text>
+  <text x="274" y="136" class="tr">예</text>
+  <rect x="10" y="152" width="170" height="54" rx="6" class="f1"/>
+  <text x="95" y="175" text-anchor="middle" class="tb">맥락 속에서 이해</text>
+  <text x="95" y="192" text-anchor="middle">문화 상대주의</text>
+  <rect x="200" y="152" width="170" height="54" rx="6" class="f3"/>
+  <text x="285" y="175" text-anchor="middle" class="tb">비판하고 개선</text>
+  <text x="285" y="192" text-anchor="middle">전통이라도 예외 없음</text>
+</svg>

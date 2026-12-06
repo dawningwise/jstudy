@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 196" role="img" aria-label="원뿔을 회전축에 수직으로 자르면 단면은 원, 회전축을 포함하여 자르면 이등변삼각형">
+  <text x="95" y="20" text-anchor="middle" class="tb">회전축에 수직으로</text>
+  <path d="M60 40 L14 150 A46 12 0 0 0 106 150 Z" class="f0"/>
+  <path d="M14 150 A46 12 0 0 1 106 150" class="ln thin dash"/>
+  <ellipse cx="60" cy="103" rx="26.3" ry="6.9" class="f2"/>
+  <line x1="112" y1="103" x2="119.6" y2="103" class="ln"/><polygon points="126,103 118,106.6 118,99.4" class="k-ink"/>
+  <circle cx="152" cy="103" r="22" class="f2"/>
+  <text x="152" y="147" text-anchor="middle" class="tp">원</text>
+  <line x1="60" y1="32" x2="60" y2="168" class="thin dash"/>
+  <text x="285" y="20" text-anchor="middle" class="tb">회전축을 포함하여</text>
+  <path d="M250 40 L204 150 A46 12 0 0 0 296 150 Z" class="f0"/>
+  <path d="M204 150 A46 12 0 0 1 296 150" class="ln thin dash"/>
+  <polygon points="250,40 204,150 296,150" class="f3"/>
+  <line x1="302" y1="98" x2="307.6" y2="98" class="ln"/><polygon points="314,98 306,101.6 306,94.4" class="k-ink"/>
+  <polygon points="340,66 320,126 360,126" class="f3"/>
+  <text x="340" y="148" text-anchor="middle" class="tp">이등변삼각형</text>
+  <line x1="250" y1="32" x2="250" y2="168" class="thin dash"/>
+  <text x="190" y="184" text-anchor="middle" class="mut">축을 포함한 단면은 회전축에 대하여 선대칭</text>
+</svg>
