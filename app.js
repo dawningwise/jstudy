@@ -99,6 +99,24 @@ function examCard(e, sch, tag = 'a') {
     ${e.notice ? `<p class="note">${esc(e.notice)}</p>` : e.verified ? '' : '<p class="note">시험 날짜와 범위는 아직 예시예요. 학교 공지로 확인해서 고쳐 주세요.</p>'}
   </${tag}>`;
 }
+// ───────── 홈 화면에 추가 (앱처럼 설치) ─────────
+let installEvt = null; // 안드로이드 크롬 등: 설치 창을 직접 띄울 수 있음
+addEventListener('beforeinstallprompt', e => { e.preventDefault(); installEvt = e; if (C && /^#?(home)?$/.test(location.hash)) route(); });
+addEventListener('appinstalled', () => { installEvt = null; store.set('installHide', 1); });
+const standalone = () => matchMedia('(display-mode: standalone)').matches || navigator.standalone === true;
+const isIOS = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+function installBox() {
+  // 이미 설치해서 연 경우, 다른 페이지 안(claude.ai 미리보기)에 들어 있는 경우, '다음에'를 누른 경우는 숨김
+  if (standalone() || window.top !== window || store.get('installHide', 0)) return '';
+  if (!installEvt && !matchMedia('(pointer: coarse)').matches) return ''; // 컴퓨터에서는 설치 창이 뜰 때만
+  const how = installEvt ? '<button type="button" class="btn" data-act="install">홈 화면에 추가</button>'
+    : isIOS ? '<p>Safari 아래쪽 <b>공유 버튼</b>(네모에 위쪽 화살표)을 누르고 <b>홈 화면에 추가</b>를 고르세요.</p>'
+    : '<p>브라우저 메뉴(⋮)에서 <b>홈 화면에 추가</b> 또는 <b>앱 설치</b>를 고르세요.</p>';
+  return `<section class="install"><h3>앱처럼 쓰기</h3>
+    <p class="sub">홈 화면에 추가하면 아이콘을 눌러 바로 열려요. 인터넷이 끊겨도 마지막으로 본 내용은 볼 수 있어요.</p>
+    ${how}<button type="button" class="linkbtn" data-act="install-hide">다음에 할게요</button></section>`;
+}
+
 async function vHome() {
   const sch = await school();
   const next = pickNext(examsOf(sch));
@@ -113,7 +131,8 @@ async function vHome() {
   ${subjects.length ? `<div class="subjects">${subjects.map(s => `<a class="subj" href="#study-${esc(s)}" style="--c:${esc(subj(s).color)}">
       <b>${esc(subj(s).name)}</b><span>${unitsMeta(sch, s).length}개 단원</span></a>`).join('')}</div>`
     : '<div class="empty">이 학년은 학습 자료를 준비하고 있어요.</div>'}
-  ${wrongN ? `<a class="wrongbox" href="#wrong">오답노트에 <b>${wrongN}문제</b>가 모여 있어요. 다시 풀어 보기</a>` : ''}`;
+  ${wrongN ? `<a class="wrongbox" href="#wrong">오답노트에 <b>${wrongN}문제</b>가 모여 있어요. 다시 풀어 보기</a>` : ''}
+  ${installBox()}`;
 }
 
 // ───────── 화면: 학습 ─────────
@@ -155,6 +174,8 @@ view.addEventListener('click', e => {
   else if (a === 'reset-ask') $('#reset').innerHTML = `<p><b>모든 단원의 진도와 오답 기록을 지울까요?</b><br><small>지운 기록은 되돌릴 수 없어요. 학교·학년 설정은 그대로예요.</small></p>
     <div class="reset-row"><button type="button" class="btn danger" data-act="reset-do">지우기</button><button type="button" class="btn ghost" data-act="reset-no">취소</button></div>`;
   else if (a === 'reset-no') route();
+  else if (a === 'install' && installEvt) { installEvt.prompt(); installEvt.userChoice.finally(() => { installEvt = null; route(); }); }
+  else if (a === 'install-hide') { store.set('installHide', 1); b.closest('.install')?.remove(); }
   else if (a === 'reset-do') { Object.keys(stats).forEach(k => delete stats[k]); store.set('stats', stats); route(); }
 });
 function card(c, i, idx) {
@@ -385,5 +406,7 @@ async function route() {
   if (!C.schools.some(s => s.id === prefs.school)) prefs.school = C.defaults.school;
   addEventListener('hashchange', route);
   route();
+  // 오프라인 지원: 직접 연 https 사이트에서만 (claude.ai 미리보기 안에서는 쓰지 않음)
+  if ('serviceWorker' in navigator && window.top === window && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();
 }

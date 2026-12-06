@@ -166,3 +166,6 @@ th{background:var(--soft)}
 .reset{margin:28px 0 12px;padding:16px;border:1px dashed var(--line);border-radius:14px;background:var(--paper)}
 .reset p{margin:0 0 10px}.reset-row{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
 .btn.danger{background:var(--red);color:#fff}
+.install{margin:20px 0 8px;padding:16px;border-radius:14px;background:var(--soft);border:1px solid var(--line)}
+.install p{margin:0 0 10px}
+.linkbtn{display:block;margin:6px auto 0;min-height:44px;padding:0 12px;border:0;background:none;color:var(--sub);font:inherit;font-size:14px;text-decoration:underline;cursor:pointer}
