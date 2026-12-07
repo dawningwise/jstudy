@@ -1,0 +1,489 @@
+{
+  "subject": "math",
+  "grade": 1,
+  "terms": [
+    {
+      "id": "sector",
+      "term": "부채꼴",
+      "aka": [],
+      "def": "원에서 두 반지름과 호로 둘러싸인 도형이에요. 펼친 부채와 모양이 닮아서 붙은 이름이에요.",
+      "ex": "피자 한 조각을 위에서 보면 부채꼴 모양이에요.",
+      "units": ["g1-math-circle-sector", "g1-math-solid-measure"],
+      "see": ["central-angle", "segment", "arc-length"],
+      "figure": "sector"
+    },
+    {
+      "id": "central-angle",
+      "term": "중심각",
+      "aka": [],
+      "def": "부채꼴에서 두 반지름이 원의 중심에서 이루는 각이에요. 호의 길이와 부채꼴의 넓이는 중심각의 크기에 정비례해요.",
+      "ex": "원을 똑같이 4조각으로 자르면 한 조각의 중심각은 360° ÷ 4 = 90°예요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["sector", "arc-length", "chord-length"],
+      "figure": "circle-terms"
+    },
+    {
+      "id": "arc-length",
+      "term": "호의 길이",
+      "aka": [],
+      "def": "호는 원 위의 두 점을 양 끝으로 하는 원의 일부분(곡선)이에요. 그 곡선을 따라 잰 길이가 호의 길이예요.",
+      "ex": "반지름 6 cm, 중심각 60°인 부채꼴의 호의 길이는 2π × 6 × 60/360 = 2π cm예요.",
+      "units": ["g1-math-circle-sector", "g1-math-solid-measure"],
+      "see": ["chord-length", "central-angle"],
+      "figure": "circle-terms"
+    },
+    {
+      "id": "chord-length",
+      "term": "현의 길이",
+      "aka": [],
+      "def": "현은 원 위의 두 점을 곧게 이은 선분이에요. 중심각이 같으면 현의 길이도 같지만, 중심각에 정비례하지는 않아요.",
+      "ex": "원의 중심을 지나는 현이 지름이고, 지름이 가장 긴 현이에요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["arc-length", "secant", "segment"],
+      "figure": "math-chord-arc"
+    },
+    {
+      "id": "secant",
+      "term": "할선",
+      "aka": [],
+      "def": "원 위의 두 점을 지나는 직선이에요. 현은 두 점 사이만 이은 선분이고, 할선은 양쪽으로 끝없이 뻗은 직선이에요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["chord-length"],
+      "figure": "circle-terms"
+    },
+    {
+      "id": "segment",
+      "term": "활꼴",
+      "aka": [],
+      "def": "원에서 현과 호로 둘러싸인 도형이에요. 활에 시위를 건 모양과 닮았어요.",
+      "ex": "반원은 지름(현)과 호로 둘러싸여 있으니 활꼴이기도 해요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["sector", "chord-length"],
+      "figure": "circle-terms"
+    },
+    {
+      "id": "semicircle",
+      "term": "반원",
+      "aka": [],
+      "def": "원을 지름으로 잘라 생긴 절반이에요. 중심각이 180°인 부채꼴이면서 활꼴이기도 해요.",
+      "ex": "반원을 지름을 축으로 한 바퀴 돌리면 구가 돼요.",
+      "units": ["g1-math-circle-sector", "g1-math-polyhedron-solid"],
+      "see": ["sector", "segment"]
+    },
+    {
+      "id": "diameter",
+      "term": "지름",
+      "aka": [],
+      "def": "원의 중심을 지나도록 원 위의 두 점을 이은 선분이에요. 길이는 반지름의 2배이고, 원에서 가장 긴 현이에요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["radius", "chord-length"]
+    },
+    {
+      "id": "radius",
+      "term": "반지름",
+      "aka": [],
+      "def": "원의 중심에서 원 위의 한 점까지 이은 선분, 또는 그 길이예요. 지름의 절반이에요.",
+      "ex": "지름이 10 cm인 원의 반지름은 5 cm예요.",
+      "units": ["g1-math-circle-sector", "g1-math-solid-measure"],
+      "see": ["diameter"]
+    },
+    {
+      "id": "pi",
+      "term": "원주율",
+      "aka": [],
+      "def": "원의 지름에 대한 원의 둘레의 비율이에요. 어떤 원이든 같고, 기호 π(파이)로 나타내요. 약 3.14예요.",
+      "ex": "반지름이 5 cm인 원의 둘레는 2 × π × 5 = 10π cm예요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["perimeter"]
+    },
+    {
+      "id": "perimeter",
+      "term": "둘레",
+      "aka": [],
+      "def": "도형의 바깥 테두리를 한 바퀴 돈 길이예요. 부채꼴의 둘레는 호의 길이에 반지름 2개를 더한 값이에요.",
+      "ex": "반지름 8 cm, 호의 길이 4π cm인 부채꼴의 둘레는 4π + 16 (cm)예요.",
+      "units": ["g1-math-circle-sector", "g1-math-solid-measure"],
+      "see": ["arc-length", "pi"],
+      "figure": "math-sector-perimeter"
+    },
+    {
+      "id": "direct-proportion",
+      "term": "정비례",
+      "aka": [],
+      "def": "한쪽 양이 2배, 3배, …가 될 때 다른 쪽 양도 2배, 3배, …가 되는 관계예요.",
+      "ex": "중심각이 30°에서 90°로 3배가 되면 호의 길이도 3배가 돼요.",
+      "units": ["g1-math-circle-sector"],
+      "see": ["central-angle"],
+      "figure": "math-sector-proportion"
+    },
+    {
+      "id": "congruent",
+      "term": "합동",
+      "aka": [],
+      "def": "모양과 크기가 똑같아서 포개면 완전히 겹치는 두 도형의 관계예요.",
+      "ex": "같은 틀로 찍어 낸 쿠키 두 개는 서로 합동이에요.",
+      "units": ["g1-math-circle-sector", "g1-math-polyhedron-solid"]
+    },
+    {
+      "id": "polyhedron",
+      "term": "다면체",
+      "aka": [],
+      "def": "다각형인 면으로만 둘러싸인 입체도형이에요. 면의 개수에 따라 사면체, 오면체, 육면체…라고 불러요.",
+      "ex": "주사위 모양(정육면체)은 다면체이지만, 곡면이 있는 원기둥은 다면체가 아니에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["regular-polyhedron", "curved-surface", "solid-figure"],
+      "figure": "math-polyhedron-parts"
+    },
+    {
+      "id": "regular-polyhedron",
+      "term": "정다면체",
+      "aka": [],
+      "def": "모든 면이 서로 합동인 정다각형이고, 각 꼭짓점에 모인 면의 개수가 모두 같은 다면체예요. 정사면체, 정육면체, 정팔면체, 정십이면체, 정이십면체 5가지뿐이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["polyhedron", "regular-polygon"],
+      "figure": "math-regular-polyhedra"
+    },
+    {
+      "id": "regular-polygon",
+      "term": "정다각형",
+      "aka": [],
+      "def": "변의 길이가 모두 같고 각의 크기도 모두 같은 다각형이에요.",
+      "ex": "정삼각형, 정사각형, 정오각형이 정다각형이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["regular-polyhedron"]
+    },
+    {
+      "id": "solid-figure",
+      "term": "입체도형",
+      "aka": [],
+      "def": "길이뿐 아니라 높이(두께)도 있어서 공간을 차지하는 도형이에요.",
+      "ex": "상자, 깡통, 공처럼 손에 잡히는 모양은 입체도형이에요.",
+      "units": ["g1-math-polyhedron-solid", "g1-math-solid-measure"],
+      "see": ["plane-figure"]
+    },
+    {
+      "id": "plane-figure",
+      "term": "평면도형",
+      "aka": [],
+      "def": "삼각형, 원처럼 한 평면 위에 그릴 수 있는 납작한 도형이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["solid-figure", "solid-of-revolution"]
+    },
+    {
+      "id": "edge",
+      "term": "모서리",
+      "aka": [],
+      "def": "다면체에서 두 면이 만나는 선분이에요. 면의 변이 모서리가 돼요.",
+      "ex": "정육면체의 모서리는 12개예요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["vertex"],
+      "figure": "math-polyhedron-parts"
+    },
+    {
+      "id": "vertex",
+      "term": "꼭짓점",
+      "aka": [],
+      "def": "다면체에서 면의 꼭짓점, 즉 여러 모서리가 모이는 점이에요. 원뿔에서는 뾰족한 꼭대기 점을 말해요.",
+      "ex": "n각뿔의 꼭짓점은 밑면의 n개와 꼭대기 1개를 더해 n + 1개예요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["edge"],
+      "figure": "math-polyhedron-parts"
+    },
+    {
+      "id": "curved-surface",
+      "term": "곡면",
+      "aka": [],
+      "def": "평평하지 않고 둥글게 휘어진 면이에요. 곡면이 있는 입체도형은 다면체가 아니에요.",
+      "ex": "원기둥의 옆면, 공의 겉면이 곡면이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["polyhedron"],
+      "figure": "math-hemisphere"
+    },
+    {
+      "id": "prism",
+      "term": "각기둥",
+      "aka": [],
+      "def": "두 밑면이 서로 평행하고 합동인 다각형이고, 옆면이 모두 직사각형인 입체도형이에요. 밑면의 모양에 따라 삼각기둥, 사각기둥…이라고 해요.",
+      "ex": "n각기둥의 면은 n + 2개, 모서리는 3n개, 꼭짓점은 2n개예요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["pyramid", "frustum"],
+      "figure": "math-prism-pyramid-frustum"
+    },
+    {
+      "id": "pyramid",
+      "term": "각뿔",
+      "aka": [],
+      "def": "밑면이 다각형 1개이고, 옆면이 모두 한 꼭짓점에서 모이는 삼각형인 입체도형이에요.",
+      "ex": "n각뿔의 면은 n + 1개, 모서리는 2n개, 꼭짓점은 n + 1개예요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["prism", "frustum"],
+      "figure": "math-prism-pyramid-frustum"
+    },
+    {
+      "id": "frustum",
+      "term": "각뿔대",
+      "aka": [],
+      "def": "각뿔을 밑면에 평행한 평면으로 잘랐을 때 생기는 두 입체도형 중 각뿔이 아닌 쪽이에요. 두 밑면은 평행하고 옆면은 사다리꼴이에요.",
+      "ex": "n각뿔대의 면은 n + 2개, 모서리는 3n개, 꼭짓점은 2n개예요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["pyramid", "cone-frustum"],
+      "figure": "math-prism-pyramid-frustum"
+    },
+    {
+      "id": "base",
+      "term": "밑면",
+      "aka": [],
+      "def": "기둥이나 뿔에서 밑을 이루는 면이에요. 기둥은 위아래로 평행한 밑면이 2개, 뿔은 밑면이 1개예요.",
+      "units": ["g1-math-polyhedron-solid", "g1-math-solid-measure"],
+      "see": ["lateral-face", "base-area"]
+    },
+    {
+      "id": "lateral-face",
+      "term": "옆면",
+      "aka": [],
+      "def": "기둥이나 뿔에서 밑면이 아닌, 옆을 둘러싼 면이에요.",
+      "ex": "각기둥의 옆면은 직사각형, 각뿔의 옆면은 삼각형, 각뿔대의 옆면은 사다리꼴이에요.",
+      "units": ["g1-math-polyhedron-solid", "g1-math-solid-measure"],
+      "see": ["base", "lateral-area"]
+    },
+    {
+      "id": "solid-of-revolution",
+      "term": "회전체",
+      "aka": [],
+      "def": "평면도형을 한 직선을 축으로 하여 한 바퀴(1회전) 돌릴 때 생기는 입체도형이에요.",
+      "ex": "직사각형을 돌리면 원기둥, 직각삼각형을 돌리면 원뿔, 반원을 돌리면 구가 돼요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["axis-of-rotation", "generatrix", "cross-section"],
+      "figure": "math-rotation-four"
+    },
+    {
+      "id": "axis-of-rotation",
+      "term": "회전축",
+      "aka": [],
+      "def": "회전체를 만들 때 평면도형을 돌리는 기준이 되는 직선이에요.",
+      "ex": "회전축에 수직인 평면으로 자른 단면은 항상 원이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["solid-of-revolution"],
+      "figure": "rotation"
+    },
+    {
+      "id": "generatrix",
+      "term": "모선",
+      "aka": [],
+      "def": "회전체에서 돌면서 옆면을 만드는 선분이에요. 원뿔에서는 꼭짓점과 밑면 둘레의 한 점을 이은 선분이고, 높이보다 길어요.",
+      "ex": "원뿔의 옆면을 펼친 부채꼴에서 반지름이 모선의 길이예요.",
+      "units": ["g1-math-polyhedron-solid", "g1-math-solid-measure"],
+      "see": ["solid-of-revolution"],
+      "figure": "math-cone-height-slant"
+    },
+    {
+      "id": "cone-frustum",
+      "term": "원뿔대",
+      "aka": [],
+      "def": "원뿔을 밑면에 평행한 평면으로 잘랐을 때 생기는 두 입체도형 중 원뿔이 아닌 쪽이에요. 위아래 밑면이 크기가 다른 원이에요.",
+      "ex": "두 내각이 직각인 사다리꼴을 직각을 낀 변을 축으로 돌리면 원뿔대가 돼요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["frustum", "solid-of-revolution"],
+      "figure": "math-rotation-four"
+    },
+    {
+      "id": "cross-section",
+      "term": "단면",
+      "aka": [],
+      "def": "입체도형을 평면으로 잘랐을 때 생기는 잘린 면이에요.",
+      "ex": "원기둥을 회전축에 수직으로 자르면 단면은 원, 회전축을 포함하도록 자르면 직사각형이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["axis-of-rotation", "line-symmetric"],
+      "figure": "math-cone-section"
+    },
+    {
+      "id": "line-symmetric",
+      "term": "선대칭도형",
+      "aka": ["선대칭"],
+      "def": "한 직선을 따라 접었을 때 양쪽이 완전히 겹치는 도형이에요. 그 직선을 대칭축이라고 해요.",
+      "ex": "회전체를 회전축을 포함하는 평면으로 자른 단면은 회전축을 대칭축으로 하는 선대칭도형이에요.",
+      "units": ["g1-math-polyhedron-solid"],
+      "see": ["cross-section"],
+      "figure": "math-cone-section"
+    },
+    {
+      "id": "net",
+      "term": "전개도",
+      "aka": [],
+      "def": "입체도형의 겉면을 잘라서 평면 위에 펼쳐 놓은 그림이에요. 전개도의 넓이가 곧 겉넓이예요.",
+      "ex": "원뿔의 전개도는 옆면인 부채꼴과 밑면인 원으로 이루어져요.",
+      "units": ["g1-math-solid-measure", "g1-math-polyhedron-solid"],
+      "see": ["surface-area"],
+      "figure": "cone-net"
+    },
+    {
+      "id": "surface-area",
+      "term": "겉넓이",
+      "aka": [],
+      "def": "입체도형의 겉면 전체의 넓이예요. 밑넓이와 옆넓이를 모두 더해서 구해요.",
+      "ex": "가로 3 cm, 세로 4 cm, 높이 5 cm인 직육면체의 겉넓이는 12 × 2 + 70 = 94 cm²예요.",
+      "units": ["g1-math-solid-measure"],
+      "see": ["base-area", "lateral-area", "net", "volume"],
+      "figure": "math-cuboid-net"
+    },
+    {
+      "id": "volume",
+      "term": "부피",
+      "aka": [],
+      "def": "입체도형이 공간에서 차지하는 크기예요. 단위는 cm³, m³ 등을 써요.",
+      "ex": "기둥의 부피는 (밑넓이) × (높이), 뿔의 부피는 그 ⅓이에요.",
+      "units": ["g1-math-solid-measure"],
+      "see": ["surface-area", "base-area"],
+      "figure": "math-prism-volume"
+    },
+    {
+      "id": "base-area",
+      "term": "밑넓이",
+      "aka": [],
+      "def": "밑면 한 개의 넓이예요. 기둥은 밑면이 2개라서 겉넓이를 구할 때 밑넓이를 2번 더해요.",
+      "units": ["g1-math-solid-measure"],
+      "see": ["base", "lateral-area"]
+    },
+    {
+      "id": "lateral-area",
+      "term": "옆넓이",
+      "aka": [],
+      "def": "옆면 전체의 넓이예요. 기둥의 옆면을 펼치면 가로가 밑면의 둘레, 세로가 높이인 직사각형이 돼요.",
+      "ex": "원뿔의 옆넓이는 πrl(r은 밑면의 반지름, l은 모선의 길이)이에요.",
+      "units": ["g1-math-solid-measure"],
+      "see": ["lateral-face", "base-area"]
+    },
+    {
+      "id": "hemisphere",
+      "term": "반구",
+      "aka": [],
+      "def": "구를 중심을 지나는 평면으로 잘라 생긴 절반이에요. 겉넓이에는 둥근 곡면과 잘린 원 모양 면이 모두 들어가요.",
+      "ex": "반지름 r인 반구의 겉넓이는 2πr² + πr² = 3πr²예요.",
+      "units": ["g1-math-solid-measure"],
+      "see": ["surface-area"],
+      "figure": "math-hemisphere"
+    },
+    {
+      "id": "representative-value",
+      "term": "대푯값",
+      "aka": [],
+      "def": "자료 전체의 특징을 하나의 수로 나타낸 값이에요. 평균, 중앙값, 최빈값이 있어요.",
+      "units": ["g1-math-statistics"],
+      "see": ["mean", "median", "mode"]
+    },
+    {
+      "id": "mean",
+      "term": "평균",
+      "aka": [],
+      "def": "변량을 모두 더한 값을 변량의 개수로 나눈 값이에요. 극단적인 값이 있으면 그쪽으로 끌려가요.",
+      "ex": "3, 5, 7, 8, 7의 평균은 30 ÷ 5 = 6이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["median", "outlier"],
+      "figure": "math-mean-level"
+    },
+    {
+      "id": "median",
+      "term": "중앙값",
+      "aka": [],
+      "def": "변량을 작은 값부터 크기순으로 늘어놓았을 때 한가운데 있는 값이에요. 변량이 짝수 개면 가운데 두 값의 평균이에요.",
+      "ex": "2, 4, 5, 7, 8, 9의 중앙값은 (5 + 7) ÷ 2 = 6이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["mean", "mode"],
+      "figure": "math-median"
+    },
+    {
+      "id": "mode",
+      "term": "최빈값",
+      "aka": [],
+      "def": "자료에서 가장 많이 나타나는 값이에요. 두 개 이상일 수도 있어요.",
+      "ex": "가게에서 가장 많이 팔린 신발 크기가 최빈값이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["mean", "median"]
+    },
+    {
+      "id": "variate",
+      "term": "변량",
+      "aka": [],
+      "def": "자료를 이루는 하나하나의 수량, 즉 조사해서 얻은 각각의 값이에요.",
+      "ex": "다섯 학생의 키를 쟀다면 키 값 5개가 각각 변량이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["mean", "class"]
+    },
+    {
+      "id": "outlier",
+      "term": "극단적인 값",
+      "aka": [],
+      "def": "다른 값들에 비해 매우 크거나 매우 작은 값이에요. 이런 값이 있으면 평균보다 중앙값이 자료를 더 잘 나타내요.",
+      "ex": "10, 11, 12, 13, 95에서 95가 극단적인 값이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["mean", "median"],
+      "figure": "math-outlier-dotplot"
+    },
+    {
+      "id": "stem",
+      "term": "줄기",
+      "aka": [],
+      "def": "줄기와 잎 그림에서 변량의 앞자리(보통 십의 자리)예요. 뒷자리(일의 자리)는 잎이라고 하고, 줄기 옆에 작은 수부터 적어요.",
+      "ex": "줄기 3에 잎 2, 5, 8이면 변량은 32, 35, 38이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["variate"]
+    },
+    {
+      "id": "class",
+      "term": "계급",
+      "aka": [],
+      "def": "도수분포표에서 변량을 일정한 간격으로 나눈 구간이에요.",
+      "ex": "10분 이상 20분 미만, 20분 이상 30분 미만처럼 나눈 각 구간이 계급이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["class-width", "frequency"]
+    },
+    {
+      "id": "class-width",
+      "term": "계급의 크기",
+      "aka": [],
+      "def": "한 계급의 구간의 폭, 즉 (구간의 끝값) − (구간의 시작값)이에요.",
+      "ex": "10 이상 20 미만인 계급의 크기는 20 − 10 = 10이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["class", "histogram"]
+    },
+    {
+      "id": "frequency",
+      "term": "도수",
+      "aka": [],
+      "def": "각 계급에 속하는 변량의 개수예요. 모든 계급의 도수를 더하면 전체 자료의 개수(도수의 총합)가 돼요.",
+      "ex": "통학 시간이 10분 이상 20분 미만인 학생이 6명이면 그 계급의 도수는 6이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["class", "relative-frequency"]
+    },
+    {
+      "id": "histogram",
+      "term": "히스토그램",
+      "aka": [],
+      "def": "가로축에 계급, 세로축에 도수를 잡고 각 계급을 직사각형 기둥으로 나타낸 그래프예요.",
+      "ex": "직사각형 넓이의 합은 (계급의 크기) × (도수의 총합)이에요.",
+      "units": ["g1-math-statistics"],
+      "see": ["frequency-polygon", "class-width"],
+      "figure": "histogram"
+    },
+    {
+      "id": "frequency-polygon",
+      "term": "도수분포다각형",
+      "aka": [],
+      "def": "히스토그램에서 각 직사각형 윗변의 가운데 점을 차례로 이은 꺾은선 그래프예요. 양 끝에는 도수가 0인 계급을 하나씩 더해서 이어요.",
+      "ex": "도수분포다각형과 가로축으로 둘러싸인 넓이는 히스토그램의 넓이와 같아요.",
+      "units": ["g1-math-statistics"],
+      "see": ["histogram"],
+      "figure": "math-polygon-area"
+    },
+    {
+      "id": "relative-frequency",
+      "term": "상대도수",
+      "aka": [],
+      "def": "어떤 계급의 도수가 전체 도수에서 차지하는 비율로, (그 계급의 도수) ÷ (도수의 총합)이에요. 모두 더하면 항상 1이에요.",
+      "ex": "40명 중 8명이 속한 계급의 상대도수는 8 ÷ 40 = 0.2예요.",
+      "units": ["g1-math-statistics"],
+      "see": ["frequency"],
+      "figure": "math-relfreq-graph"
+    }
+  ]
+}

@@ -1,0 +1,1055 @@
+{
+  "subject": "social",
+  "grade": 1,
+  "terms": [
+    {
+      "id": "way-of-life",
+      "term": "생활 양식",
+      "aka": [],
+      "def": "한 사회 사람들이 함께 지니고 따르는 살아가는 방식 전체예요. 의식주, 언어, 풍습, 종교, 예술 등이 모두 들어가며, 이것이 넓은 의미의 문화예요.",
+      "ex": "명절에 차례를 지내고 젓가락으로 밥을 먹는 것도 우리 사회의 생활 양식이에요.",
+      "units": ["g1-soc-culture"],
+      "figure": "soc-culture-meaning"
+    },
+    {
+      "id": "cultural-diversity",
+      "term": "문화의 다양성",
+      "aka": [],
+      "def": "자연환경과 사회 환경이 다르기 때문에 사회마다 서로 다른 문화가 나타나는 것을 말해요.",
+      "ex": "더운 지역은 얇고 헐렁한 옷을, 추운 지역은 두꺼운 털옷을 입어요.",
+      "units": ["g1-soc-culture"],
+      "see": ["cultural-relativism"]
+    },
+    {
+      "id": "sharedness",
+      "term": "공유성",
+      "aka": [],
+      "def": "문화는 한 사회 구성원들이 함께 가지고 있다는 특징이에요. 그래서 서로의 행동을 미리 예상할 수 있어요.",
+      "ex": "설날이 되면 다들 떡국을 먹을 거라고 자연스럽게 예상해요.",
+      "units": ["g1-soc-culture"],
+      "see": ["totality", "learnedness"]
+    },
+    {
+      "id": "learnedness",
+      "term": "학습성",
+      "aka": [],
+      "def": "문화는 타고나는 것이 아니라 태어난 뒤 배워서 익힌다는 특징이에요.",
+      "ex": "외국에서 자란 아이가 한국에 와서 젓가락질을 새로 배워요.",
+      "units": ["g1-soc-culture"],
+      "see": ["instinct", "sharedness"]
+    },
+    {
+      "id": "accumulation",
+      "term": "축적성",
+      "aka": [],
+      "def": "문화가 언어와 문자를 통해 다음 세대로 전해지면서 계속 쌓여 간다는 특징이에요.",
+      "ex": "조상들이 남긴 기록과 기술 위에 새 지식이 더해져 과학이 발전해요.",
+      "units": ["g1-soc-culture"],
+      "see": ["variability"]
+    },
+    {
+      "id": "variability",
+      "term": "변동성",
+      "aka": [],
+      "def": "새로운 것이 생기거나 다른 문화와 만나면서 문화가 시간에 따라 바뀐다는 특징이에요.",
+      "ex": "스마트폰이 보급되면서 편지 대신 메신저로 연락하게 되었어요.",
+      "units": ["g1-soc-culture"],
+      "see": ["accumulation"]
+    },
+    {
+      "id": "totality",
+      "term": "전체성",
+      "aka": ["총체성"],
+      "def": "문화의 여러 요소가 서로 연결되어 있어서, 한 요소가 바뀌면 다른 요소들도 함께 바뀐다는 특징이에요.",
+      "ex": "스마트폰이 생기자 공부 방법, 쇼핑, 여가 생활까지 함께 달라졌어요.",
+      "units": ["g1-soc-culture"],
+      "see": ["sharedness"],
+      "figure": "soc-culture-totality"
+    },
+    {
+      "id": "instinct",
+      "term": "본능",
+      "aka": [],
+      "def": "배우지 않아도 태어날 때부터 저절로 하게 되는 행동이에요. 학습된 것이 아니므로 문화가 아니에요.",
+      "ex": "배고프면 먹는 것은 본능이지만, 숟가락으로 먹을지 손으로 먹을지는 문화예요.",
+      "units": ["g1-soc-culture"],
+      "see": ["learnedness"]
+    },
+    {
+      "id": "mass-culture",
+      "term": "대중문화",
+      "aka": [],
+      "def": "텔레비전, 인터넷 같은 대중 매체를 통해 많은 사람이 함께 즐기는 문화예요.",
+      "ex": "인기 드라마나 아이돌 노래를 온 국민이 함께 즐기는 것이 대중문화예요.",
+      "units": ["g1-soc-culture"],
+      "see": ["mass-media"]
+    },
+    {
+      "id": "mass-media",
+      "term": "대중 매체",
+      "aka": [],
+      "def": "신문, 텔레비전, 인터넷처럼 한꺼번에 아주 많은 사람에게 정보를 전달하는 수단이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["mass-culture", "media-literacy"]
+    },
+    {
+      "id": "uniformization",
+      "term": "획일화",
+      "aka": [],
+      "def": "모두가 같은 콘텐츠를 보고 따라 하면서 문화가 서로 비슷비슷해지는 현상이에요. 미디어의 부정적 영향 중 하나예요.",
+      "ex": "전 세계 어디를 가도 같은 노래, 같은 옷차림이 유행하는 것이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["commercialism"]
+    },
+    {
+      "id": "commercialism",
+      "term": "상업성",
+      "aka": [],
+      "def": "돈을 버는 것을 가장 중요하게 여기는 성질이에요. 미디어가 이익만 좇으면 질 낮거나 자극적인 내용이 늘어날 수 있어요.",
+      "ex": "조회 수를 높이려고 일부러 자극적인 제목을 다는 영상이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["uniformization"]
+    },
+    {
+      "id": "media-literacy",
+      "term": "미디어 리터러시",
+      "aka": [],
+      "def": "미디어의 정보를 그대로 믿지 않고 비판적으로 따져 이해하며, 책임감 있게 활용하고 만드는 능력이에요.",
+      "ex": "SNS에서 본 소식을 퍼뜨리기 전에 믿을 만한 출처인지 먼저 확인해요.",
+      "units": ["g1-soc-culture"],
+      "see": ["mass-media"]
+    },
+    {
+      "id": "ethnocentrism",
+      "term": "자문화 중심주의",
+      "aka": [],
+      "def": "자기 문화만 가장 우수하다고 여기고 다른 문화를 낮춰 보는 태도예요. 집단 결속에는 도움이 될 수 있지만 다른 문화와 갈등을 낳기 쉬워요.",
+      "ex": "다른 나라 음식을 보고 '이상한 걸 먹는다'며 깔보는 것이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["cultural-toadyism", "cultural-relativism"],
+      "figure": "soc-culture-attitudes"
+    },
+    {
+      "id": "cultural-toadyism",
+      "term": "문화 사대주의",
+      "aka": [],
+      "def": "다른 사회의 문화가 더 우수하다고 떠받들고 자기 문화는 낮춰 보는 태도예요. 자기 문화의 주체성을 잃게 할 수 있어요.",
+      "ex": "외국 상품이나 외국어 이름이면 무조건 더 멋있다고 여기는 것이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["ethnocentrism", "cultural-relativism"],
+      "figure": "soc-culture-attitudes"
+    },
+    {
+      "id": "cultural-relativism",
+      "term": "문화 상대주의",
+      "aka": [],
+      "def": "어떤 문화를 그 사회의 자연환경과 역사적·사회적 맥락 속에서 이해하려는 태도예요. 다른 문화를 대하는 바람직한 태도예요.",
+      "ex": "사막 사람들이 온몸을 덮는 옷을 입는 것을 뜨거운 햇볕과 모래바람을 막기 위한 것으로 이해해요.",
+      "units": ["g1-soc-culture"],
+      "see": ["ethnocentrism", "cultural-toadyism", "extreme-relativism"],
+      "figure": "soc-culture-attitudes"
+    },
+    {
+      "id": "extreme-relativism",
+      "term": "극단적 문화 상대주의",
+      "aka": [],
+      "def": "인간의 존엄성 같은 보편적 가치를 해치는 문화까지 '그 사회의 문화'라며 인정하는 태도예요. 바람직하지 않아요.",
+      "ex": "인권을 침해하는 관습을 '그 나라 전통'이라며 그냥 받아들이는 것이에요.",
+      "units": ["g1-soc-culture"],
+      "see": ["cultural-relativism", "human-dignity"]
+    },
+    {
+      "id": "direct-democracy",
+      "term": "직접 민주 정치",
+      "aka": [],
+      "def": "국민이 대표를 뽑지 않고 직접 모여 나랏일을 결정하는 방식이에요. 고대 아테네에서 이루어졌어요.",
+      "ex": "고대 아테네 시민들은 민회에 모여 직접 손을 들어 나랏일을 정했어요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["representative-democracy", "ekklesia"],
+      "figure": "soc-dem-history"
+    },
+    {
+      "id": "representative-democracy",
+      "term": "대의 민주 정치",
+      "aka": [],
+      "def": "국민이 선거로 대표를 뽑고, 그 대표가 국민을 대신해 나랏일을 결정하는 방식이에요. 오늘날 민주 정치의 기본이에요.",
+      "ex": "국민이 뽑은 국회 의원들이 국회에서 법률을 만들어요.",
+      "units": ["g1-soc-democracy", "g1-soc-election"],
+      "see": ["direct-democracy", "referendum"],
+      "figure": "soc-dem-history"
+    },
+    {
+      "id": "ekklesia",
+      "term": "민회",
+      "aka": [],
+      "def": "고대 아테네에서 시민들이 한자리에 모여 나랏일을 직접 의논하고 결정하던 회의예요. 여성, 노예, 외국인은 참여할 수 없었어요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["direct-democracy"]
+    },
+    {
+      "id": "civil-revolution",
+      "term": "시민 혁명",
+      "aka": [],
+      "def": "근대에 시민들이 절대 왕정에 맞서 싸워 자유와 평등 같은 권리를 얻어 낸 혁명이에요. 영국 명예혁명, 미국 독립 혁명, 프랑스 혁명이 대표적이에요.",
+      "units": ["g1-soc-democracy", "g1-soc-rights"],
+      "see": ["absolute-monarchy"],
+      "figure": "soc-dem-history"
+    },
+    {
+      "id": "absolute-monarchy",
+      "term": "절대 왕정",
+      "aka": [],
+      "def": "왕이 나라의 모든 권력을 쥐고 마음대로 다스리던 정치 체제예요. 시민 혁명으로 무너졌어요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["civil-revolution"]
+    },
+    {
+      "id": "human-dignity",
+      "term": "인간의 존엄성",
+      "aka": [],
+      "def": "모든 사람은 인간이라는 이유만으로 존중받고 가치 있게 대우받아야 한다는 것이에요. 민주주의의 근본 이념이고, 자유와 평등은 이를 실현하기 위한 이념이에요.",
+      "units": ["g1-soc-democracy", "g1-soc-culture"],
+      "see": ["human-dignity-and-worth"],
+      "figure": "soc-dem-ideals"
+    },
+    {
+      "id": "sovereignty",
+      "term": "주권",
+      "aka": [],
+      "def": "나라의 일을 최종적으로 결정하는 가장 높은 권력이에요. 우리 헌법은 주권이 국민에게 있다고 정하고 있어요.",
+      "units": ["g1-soc-democracy", "g1-soc-election"],
+      "see": ["popular-sovereignty"]
+    },
+    {
+      "id": "popular-sovereignty",
+      "term": "국민 주권",
+      "aka": [],
+      "def": "나라의 주인은 국민이고, 주권이 국민에게 있다는 민주주의의 기본 원리예요. 헌법 제1조 2항에 나와 있어요.",
+      "ex": "\"대한민국의 주권은 국민에게 있고, 모든 권력은 국민으로부터 나온다.\"는 헌법 조항이에요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["sovereignty", "self-government", "constitutionalism", "separation-of-powers"]
+    },
+    {
+      "id": "self-government",
+      "term": "국민 자치",
+      "aka": [],
+      "def": "국민이 스스로 나라를 다스린다는 민주주의의 기본 원리예요. 직접 참여하거나 대표를 뽑아서 다스려요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["popular-sovereignty", "local-autonomy"]
+    },
+    {
+      "id": "constitutionalism",
+      "term": "입헌주의",
+      "aka": [],
+      "def": "국가 권력은 국민의 뜻으로 만든 헌법에 따라 행사되어야 한다는 원리예요. 권력이 함부로 쓰이는 것을 막아요.",
+      "ex": "대통령도 헌법이 정한 범위 안에서만 권한을 쓸 수 있어요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["separation-of-powers", "popular-sovereignty"]
+    },
+    {
+      "id": "separation-of-powers",
+      "term": "권력 분립",
+      "aka": [],
+      "def": "국가 권력을 입법(국회)·행정(정부)·사법(법원)으로 나누어 서로 견제하고 균형을 이루게 하는 원리예요. 권력 남용을 막아 국민의 자유와 권리를 지켜요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["checks-and-balances", "constitutionalism"],
+      "figure": "soc-power-separation"
+    },
+    {
+      "id": "checks-and-balances",
+      "term": "견제와 균형",
+      "aka": [],
+      "def": "나뉜 권력 기관들이 서로 지나치지 않도록 감시하고 제약해서, 어느 한쪽으로 힘이 쏠리지 않게 하는 것이에요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["separation-of-powers"],
+      "figure": "soc-power-separation"
+    },
+    {
+      "id": "majority-rule",
+      "term": "다수결의 원칙",
+      "aka": [],
+      "def": "충분히 토론해도 의견이 하나로 모이지 않을 때 더 많은 사람이 찬성하는 쪽으로 정하는 방법이에요. 이때도 소수의 의견을 존중해야 해요.",
+      "ex": "학급 회의에서 토론 후 투표로 체험 학습 장소를 정해요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["compromise"]
+    },
+    {
+      "id": "compromise",
+      "term": "타협",
+      "aka": [],
+      "def": "서로 다른 의견을 가진 사람들이 조금씩 양보해서 함께 받아들일 수 있는 결론을 찾는 것이에요.",
+      "ex": "놀이공원과 박물관으로 의견이 갈리자 오전엔 박물관, 오후엔 공원에 가기로 해요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["majority-rule", "tolerance"]
+    },
+    {
+      "id": "tolerance",
+      "term": "관용",
+      "aka": [],
+      "def": "나와 다른 생각이나 의견을 가진 사람을 존중하고 받아들이는 태도예요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["critical-thinking", "compromise"]
+    },
+    {
+      "id": "critical-thinking",
+      "term": "비판적 사고",
+      "aka": [],
+      "def": "어떤 주장이나 정보를 무조건 받아들이지 않고 근거가 맞는지 스스로 따져 보는 생각하기 방식이에요.",
+      "units": ["g1-soc-democracy"],
+      "see": ["tolerance", "media-literacy"]
+    },
+    {
+      "id": "political-apathy",
+      "term": "정치적 무관심",
+      "aka": [],
+      "def": "정치나 공동체 문제에 관심을 두지 않고 참여하지 않는 태도예요. 민주주의 발전을 가로막아요.",
+      "ex": "'누가 뽑히든 상관없다'며 선거 날 투표하지 않는 것이에요.",
+      "units": ["g1-soc-democracy"]
+    },
+    {
+      "id": "public-hearing",
+      "term": "공청회",
+      "aka": [],
+      "def": "정책을 정하기 전에 전문가와 시민 등 관계된 사람들의 의견을 공개적으로 듣는 자리예요.",
+      "units": ["g1-soc-democracy"]
+    },
+    {
+      "id": "referendum",
+      "term": "주민 투표",
+      "aka": [],
+      "def": "지역의 중요한 일을 주민이 직접 투표해서 결정하는 제도예요. 대의 민주 정치를 보완하는 직접 민주 정치 요소예요.",
+      "units": ["g1-soc-democracy", "g1-soc-election"],
+      "see": ["recall", "direct-democracy"]
+    },
+    {
+      "id": "legitimacy",
+      "term": "정당성",
+      "aka": [],
+      "def": "권력이나 결정이 올바른 절차를 거쳐 사람들이 따를 만하다고 인정받는 성질이에요. 선거로 뽑힌 대표는 국민에게서 정당성을 얻어요.",
+      "units": ["g1-soc-election"],
+      "see": ["responsible-politics"]
+    },
+    {
+      "id": "responsible-politics",
+      "term": "책임 정치",
+      "aka": [],
+      "def": "대표가 한 일에 대해 국민에게 책임을 지는 정치예요. 일을 잘못한 대표는 다음 선거에서 바꿀 수 있어요.",
+      "units": ["g1-soc-election"],
+      "see": ["legitimacy"]
+    },
+    {
+      "id": "right-to-vote",
+      "term": "선거권",
+      "aka": [],
+      "def": "선거에서 대표를 뽑는 투표를 할 수 있는 권리예요. 우리나라는 만 18세 이상 국민에게 있어요.",
+      "units": ["g1-soc-election"],
+      "see": ["political-rights", "universal-suffrage"]
+    },
+    {
+      "id": "universal-suffrage",
+      "term": "보통 선거",
+      "aka": [],
+      "def": "일정한 나이가 되면 재산, 성별, 신분 등과 관계없이 누구나 투표할 수 있게 하는 원칙이에요. 반대는 제한 선거예요.",
+      "units": ["g1-soc-election", "g1-soc-democracy"],
+      "see": ["restricted-suffrage", "equal-suffrage", "direct-election", "secret-ballot"]
+    },
+    {
+      "id": "restricted-suffrage",
+      "term": "제한 선거",
+      "aka": [],
+      "def": "재산, 성별, 신분 등을 이유로 일부 사람에게만 투표할 권리를 주는 선거예요. 보통 선거의 반대예요.",
+      "ex": "옛날 일부 나라에서 세금을 많이 내는 남성만 투표할 수 있었던 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["universal-suffrage"]
+    },
+    {
+      "id": "equal-suffrage",
+      "term": "평등 선거",
+      "aka": [],
+      "def": "누구나 한 사람이 한 표씩 가지고, 모든 표의 가치가 똑같아야 한다는 원칙이에요. 반대는 차등 선거예요.",
+      "units": ["g1-soc-election"],
+      "see": ["unequal-suffrage", "universal-suffrage"]
+    },
+    {
+      "id": "unequal-suffrage",
+      "term": "차등 선거",
+      "aka": [],
+      "def": "사람에 따라 표의 수나 한 표의 가치를 다르게 하는 선거예요. 평등 선거의 반대예요.",
+      "ex": "재산이 많은 사람에게 두 표를 주는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["equal-suffrage"]
+    },
+    {
+      "id": "direct-election",
+      "term": "직접 선거",
+      "aka": [],
+      "def": "다른 사람이 대신하지 않고 선거권을 가진 본인이 직접 투표해야 한다는 원칙이에요. 반대는 대리 선거예요.",
+      "units": ["g1-soc-election"],
+      "see": ["proxy-voting", "direct-democracy"]
+    },
+    {
+      "id": "proxy-voting",
+      "term": "대리 선거",
+      "aka": [],
+      "def": "본인이 아닌 다른 사람이 대신 투표하는 것이에요. 직접 선거의 원칙에 어긋나요.",
+      "ex": "바쁜 부모님 대신 자녀가 가서 투표하는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["direct-election"]
+    },
+    {
+      "id": "secret-ballot",
+      "term": "비밀 선거",
+      "aka": [],
+      "def": "누가 누구에게 투표했는지 다른 사람이 알 수 없게 하는 원칙이에요. 반대는 공개 선거예요.",
+      "ex": "기표소 안에서 혼자 표시하고 투표용지를 접어서 넣어요.",
+      "units": ["g1-soc-election"],
+      "see": ["open-ballot", "universal-suffrage"]
+    },
+    {
+      "id": "open-ballot",
+      "term": "공개 선거",
+      "aka": [],
+      "def": "누구에게 투표했는지 다른 사람이 알 수 있게 하는 선거예요. 비밀 선거의 반대예요.",
+      "ex": "사람들 앞에서 손을 들어 후보를 뽑는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["secret-ballot"]
+    },
+    {
+      "id": "constituency-by-law",
+      "term": "선거구 법정주의",
+      "aka": [],
+      "def": "선거구(대표를 뽑는 지역 단위)를 국회가 만든 법률로 정하는 제도예요. 선거구를 멋대로 나누는 게리맨더링을 막아요.",
+      "units": ["g1-soc-election"],
+      "see": ["gerrymandering", "public-election-management"],
+      "figure": "soc-gerrymander"
+    },
+    {
+      "id": "gerrymandering",
+      "term": "게리맨더링",
+      "aka": [],
+      "def": "특정 정당이나 후보에게 유리하도록 선거구를 제멋대로 나누는 것이에요.",
+      "ex": "같은 유권자라도 선거구 경계선을 이상하게 그으면 이기는 정당이 바뀔 수 있어요.",
+      "units": ["g1-soc-election"],
+      "see": ["constituency-by-law"],
+      "figure": "soc-gerrymander"
+    },
+    {
+      "id": "public-election-management",
+      "term": "선거 공영제",
+      "aka": [],
+      "def": "선거 과정을 국가가 관리하고 선거 비용의 일부를 국가가 부담하는 제도예요. 돈이 없어도 능력 있는 사람이 출마할 수 있게 해요.",
+      "units": ["g1-soc-election"],
+      "see": ["constituency-by-law", "election-commission"]
+    },
+    {
+      "id": "election-commission",
+      "term": "선거 관리 위원회",
+      "aka": [],
+      "def": "선거와 국민 투표가 공정하게 치러지도록 관리하는 기관이에요. 다른 국가 기관에서 독립된 헌법 기관이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["public-election-management"]
+    },
+    {
+      "id": "interest-group",
+      "term": "이익 집단",
+      "aka": [],
+      "def": "같은 직업이나 이해관계를 가진 사람들이 자기 집단의 특수한 이익을 위해 모인 단체예요. 정권을 얻는 것이 목적은 아니에요.",
+      "ex": "의사 협회, 노동조합, 기업인 단체 등이 있어요.",
+      "units": ["g1-soc-election"],
+      "see": ["civic-group"]
+    },
+    {
+      "id": "civic-group",
+      "term": "시민 단체",
+      "aka": [],
+      "def": "시민들이 자발적으로 모여 사회 전체의 이익(공익)을 위해 활동하는 단체예요. 정권을 얻는 것이 목적은 아니에요.",
+      "ex": "환경 단체, 소비자 단체 등이 있어요.",
+      "units": ["g1-soc-election"],
+      "see": ["interest-group"]
+    },
+    {
+      "id": "political-process",
+      "term": "정치 과정",
+      "aka": [],
+      "def": "사회의 여러 요구가 정책으로 결정되고 실행된 뒤, 그 결과에 대한 반응이 다시 새 요구로 이어지는 흐름 전체예요.",
+      "units": ["g1-soc-election"],
+      "see": ["input", "policy-making-body", "output", "feedback"],
+      "figure": "soc-political-process"
+    },
+    {
+      "id": "input",
+      "term": "투입",
+      "aka": [],
+      "def": "정치 과정에서 개인과 집단의 요구와 지지가 정책 결정 기구로 전달되는 단계예요.",
+      "ex": "학부모들이 통학로 안전 대책을 세워 달라고 구청에 요구하는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["output", "feedback", "political-process"],
+      "figure": "soc-political-process"
+    },
+    {
+      "id": "policy-making-body",
+      "term": "정책 결정 기구",
+      "aka": [],
+      "def": "들어온 요구와 지지를 바탕으로 법률이나 정책을 만드는 곳이에요. 국회와 정부가 대표적이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["input", "output", "political-process"],
+      "figure": "soc-political-process"
+    },
+    {
+      "id": "output",
+      "term": "산출",
+      "aka": [],
+      "def": "정치 과정에서 정책 결정 기구가 정한 법률이나 정책이 실제로 실행되는 단계예요.",
+      "ex": "구청이 학교 앞에 과속 단속 카메라를 설치하는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["input", "feedback", "political-process"],
+      "figure": "soc-political-process"
+    },
+    {
+      "id": "feedback",
+      "term": "환류",
+      "aka": ["피드백"],
+      "def": "실행된 정책에 대한 평가와 반응이 다시 새로운 요구가 되어 정치 과정으로 돌아오는 것이에요.",
+      "ex": "카메라 설치 뒤 '횡단보도도 늘려 달라'는 새 요구가 나오는 것이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["input", "output", "political-process"],
+      "figure": "soc-political-process"
+    },
+    {
+      "id": "local-autonomy",
+      "term": "지방 자치",
+      "aka": [],
+      "def": "지역 주민이 대표를 뽑고, 그 지역의 일을 주민 스스로 결정하고 해결하는 제도예요.",
+      "units": ["g1-soc-election"],
+      "see": ["grassroots-democracy", "local-council", "local-government-head"],
+      "figure": "soc-local-autonomy"
+    },
+    {
+      "id": "grassroots-democracy",
+      "term": "풀뿌리 민주주의",
+      "aka": ["민주주의의 학교"],
+      "def": "지방 자치를 부르는 별명이에요. 주민이 가까운 곳에서 정치에 참여하며 민주주의를 배우고 그 바탕을 다지기 때문에 이렇게 불러요.",
+      "units": ["g1-soc-election"],
+      "see": ["local-autonomy"]
+    },
+    {
+      "id": "local-council",
+      "term": "지방 의회",
+      "aka": [],
+      "def": "주민이 뽑은 지방 의원들로 이루어진 지역의 의결 기관이에요. 조례를 만들고 지방 자치 단체의 예산을 심의해요.",
+      "units": ["g1-soc-election"],
+      "see": ["local-government-head", "ordinance", "deciding-body"],
+      "figure": "soc-local-autonomy"
+    },
+    {
+      "id": "local-government-head",
+      "term": "지방 자치 단체장",
+      "aka": ["단체장"],
+      "def": "시장, 군수, 구청장, 도지사처럼 주민이 뽑은 지방 자치 단체의 대표예요. 집행 기관으로서 정책과 조례를 실행해요.",
+      "units": ["g1-soc-election"],
+      "see": ["local-council", "executive-body"],
+      "figure": "soc-local-autonomy"
+    },
+    {
+      "id": "deciding-body",
+      "term": "의결 기관",
+      "aka": [],
+      "def": "어떤 일을 할지 의논해서 결정하는 기관이에요. 지방 자치에서는 지방 의회가 의결 기관이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["executive-body", "local-council"]
+    },
+    {
+      "id": "executive-body",
+      "term": "집행 기관",
+      "aka": [],
+      "def": "결정된 일을 실제로 실행하는 기관이에요. 지방 자치에서는 지방 자치 단체장이 집행 기관이에요.",
+      "units": ["g1-soc-election"],
+      "see": ["deciding-body", "local-government-head"]
+    },
+    {
+      "id": "ordinance",
+      "term": "조례",
+      "aka": [],
+      "def": "지방 의회가 법률의 범위 안에서 만드는, 그 지역에서만 적용되는 규칙이에요. 법률은 국회가 만들어요.",
+      "ex": "어느 시에서 '청소년 교통비 지원 조례'를 만들어 그 시의 청소년만 지원받아요.",
+      "units": ["g1-soc-election"],
+      "see": ["local-council"]
+    },
+    {
+      "id": "recall",
+      "term": "주민 소환제",
+      "aka": [],
+      "def": "문제가 있는 지방 자치 단체장이나 지방 의원을 주민이 투표로 임기 중에 물러나게 할 수 있는 제도예요.",
+      "units": ["g1-soc-election"],
+      "see": ["referendum", "participatory-budgeting"]
+    },
+    {
+      "id": "participatory-budgeting",
+      "term": "주민 참여 예산제",
+      "aka": [],
+      "def": "지방 자치 단체가 예산을 짜는 과정에 주민이 직접 참여해 의견을 내는 제도예요.",
+      "ex": "주민들이 제안한 동네 놀이터 고치기 사업이 구 예산에 반영돼요.",
+      "units": ["g1-soc-election"],
+      "see": ["recall", "referendum"]
+    },
+    {
+      "id": "social-norm",
+      "term": "사회 규범",
+      "aka": [],
+      "def": "사회생활을 하면서 사람들이 지켜야 할 규칙이에요. 관습, 도덕, 종교 규범, 법이 있어요.",
+      "units": ["g1-soc-law"],
+      "see": ["morality", "coercive-power"]
+    },
+    {
+      "id": "coercive-power",
+      "term": "강제력",
+      "aka": [],
+      "def": "따르지 않는 사람에게 억지로라도 지키게 하는 힘이에요. 법은 국가의 강제력이 있어서 어기면 처벌이나 손해 배상 같은 제재를 받아요.",
+      "units": ["g1-soc-law"],
+      "see": ["morality", "social-norm"]
+    },
+    {
+      "id": "morality",
+      "term": "도덕",
+      "aka": [],
+      "def": "개인이 양심에 따라 스스로 지키는 사회 규범이에요. 어기면 비난을 받지만 국가가 처벌하지는 않아요.",
+      "ex": "어른께 인사하기는 도덕, 무단 횡단 금지는 법이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["coercive-power", "social-norm"]
+    },
+    {
+      "id": "justice",
+      "term": "정의 실현",
+      "aka": [],
+      "def": "각자에게 정당한 몫을 주는 것으로, 법의 가장 근본적인 목적이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["public-welfare"]
+    },
+    {
+      "id": "public-welfare",
+      "term": "공공복리",
+      "aka": [],
+      "def": "사회 구성원 모두의 행복과 이익이에요. 법의 목적 중 하나이고, 기본권을 제한할 수 있는 목적 중 하나이기도 해요.",
+      "units": ["g1-soc-law", "g1-soc-rights"],
+      "see": ["justice", "essential-content"]
+    },
+    {
+      "id": "public-law",
+      "term": "공법",
+      "aka": [],
+      "def": "국가와 개인, 또는 국가 기관 사이의 관계를 다루는 법이에요. 헌법, 형법, 행정법, 소송법 등이 있어요.",
+      "units": ["g1-soc-law"],
+      "see": ["private-law", "social-law", "criminal-law"],
+      "figure": "soc-law-types"
+    },
+    {
+      "id": "private-law",
+      "term": "사법",
+      "aka": [],
+      "def": "개인과 개인 사이의 관계를 다루는 법이에요. 민법(계약, 가족, 상속)과 상법(회사, 거래)이 있어요.",
+      "units": ["g1-soc-law"],
+      "see": ["public-law", "social-law", "civil-law"],
+      "figure": "soc-law-types"
+    },
+    {
+      "id": "social-law",
+      "term": "사회법",
+      "aka": [],
+      "def": "개인 사이의 관계에 국가가 끼어들어 사회적 약자를 보호하는 법이에요. 노동법, 경제법, 사회 보장법 등이 있어요.",
+      "ex": "회사가 아무리 계약했더라도 근로 기준법보다 나쁜 조건으로는 일을 시킬 수 없어요.",
+      "units": ["g1-soc-law"],
+      "see": ["public-law", "private-law", "labor-standards-act"],
+      "figure": "soc-law-types"
+    },
+    {
+      "id": "civil-law",
+      "term": "민법",
+      "aka": [],
+      "def": "계약, 가족, 상속처럼 개인과 개인 사이의 관계를 정한 법이에요. 사법에 속해요.",
+      "units": ["g1-soc-law"],
+      "see": ["criminal-law", "private-law"]
+    },
+    {
+      "id": "criminal-law",
+      "term": "형법",
+      "aka": [],
+      "def": "어떤 행동이 범죄인지, 그에 대해 어떤 형벌을 줄지 정한 법이에요. 국가가 처벌하므로 공법에 속해요.",
+      "units": ["g1-soc-law"],
+      "see": ["civil-law", "public-law"]
+    },
+    {
+      "id": "labor-standards-act",
+      "term": "근로 기준법",
+      "aka": [],
+      "def": "임금, 근로 시간, 휴일 등 근로 조건의 최저 기준을 정해 근로자를 보호하는 법이에요. 사회법에 속해요.",
+      "units": ["g1-soc-law", "g1-soc-rights"],
+      "see": ["social-law", "minimum-wage", "labor-contract"]
+    },
+    {
+      "id": "civil-trial",
+      "term": "민사 재판",
+      "aka": [],
+      "def": "돈, 계약, 손해 배상 같은 개인 사이의 다툼을 해결하는 재판이에요. 소송을 건 원고와 소송을 당한 피고가 다퉈요.",
+      "ex": "빌려준 돈을 돌려받지 못해 법원에 소송을 내는 것이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["criminal-trial", "plaintiff", "defendant"],
+      "figure": "soc-trial-parties"
+    },
+    {
+      "id": "criminal-trial",
+      "term": "형사 재판",
+      "aka": [],
+      "def": "범죄를 저질렀는지 판단하고, 죄가 있으면 형벌을 정하는 재판이에요. 검사가 기소하고, 기소된 사람을 피고인이라고 해요.",
+      "units": ["g1-soc-law"],
+      "see": ["civil-trial", "accused", "indictment"],
+      "figure": "soc-trial-parties"
+    },
+    {
+      "id": "administrative-trial",
+      "term": "행정 재판",
+      "aka": [],
+      "def": "행정 기관의 잘못된 처분으로 피해를 입은 사람이 그 처분을 바로잡아 달라고 하는 재판이에요.",
+      "ex": "구청이 영업 정지를 부당하게 내렸다며 가게 주인이 소송을 내는 것이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["civil-trial", "family-trial"]
+    },
+    {
+      "id": "family-trial",
+      "term": "가사 재판",
+      "aka": [],
+      "def": "이혼, 상속처럼 가족 사이에 생긴 다툼을 다루는 재판이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["civil-trial", "administrative-trial"]
+    },
+    {
+      "id": "plaintiff",
+      "term": "원고",
+      "aka": [],
+      "def": "민사 재판에서 법원에 소송을 건 사람이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["defendant", "civil-trial"],
+      "figure": "soc-trial-parties"
+    },
+    {
+      "id": "defendant",
+      "term": "피고",
+      "aka": [],
+      "def": "민사 재판에서 소송을 당한 사람이에요. 형사 재판의 피고인과 헷갈리지 마세요.",
+      "units": ["g1-soc-law"],
+      "see": ["accused", "plaintiff"],
+      "figure": "soc-trial-parties"
+    },
+    {
+      "id": "accused",
+      "term": "피고인",
+      "aka": [],
+      "def": "형사 재판에서 죄를 지었다고 의심받아 검사에게 기소된 사람이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["defendant", "indictment", "criminal-trial"],
+      "figure": "soc-trial-parties"
+    },
+    {
+      "id": "indictment",
+      "term": "기소",
+      "aka": [],
+      "def": "검사가 범죄 혐의가 있는 사람을 처벌해 달라고 법원에 재판을 청구하는 것이에요. 이렇게 형사 재판이 시작돼요.",
+      "units": ["g1-soc-law"],
+      "see": ["accused", "criminal-trial"]
+    },
+    {
+      "id": "judicial-independence",
+      "term": "사법권의 독립",
+      "aka": [],
+      "def": "법원이 국회나 정부의 간섭을 받지 않고, 법관이 헌법과 법률, 양심에 따라 독립해서 재판하는 것이에요. 공정한 재판을 위한 제도예요.",
+      "units": ["g1-soc-law"],
+      "see": ["three-tier-trial", "open-trial", "evidence-trial"]
+    },
+    {
+      "id": "three-tier-trial",
+      "term": "3심제",
+      "aka": ["심급 제도"],
+      "def": "한 사건에 대해 원칙적으로 세 번까지 재판을 받을 수 있게 한 제도예요. 잘못된 판결을 바로잡을 기회를 주려는 거예요.",
+      "units": ["g1-soc-law"],
+      "see": ["appeal", "final-appeal"],
+      "figure": "soc-three-tier"
+    },
+    {
+      "id": "appeal",
+      "term": "항소",
+      "aka": [],
+      "def": "1심 판결에 따를 수 없을 때 2심 법원에 다시 재판해 달라고 요청하는 것이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["final-appeal", "three-tier-trial"],
+      "figure": "soc-three-tier"
+    },
+    {
+      "id": "final-appeal",
+      "term": "상고",
+      "aka": [],
+      "def": "2심 판결에 따를 수 없을 때 3심 법원인 대법원에 다시 재판해 달라고 요청하는 것이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["appeal"],
+      "figure": "soc-three-tier"
+    },
+    {
+      "id": "open-trial",
+      "term": "공개 재판주의",
+      "aka": [],
+      "def": "재판의 심리와 판결을 국민에게 공개하는 원칙이에요. 심리는 예외적으로 비공개할 수 있지만 판결은 반드시 공개해요.",
+      "units": ["g1-soc-law"],
+      "see": ["evidence-trial", "judicial-independence"]
+    },
+    {
+      "id": "evidence-trial",
+      "term": "증거 재판주의",
+      "aka": [],
+      "def": "재판에서 사실을 인정할 때는 짐작이나 소문이 아니라 증거에 따라야 한다는 원칙이에요.",
+      "units": ["g1-soc-law"],
+      "see": ["open-trial", "judicial-independence"]
+    },
+    {
+      "id": "jury-trial",
+      "term": "국민 참여 재판",
+      "aka": [],
+      "def": "일부 형사 재판에서 국민이 배심원으로 참여해 유죄인지 무죄인지 등에 대한 의견을 내는 제도예요. 배심원의 의견은 판사에게 권고하는 효력만 있어요.",
+      "units": ["g1-soc-law"],
+      "see": ["juror"]
+    },
+    {
+      "id": "juror",
+      "term": "배심원",
+      "aka": [],
+      "def": "국민 참여 재판에 뽑혀 재판을 지켜보고 의견을 내는 일반 국민이에요. 판사가 그 의견을 반드시 따를 필요는 없어요.",
+      "units": ["g1-soc-law"],
+      "see": ["jury-trial"]
+    },
+    {
+      "id": "human-rights",
+      "term": "인권",
+      "aka": [],
+      "def": "인간이라면 누구나 태어날 때부터 누리는 기본적인 권리예요. 국가가 허락해 주어서 생기는 것이 아니에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["basic-rights", "innateness", "universality", "inviolability", "permanence"]
+    },
+    {
+      "id": "innateness",
+      "term": "천부성",
+      "aka": [],
+      "def": "인권은 누가 주는 것이 아니라 태어날 때부터 저절로 가진다는 특징이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["universality", "inviolability", "permanence"]
+    },
+    {
+      "id": "universality",
+      "term": "보편성",
+      "aka": [],
+      "def": "인권은 성별, 인종, 국적 등과 관계없이 모든 사람이 누린다는 특징이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["innateness", "inviolability", "permanence"]
+    },
+    {
+      "id": "inviolability",
+      "term": "불가침성",
+      "aka": [],
+      "def": "인권은 국가를 포함해 누구도 함부로 빼앗거나 침해할 수 없다는 특징이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["innateness", "universality", "permanence"]
+    },
+    {
+      "id": "permanence",
+      "term": "항구성",
+      "aka": [],
+      "def": "인권은 일시적인 것이 아니라 영원히 보장된다는 특징이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["innateness", "universality", "inviolability"]
+    },
+    {
+      "id": "udhr",
+      "term": "세계 인권 선언",
+      "aka": [],
+      "def": "1948년 국제 연합(UN)이 모든 사람과 모든 나라가 지켜야 할 인권의 기준을 밝힌 선언이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["human-rights"]
+    },
+    {
+      "id": "basic-rights",
+      "term": "기본권",
+      "aka": [],
+      "def": "헌법이 보장하는 국민의 기본적인 권리, 곧 헌법에 담긴 인권이에요. 자유권, 평등권, 참정권, 사회권, 청구권이 있어요.",
+      "units": ["g1-soc-rights"],
+      "see": ["human-rights", "human-dignity-and-worth", "essential-content"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "human-dignity-and-worth",
+      "term": "인간의 존엄과 가치",
+      "aka": [],
+      "def": "모든 사람이 인간으로서 존중받아야 한다는 것으로, 헌법 제10조에 담긴 모든 기본권의 바탕이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["pursuit-of-happiness", "human-dignity", "basic-rights"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "pursuit-of-happiness",
+      "term": "행복 추구권",
+      "aka": [],
+      "def": "누구나 스스로 행복을 찾아 살아갈 수 있는 권리예요. 인간의 존엄과 가치와 함께 헌법 제10조에 있고, 모든 기본권의 바탕이 돼요.",
+      "units": ["g1-soc-rights"],
+      "see": ["human-dignity-and-worth", "basic-rights"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "liberty-rights",
+      "term": "자유권",
+      "aka": [],
+      "def": "국가의 간섭을 받지 않고 자유롭게 생각하고 생활할 권리예요. 근대 시민 혁명 때부터 보장된 가장 오래된 기본권이에요.",
+      "ex": "종교의 자유, 언론의 자유, 거주 이전의 자유, 직업 선택의 자유가 있어요.",
+      "units": ["g1-soc-rights"],
+      "see": ["social-rights", "equality-rights"],
+      "figure": "soc-freedom-vs-social"
+    },
+    {
+      "id": "equality-rights",
+      "term": "평등권",
+      "aka": [],
+      "def": "성별, 종교, 사회적 신분 등을 이유로 부당하게 차별받지 않을 권리예요.",
+      "ex": "'모든 국민은 법 앞에 평등하다'는 것이 대표적이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["liberty-rights", "political-rights"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "political-rights",
+      "term": "참정권",
+      "aka": [],
+      "def": "국민이 나라의 정치에 참여할 수 있는 권리예요. 선거권, 피선거권, 공무 담임권, 국민 투표권이 있어요.",
+      "units": ["g1-soc-rights", "g1-soc-democracy"],
+      "see": ["right-to-vote", "claim-rights"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "social-rights",
+      "term": "사회권",
+      "aka": [],
+      "def": "인간다운 생활을 할 수 있도록 국가에 적극적으로 보장해 달라고 요구할 권리예요. 현대 복지 국가에서 강조돼요.",
+      "ex": "교육받을 권리, 근로의 권리, 환경권이 있어요.",
+      "units": ["g1-soc-rights"],
+      "see": ["liberty-rights", "right-to-work"],
+      "figure": "soc-freedom-vs-social"
+    },
+    {
+      "id": "claim-rights",
+      "term": "청구권",
+      "aka": [],
+      "def": "기본권이 침해되었을 때 국가에 구제를 요구할 수 있는 권리예요. 다른 기본권을 지키기 위한 수단이 되는 기본권이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["state-compensation", "political-rights"],
+      "figure": "soc-basic-rights"
+    },
+    {
+      "id": "state-compensation",
+      "term": "국가 배상 청구권",
+      "aka": [],
+      "def": "공무원의 잘못된 직무 행위로 손해를 입었을 때 국가나 지방 자치 단체에 배상을 요구할 수 있는 권리예요. 청구권에 속해요.",
+      "units": ["g1-soc-rights"],
+      "see": ["claim-rights"]
+    },
+    {
+      "id": "essential-content",
+      "term": "본질적인 내용",
+      "aka": [],
+      "def": "기본권의 핵심이 되는 부분이에요. 헌법 제37조 2항에 따라 기본권을 법률로 제한하더라도 이 부분은 침해할 수 없어요.",
+      "units": ["g1-soc-rights"],
+      "see": ["basic-rights", "public-welfare"]
+    },
+    {
+      "id": "constitutional-complaint",
+      "term": "헌법 소원",
+      "aka": [],
+      "def": "공권력 때문에 헌법이 보장한 기본권을 침해당한 사람이 헌법재판소에 바로잡아 달라고 청구하는 것이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["constitutional-court"]
+    },
+    {
+      "id": "constitutional-court",
+      "term": "헌법재판소",
+      "aka": [],
+      "def": "법률이 헌법에 어긋나는지 판단하고, 헌법 소원 심판 등으로 국민의 기본권을 지키는 기관이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["constitutional-complaint"]
+    },
+    {
+      "id": "nhrck",
+      "term": "국가 인권 위원회",
+      "aka": [],
+      "def": "인권 침해나 차별 행위를 조사하고, 이를 바로잡도록 권고하는 국가 기관이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["acrc", "constitutional-court"]
+    },
+    {
+      "id": "acrc",
+      "term": "국민 권익 위원회",
+      "aka": [],
+      "def": "행정 기관의 잘못된 처분 등으로 불편이나 피해를 입은 국민의 고충 민원을 처리하고, 부패를 막는 일을 하는 국가 기관이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["nhrck"]
+    },
+    {
+      "id": "right-to-work",
+      "term": "근로의 권리",
+      "aka": [],
+      "def": "일할 능력과 뜻이 있는 사람이 국가에 일할 기회를 요구할 수 있는 권리예요. 사회권에 속해요.",
+      "units": ["g1-soc-rights"],
+      "see": ["three-labor-rights", "social-rights"]
+    },
+    {
+      "id": "three-labor-rights",
+      "term": "근로 3권",
+      "aka": [],
+      "def": "근로자가 사용자와 대등한 위치에서 근로 조건을 정할 수 있게 보장하는 세 가지 권리예요. 단결권, 단체 교섭권, 단체 행동권이에요.",
+      "units": ["g1-soc-rights"],
+      "see": ["right-to-organize", "collective-bargaining", "collective-action"]
+    },
+    {
+      "id": "right-to-organize",
+      "term": "단결권",
+      "aka": [],
+      "def": "근로자가 노동조합을 만들거나 가입할 수 있는 권리예요. 근로 3권 중 하나예요.",
+      "units": ["g1-soc-rights"],
+      "see": ["collective-bargaining", "collective-action", "three-labor-rights"]
+    },
+    {
+      "id": "collective-bargaining",
+      "term": "단체 교섭권",
+      "aka": [],
+      "def": "노동조합이 임금이나 근로 시간 같은 근로 조건을 사용자와 협상할 수 있는 권리예요. 근로 3권 중 하나예요.",
+      "units": ["g1-soc-rights"],
+      "see": ["right-to-organize", "collective-action", "three-labor-rights"]
+    },
+    {
+      "id": "collective-action",
+      "term": "단체 행동권",
+      "aka": [],
+      "def": "교섭이 잘 되지 않을 때 근로자들이 파업 같은 단체 행동을 할 수 있는 권리예요. 근로 3권 중 하나예요.",
+      "units": ["g1-soc-rights"],
+      "see": ["right-to-organize", "collective-bargaining", "three-labor-rights"]
+    },
+    {
+      "id": "minimum-wage",
+      "term": "최저 임금",
+      "aka": [],
+      "def": "사용자가 근로자에게 적어도 이만큼은 주어야 한다고 국가가 정한 임금이에요. 청소년에게도 성인과 똑같이 적용돼요.",
+      "ex": "편의점에서 아르바이트하는 청소년도 최저 임금보다 적게 받으면 안 돼요.",
+      "units": ["g1-soc-rights"],
+      "see": ["labor-contract", "labor-standards-act"]
+    },
+    {
+      "id": "labor-contract",
+      "term": "근로 계약서",
+      "aka": [],
+      "def": "일을 시작하기 전에 임금, 근로 시간, 하는 일 같은 근로 조건을 적어 근로자와 사용자가 함께 확인하는 문서예요. 청소년도 꼭 써야 해요.",
+      "units": ["g1-soc-rights"],
+      "see": ["minimum-wage", "labor-standards-act"]
+    }
+  ]
+}

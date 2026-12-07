@@ -143,6 +143,75 @@ for s in cat["schools"]:
                 if uid not in unit_ids:
                     err(f"{e['id']}: 등록되지 않은 단원 {uid}")
 
+# 용어 사전: data/terms/g학년/과목.json. 본문(요약·카드·풀이)에 나오는 용어에 자동으로 링크가 걸린다.
+# 링크는 **강조** 경계를 넘지 못하므로 그 안쪽 조각 단위로 찾는다(app.js linkTerms와 같은 규칙).
+TERM_DIR = ROOT / "data" / "terms"
+term_total = 0
+
+
+def unit_texts(u):
+    out = [u.get("summary", "")]
+    for c in u.get("cards", []):
+        out += c.get("body", []) + c.get("after", []) + c.get("formula", [])
+        out += [str(x) for row in c.get("table", {}).get("rows", []) for x in row]
+    out += [q.get("explain", "") for q in u.get("questions", [])]
+    return [seg for t in out for seg in re.split(r"\*\*|\n", t or "") if seg]
+
+
+units_by_id = {m["id"]: m for m in cat["units"]}
+listed = {g["file"] for g in cat.get("glossaries", [])}
+for g in cat.get("glossaries", []):
+    if not (ROOT / g["file"]).exists():
+        err(f"catalog glossaries: 파일 없음 {g['file']}")
+for f in sorted(TERM_DIR.glob("g*/*.json")):
+    rel = f.relative_to(ROOT).as_posix()
+    if rel not in listed:
+        err(f"{rel}: catalog.json의 glossaries에 등록되지 않음")
+    gl = load(rel)
+    if gl is None:
+        continue
+    sj, gr = gl.get("subject"), gl.get("grade")
+    if sj not in subjects or rel != f"data/terms/g{gr}/{sj}.json":
+        err(f"{rel}: subject/grade가 파일 위치(data/terms/g학년/과목.json)와 다름")
+    my_units = [m for m in cat["units"] if m["subject"] == sj and m["grade"] == gr]
+    texts = {}
+    for m in my_units:
+        u = load(m["file"])
+        texts[m["id"]] = unit_texts(u) if u else []
+    all_text = [t for ts in texts.values() for t in ts]
+    ids, surfaces = set(), {}
+    terms = gl.get("terms", [])
+    for t in terms:
+        tid = t.get("id")
+        where = f"{rel} {tid}"
+        check_link_id("용어", tid)
+        if tid in ids:
+            err(f"용어 id 중복: {where}")
+        ids.add(tid)
+        if not t.get("def"):
+            err(f"{where}: 뜻(def) 없음")
+        names = [t.get("term", "")] + t.get("aka", [])
+        for n in names:
+            if len(n) < 2:
+                err(f"{where}: 용어는 두 글자 이상 ({n!r})")
+            if n in surfaces:
+                err(f"{where}: '{n}'이(가) {surfaces[n]}와 겹침")
+            surfaces[n] = tid
+        for uid in t.get("units", []):
+            if uid not in texts:
+                err(f"{where}: 이 과목·학년에 없는 단원 {uid}")
+        if "figure" in t:
+            check_figs(where, t["figure"])
+        # 링크는 units에 적은 단원에서만 걸린다 (units가 비면 과목 전체)
+        scope = [x for uid in t.get("units", []) for x in texts.get(uid, [])] if t.get("units") else all_text
+        if not any(n in s for n in names for s in scope):
+            err(f"{where}: '{t.get('term')}'(또는 aka)가 자기 단원 본문·표·풀이에 한 번도 안 나옴 (링크가 걸리지 않음)")
+    for t in terms:
+        for s in t.get("see", []):
+            if s not in ids:
+                err(f"{rel} {t.get('id')}: see에 없는 용어 {s}")
+    term_total += len(terms)
+
 # 그림 파일: 직접 그린 SVG만. 스크립트·외부 연결·이벤트 속성 금지, viewBox 필수
 for f in sorted(FIG_DIR.glob("*.svg")):
     t = f.read_text(encoding="utf-8")
@@ -163,4 +232,4 @@ if errors:
     for e in errors:
         print(" -", e)
     sys.exit(1)
-print(f"OK: 학교 {len(cat['schools'])}곳, 단원 {len(unit_ids)}개, 문제 {q_total}개, 그림 {len(used_figs)}개")
+print(f"OK: 학교 {len(cat['schools'])}곳, 단원 {len(unit_ids)}개, 문제 {q_total}개, 그림 {len(used_figs)}개, 용어 {term_total}개")

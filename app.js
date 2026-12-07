@@ -86,8 +86,100 @@ function hydrateFigs(root = view) {
   });
 }
 
-const table = t => `<div class="scroll"><table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
-  <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+// cell: 칸 글자를 HTML로 바꾸는 함수 (단원 카드에서는 용어 링크를 거는 함수를 넘김, 문제의 표는 그냥 글자)
+const table = (t, cell = esc) => `<div class="scroll"><table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+  <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
+
+// ───────── 용어 사전 (data/terms/g학년/과목.json, catalog.json의 glossaries에 등록) ─────────
+// 단원 설명·풀이에 나오는 용어 글자에 자동으로 링크를 걸고, 누르면 뜻풀이 창을 띄운다.
+// 문제(지문·보기)에는 걸지 않는다: 답을 미리 알려 줄 수 있어서.
+const GL = new Map(); // "학년:과목" → { key, list, byId, bySurface, re }
+const reEsc = s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+function gloss(subject, grade) {
+  const key = grade + ':' + subject;
+  if (!GL.has(key)) {
+    const m = (C.glossaries || []).find(g => g.subject === subject && g.grade == grade);
+    GL.set(key, (m ? load(m.file) : Promise.resolve({ terms: [] })).catch(() => ({ terms: [] })).then(d => {
+      const list = d.terms || [], byId = new Map(list.map(t => [t.id, t])), bySurface = new Map();
+      list.forEach(t => [t.term, ...(t.aka || [])].forEach(n => bySurface.set(esc(n), t.id)));
+      const g = { key, subject, grade, list, byId, bySurface, reBy: new Map() };
+      GL.set(key, Object.assign(Promise.resolve(g), { ready: g }));
+      return g;
+    }));
+  }
+  return GL.get(key);
+}
+const glossNow = (subject, grade) => GL.get(grade + ':' + subject)?.ready; // 이미 불러온 사전 (없으면 undefined)
+// 단원 uid에서 찾을 용어: 그 단원을 units에 적은 용어만 ('자전'이 다른 단원의 '자전거'에 걸리지 않게)
+function termRe(g, uid) {
+  if (!g.reBy.has(uid)) {
+    // 긴 말부터: '상대도수'가 '도수'보다 먼저 걸리게
+    const names = [...g.bySurface].filter(([, id]) => { const u = g.byId.get(id).units; return !u?.length || u.includes(uid); })
+      .map(([n]) => n).sort((a, b) => b.length - a.length);
+    g.reBy.set(uid, names.length ? new RegExp(names.map(reEsc).join('|'), 'g') : null);
+  }
+  return g.reBy.get(uid);
+}
+// rich()로 만든 HTML의 글자 부분에서만 용어를 찾아 버튼으로 감싼다. used: 한 묶음(카드·풀이) 안에서 용어마다 첫 번째만
+function linkTerms(html, g, uid, used = new Set()) {
+  const re = g && termRe(g, uid);
+  if (!re) return html;
+  return html.split(/(<[^>]+>)/).map((part, i) => i % 2 ? part : part.replace(re, w => {
+    const id = g.bySurface.get(w);
+    if (used.has(id)) return w;
+    used.add(id);
+    return `<button type="button" class="term" data-g="${g.key}" data-term="${esc(id)}">${w}</button>`;
+  })).join('');
+}
+const dlg = $('#termDlg');
+let termStack = [], dlgPushed = false, dlgGo = null;
+async function openTerm(gkey, id, push = true) {
+  const [grade, subject] = gkey.split(':');
+  const g = await gloss(subject, grade), t = g.byId.get(id);
+  if (!t) return;
+  if (push) termStack.push([gkey, id]);
+  const units = (t.units || []).map(uid => C.units.find(u => u.id === uid)).filter(Boolean);
+  const sees = (t.see || []).map(s => g.byId.get(s)).filter(Boolean);
+  $('#termBody').innerHTML = `<div class="sheet-h">
+      ${termStack.length > 1 ? '<button type="button" class="linkbtn" data-dlg="prev">← 앞 용어</button>' : `<span class="tag">${esc(subj(subject).name)} 용어</span>`}
+      <button type="button" class="x" data-dlg="close" aria-label="닫기">✕</button></div>
+    <h2 id="termTitle">${esc(t.term)}</h2>
+    ${t.aka?.length ? `<p class="sub">같은 말: ${t.aka.map(esc).join(', ')}</p>` : ''}
+    <p class="def">${rich(t.def)}</p>
+    ${t.ex ? `<p class="ex"><b>예</b>${rich(t.ex)}</p>` : ''}
+    ${figs(t.figure)}
+    ${sees.length ? `<div class="see"><b>함께 보기</b>${sees.map(s => `<button type="button" class="chip" data-g="${g.key}" data-term="${esc(s.id)}">${esc(s.term)}</button>`).join('')}</div>` : ''}
+    ${units.length ? `<div class="see"><b>나오는 단원</b>${units.map(u => `<a class="chip" href="#unit-${esc(u.id)}">${esc(u.title)}</a>`).join('')}</div>` : ''}
+    <a class="linkbtn" href="#terms-${esc(subject)}">${esc(subj(subject).name)} 용어 사전 전체 보기</a>`;
+  hydrateFigs($('#termBody'));
+  $('#termBody').scrollTop = 0;
+  if (!dlg.open) {
+    dlg.showModal();
+    // 휴대폰 '뒤로' 버튼이 페이지 대신 이 창을 닫도록 기록 한 칸 추가 (막힌 환경이면 그냥 넘어감)
+    try { history.pushState({ term: 1 }, ''); dlgPushed = true; } catch { dlgPushed = false; }
+  }
+}
+document.addEventListener('click', e => {
+  const t = e.target.closest('[data-term]');
+  if (t) { e.preventDefault(); openTerm(t.dataset.g, t.dataset.term); return; }
+  if (!dlg.open) return;
+  const d = e.target.closest('[data-dlg]');
+  if (d?.dataset.dlg === 'close' || e.target === dlg) dlg.close(); // 바깥 어두운 곳을 눌러도 닫힘
+  else if (d?.dataset.dlg === 'prev') { termStack.pop(); openTerm(...termStack[termStack.length - 1], false); }
+  else { const a = e.target.closest('a[href^="#"]'); if (a) { e.preventDefault(); dlgGo = a.getAttribute('href'); dlg.close(); } }
+});
+// 창을 닫으면 위에서 추가한 기록 한 칸을 되돌리고, 단원 링크를 눌렀다면 그 다음에 이동
+dlg.addEventListener('close', () => {
+  termStack = [];
+  if (dlgPushed) { dlgPushed = false; history.back(); }
+  else if (dlgGo) { location.hash = dlgGo; dlgGo = null; }
+  // 기록 되돌리기 알림(popstate)이 오지 않는 환경 대비
+  setTimeout(() => { if (dlgGo) { location.hash = dlgGo; dlgGo = null; } }, 400);
+});
+addEventListener('popstate', () => {
+  if (dlg.open) { dlgPushed = false; dlg.close(); }
+  if (dlgGo) { const h = dlgGo; dlgGo = null; location.hash = h; }
+});
 
 // ───────── 화면: 홈 ─────────
 function examCard(e, sch, tag = 'a') {
@@ -143,9 +235,11 @@ async function vStudy(subject) {
   const cur = subjects.includes(subject) ? subject : subjects[0];
   const units = await Promise.all(unitsMeta(sch, cur).map(m => loadUnit(m.id)));
   const pub = pubName(publisherOf(sch, cur));
+  const g = await gloss(cur, prefs.grade);
   return `<h1>학습</h1>
   <nav class="chips">${subjects.map(s => `<a href="#study-${esc(s)}" class="${s === cur ? 'on' : ''}">${esc(subj(s).name)}</a>`).join('')}</nav>
   <p class="sub">${prefs.grade}학년 · 교과서 ${pub ? esc(pub) : '출판사 미확인 (출판사 공통 개념만 보여줘요)'}</p>
+  ${g.list.length ? `<a class="glossbtn" href="#terms-${esc(cur)}"><b>${esc(subj(cur).name)} 용어 사전</b><span>헷갈리는 용어 ${g.list.length}개 뜻풀이</span></a>` : ''}
   <ol class="units">${units.map(u => { const p = progress(u); return `<li><a href="#unit-${esc(u.id)}">
     <span class="tag">${u.semester}학기</span><b>${esc(u.title)}</b><small>${p.done}/${p.n}</small>${bar(p)}</a></li>`; }).join('')}</ol>`;
 }
@@ -178,18 +272,21 @@ view.addEventListener('click', e => {
   else if (a === 'install-hide') { store.set('installHide', 1); b.closest('.install')?.remove(); }
   else if (a === 'reset-do') { Object.keys(stats).forEach(k => delete stats[k]); store.set('stats', stats); route(); }
 });
-function card(c, i, idx) {
+function card(c, i, idx, g, uid) {
+  const used = new Set(), lk = t => linkTerms(rich(t), g, uid, used); // 카드 하나 안에서 용어마다 첫 번째만 링크
   return `<article class="card${c.kind === 'warn' ? ' warn' : ''}" id="c${idx}">
     <h3><span class="no">${c.kind === 'warn' ? '!' : i + 1}</span>${esc(c.title)}</h3>
-    ${(c.body || []).map(t => `<p>${rich(t)}</p>`).join('')}
-    ${c.formula ? `<div class="formula">${c.formula.map(f => `<div>${rich(f)}</div>`).join('')}</div>` : ''}
-    ${c.table ? table(c.table) : ''}
-    ${c.after ? c.after.map(t => `<p>${rich(t)}</p>`).join('') : ''}
+    ${(c.body || []).map(t => `<p>${lk(t)}</p>`).join('')}
+    ${c.formula ? `<div class="formula">${c.formula.map(f => `<div>${lk(f)}</div>`).join('')}</div>` : ''}
+    ${c.table ? table(c.table, x => linkTerms(esc(x), g, uid, used)) : ''}
+    ${c.after ? c.after.map(t => `<p>${lk(t)}</p>`).join('') : ''}
     ${figs(c.figure)}
   </article>`;
 }
 async function vUnit(id) {
   const [u, sch] = await Promise.all([loadUnit(id), school()]);
+  const g = await gloss(u.subject, u.grade);
+  const key = g.list.filter(t => t.units?.includes(u.id));
   const n = u.questions.length;
   const ref = u.refs?.[publisherOf(sch, u.subject)];
   let k = 0;
@@ -197,10 +294,11 @@ async function vUnit(id) {
   <h1>${esc(u.title)}</h1>
   <p class="sub">${u.grade}학년 ${u.semester}학기 · ${u.publisher === 'common' ? '출판사 공통 개념' : esc(pubName(u.publisher))}</p>
   ${ref ? `<p class="refline">우리 교과서: ${esc(ref)}</p>` : ''}
-  ${u.summary ? `<p class="lead">${rich(u.summary)}</p>` : ''}
+  ${u.summary ? `<p class="lead">${linkTerms(rich(u.summary), g, u.id)}</p>` : ''}
   ${mindmap(u)}
+  ${key.length ? `<section class="keyterms"><h3>이 단원 용어 <small>눌러서 뜻 보기</small></h3><div>${key.map(t => `<button type="button" class="chip" data-g="${g.key}" data-term="${esc(t.id)}">${esc(t.term)}</button>`).join('')}</div></section>` : ''}
   <h2>자세히 보기</h2>
-  ${u.cards.map((c, idx) => card(c, c.kind === 'warn' ? 0 : k++, idx)).join('')}
+  ${u.cards.map((c, idx) => card(c, c.kind === 'warn' ? 0 : k++, idx, g, u.id)).join('')}
   <div class="dock"><a class="btn" href="#quiz-${esc(u.id)}">확인문제 ${n}개 풀기</a></div>`;
 }
 
@@ -233,6 +331,34 @@ async function vExam(id) {
   ${blocks.join('')}
   ${hasUnits ? `<div class="dock"><a class="btn" href="#mock-${esc(e.id)}">전 과목 종합 모의고사 (과목별 고르게 ${MOCK_N}문제)</a></div>` : ''}`;
 }
+
+// ───────── 화면: 용어 사전 (#terms-과목) ─────────
+async function vTerms(subject) {
+  const sch = await school();
+  const gs = await Promise.all([...new Set(unitsMeta(sch).map(u => u.subject))].map(s => gloss(s, prefs.grade)));
+  const has = gs.filter(g => g.list.length);
+  if (!has.length) return '<h1>용어 사전</h1><div class="empty">이 학년은 용어 사전을 준비하고 있어요.</div>';
+  const g = has.find(x => x.subject === subject) || has[0];
+  // 우리 학교 교과서 단원별로 묶음. 한 용어가 여러 단원에 나오면 첫 단원에만
+  const units = unitsMeta(sch, g.subject), seen = new Set();
+  const groups = units.map(u => ({ title: u.title, ts: g.list.filter(t => t.units?.includes(u.id) && !seen.has(t.id) && seen.add(t.id)) }));
+  const rest = g.list.filter(t => !seen.has(t.id));
+  if (rest.length) groups.push({ title: '그 밖의 용어', ts: rest });
+  const item = t => `<li data-s="${esc([t.term, ...(t.aka || []), t.def].join(' ').toLowerCase())}"><button type="button" class="titem" data-g="${g.key}" data-term="${esc(t.id)}"><b>${esc(t.term)}</b><span>${esc(t.def)}</span></button></li>`;
+  return `<a class="back" href="#study-${esc(g.subject)}">← ${esc(subj(g.subject).name)} 단원 목록</a>
+  <h1>용어 사전</h1>
+  <nav class="chips">${has.map(x => `<a href="#terms-${esc(x.subject)}" class="${x === g ? 'on' : ''}">${esc(subj(x.subject).name)}</a>`).join('')}</nav>
+  <input id="termq" type="search" placeholder="${esc(subj(g.subject).name)} 용어 ${g.list.length}개에서 찾기" aria-label="용어 찾기" autocomplete="off">
+  ${groups.filter(x => x.ts.length).map(x => `<section class="tgroup"><h3>${esc(x.title)}</h3><ul class="tlist">${x.ts.map(item).join('')}</ul></section>`).join('')}
+  <div class="empty" id="termnone" hidden>찾는 용어가 없어요.</div>`;
+}
+view.addEventListener('input', e => {
+  if (e.target.id !== 'termq') return;
+  const w = e.target.value.trim().toLowerCase();
+  view.querySelectorAll('.tlist li').forEach(li => { li.hidden = !!w && !li.dataset.s.includes(w); });
+  view.querySelectorAll('.tgroup').forEach(s => { s.hidden = !s.querySelector('li:not([hidden])'); });
+  $('#termnone').hidden = !!view.querySelector('.tlist li:not([hidden])');
+});
 
 // ───────── 화면: 오답노트 ─────────
 async function wrongItems() {
@@ -283,6 +409,7 @@ async function startQuiz(kind, id) {
     Q = { title: '오답 다시 풀기', items: await wrongItems(), back: '#wrong' };
   }
   Object.assign(Q, { i: 0, score: 0, wrong: [] });
+  await Promise.all([...new Set(Q.items.map(x => x.u.grade + ':' + x.u.subject))].map(k => gloss(k.split(':')[1], k.split(':')[0])));
   return renderQ();
 }
 function renderQ() {
@@ -342,7 +469,7 @@ function grade(given) {
   paper.querySelectorAll('.short input, .short button').forEach(x => { x.disabled = true; });
   paper.insertAdjacentHTML('afterbegin', `<div class="mark ${ok ? 'o' : 'x'}" aria-hidden="true"></div>`);
   $('#result').innerHTML = `<div class="res"><b>${ok ? '맞았어요' : '틀렸어요'}</b>${ok ? '' : '정답: ' + esc(answerText(q, cur.order))}</div>
-    ${q.explain ? `<div class="explain"><b>풀이</b>${rich(q.explain)}${figs(q.explainFigure)}</div>` : ''}
+    ${q.explain ? `<div class="explain"><b>풀이</b>${linkTerms(rich(q.explain), glossNow(u.subject, u.grade), u.id)}${figs(q.explainFigure)}</div>` : ''}
     <button type="button" class="btn" data-act="next">${Q.i + 1 < Q.items.length ? '다음 문제' : '결과 보기'}</button>`;
   hydrateFigs($('#result'));
   $('#result .btn').focus({ preventScroll: true });
@@ -379,14 +506,14 @@ view.addEventListener('change', e => {
   store.set('prefs', prefs); route();
 });
 
-// ───────── 라우터 (#home, #study-math, #unit-ID, #quiz-ID, #exams, #exam-ID, #mock-ID[--과목],  #wrong, #retry) ─────────
-const TAB = { unit: 'study', quiz: 'study', exam: 'exams', mock: 'exams', retry: 'wrong' };
-const VIEWS = { home: vHome, study: vStudy, exams: vExams, exam: vExam, unit: vUnit, wrong: vWrong };
+// ───────── 라우터 (#home, #study-math, #unit-ID, #quiz-ID, #exams, #exam-ID, #mock-ID[--과목], #wrong, #retry, #terms-과목) ─────────
+const TAB = { unit: 'study', quiz: 'study', terms: 'study', exam: 'exams', mock: 'exams', retry: 'wrong' };
+const VIEWS = { home: vHome, study: vStudy, exams: vExams, exam: vExam, unit: vUnit, wrong: vWrong, terms: vTerms };
 let ticket = 0;
 async function route() {
   const my = ++ticket;
   const h = decodeURIComponent(location.hash.slice(1)) || 'home';
-  const m = h.match(/^(home|study|exams|exam|unit|quiz|mock|retry|wrong)(?:-(.+))?$/) || [h, 'home'];
+  const m = h.match(/^(home|study|exams|exam|unit|quiz|mock|retry|wrong|terms)(?:-(.+))?$/) || [h, 'home'];
   const [, r, arg] = m;
   document.querySelectorAll('.tabs a').forEach(a => a.classList.toggle('on', a.dataset.t === (TAB[r] || r)));
   $('#who').textContent = `${schoolMeta().short || schoolMeta().name} ${prefs.grade}학년`;

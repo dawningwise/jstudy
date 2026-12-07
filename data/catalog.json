@@ -366,5 +366,42 @@
         "donga-wang": "기술·가정① Ⅵ-2 수송 기술의 이해 (218~228쪽)"
       }
     }
+  ],
+  "glossaries": [
+    {
+      "grade": 1,
+      "subject": "korean",
+      "file": "data/terms/g1/korean.json"
+    },
+    {
+      "grade": 1,
+      "subject": "math",
+      "file": "data/terms/g1/math.json"
+    },
+    {
+      "grade": 1,
+      "subject": "english",
+      "file": "data/terms/g1/english.json"
+    },
+    {
+      "grade": 1,
+      "subject": "science",
+      "file": "data/terms/g1/science.json"
+    },
+    {
+      "grade": 1,
+      "subject": "social",
+      "file": "data/terms/g1/social.json"
+    },
+    {
+      "grade": 1,
+      "subject": "moral",
+      "file": "data/terms/g1/moral.json"
+    },
+    {
+      "grade": 1,
+      "subject": "techhome",
+      "file": "data/terms/g1/techhome.json"
+    }
   ]
 }

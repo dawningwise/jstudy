@@ -1,0 +1,1317 @@
+{
+  "subject": "techhome",
+  "grade": 1,
+  "terms": [
+    {
+      "id": "nutrient",
+      "term": "영양소",
+      "aka": [],
+      "def": "음식 속에 들어 있으면서 우리 몸이 살아가는 데 꼭 필요한 성분이에요. 탄수화물·단백질·지방·무기질·비타민을 5대 영양소라고 해요.",
+      "ex": "밥에는 탄수화물, 두부에는 단백질이라는 영양소가 많아요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "carbohydrate",
+        "vitamin"
+      ],
+      "figure": "th-nutrient-roles"
+    },
+    {
+      "id": "carbohydrate",
+      "term": "탄수화물",
+      "aka": [],
+      "def": "몸을 움직이는 에너지를 내는 주된 영양소예요. 1g당 4kcal의 에너지를 내요.",
+      "ex": "밥, 빵, 국수, 감자, 고구마에 많이 들어 있어요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "protein",
+        "fat"
+      ]
+    },
+    {
+      "id": "protein",
+      "term": "단백질",
+      "aka": [],
+      "def": "근육과 혈액 같은 몸을 구성하는 영양소예요. 에너지도 낼 수 있어서 1g당 4kcal를 내요.",
+      "ex": "고기, 생선, 달걀, 콩, 두부에 많이 들어 있어요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "carbohydrate",
+        "fat"
+      ]
+    },
+    {
+      "id": "fat",
+      "term": "지방",
+      "aka": [],
+      "def": "에너지를 내고 체온을 유지하게 돕는 영양소예요. 1g당 9kcal로, 같은 양일 때 에너지를 가장 많이 내요.",
+      "ex": "식용유, 버터, 견과류에 많이 들어 있어요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "carbohydrate",
+        "protein"
+      ]
+    },
+    {
+      "id": "mineral",
+      "term": "무기질",
+      "aka": [],
+      "def": "뼈·치아·혈액을 구성하고 몸의 기능을 조절하는 영양소예요. 에너지는 내지 않아요.",
+      "ex": "칼슘, 철, 나트륨이 모두 무기질이에요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "vitamin",
+        "calcium"
+      ]
+    },
+    {
+      "id": "vitamin",
+      "term": "비타민",
+      "aka": [],
+      "def": "아주 적은 양으로 몸의 기능을 조절하는 영양소예요. 에너지는 내지 않고, 부족하면 결핍증이 생길 수 있어요.",
+      "ex": "비타민 A가 부족하면 야맹증, 비타민 C가 부족하면 괴혈병이 생길 수 있어요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "mineral",
+        "fat-soluble",
+        "water-soluble"
+      ]
+    },
+    {
+      "id": "calcium",
+      "term": "칼슘",
+      "aka": [],
+      "def": "뼈와 치아를 만드는 무기질이에요. 뼈가 빠르게 자라는 청소년기에 특히 많이 필요해요.",
+      "ex": "우유, 치즈, 멸치처럼 뼈째 먹는 생선에 많아요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "mineral",
+        "growth-spurt"
+      ]
+    },
+    {
+      "id": "fat-soluble",
+      "term": "지용성",
+      "aka": [],
+      "def": "기름에 녹는 성질이에요. 비타민 A·D·E·K가 지용성 비타민이에요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "water-soluble",
+        "vitamin"
+      ]
+    },
+    {
+      "id": "water-soluble",
+      "term": "수용성",
+      "aka": [],
+      "def": "물에 녹는 성질이에요. 비타민 B군과 비타민 C가 수용성 비타민이에요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "fat-soluble",
+        "vitamin"
+      ]
+    },
+    {
+      "id": "growth-spurt",
+      "term": "성장 급등기",
+      "aka": [],
+      "def": "키와 몸무게가 짧은 기간에 빠르게 자라는 시기예요. 청소년기가 이때라서 일생 중 영양이 가장 많이 필요한 시기 중 하나예요.",
+      "ex": "이 시기에는 특히 에너지, 단백질, 칼슘, 철을 충분히 먹어야 해요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "calcium"
+      ]
+    },
+    {
+      "id": "food-bike",
+      "term": "식품 구성 자전거",
+      "aka": [],
+      "def": "매일 먹어야 하는 식품군의 종류와 비율을 자전거 모양으로 나타낸 그림이에요. 뒷바퀴는 6가지 식품군, 앞바퀴는 물, 타는 사람은 운동을 뜻해요.",
+      "ex": "뒷바퀴에서 면적이 가장 큰 것은 곡류, 가장 작은 것은 유지·당류예요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "food-group"
+      ],
+      "figure": "th-food-bike"
+    },
+    {
+      "id": "food-group",
+      "term": "식품군",
+      "aka": [],
+      "def": "들어 있는 영양소가 비슷한 식품끼리 묶은 무리예요. 식품 구성 자전거에서는 6가지 식품군으로 나눠요.",
+      "ex": "곡류, 고기·생선·달걀·콩류, 채소류, 과일류, 우유·유제품류, 유지·당류로 나눠요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "food-bike"
+      ]
+    },
+    {
+      "id": "nutrition-label",
+      "term": "영양 표시",
+      "aka": [],
+      "def": "가공식품 포장에 열량, 영양소 함량, 1일 영양성분 기준치에 대한 비율(%)을 적어 둔 것이에요.",
+      "ex": "과자를 고를 때 영양 표시에서 나트륨·당류·포화 지방이 높은지 살펴봐요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "use-by-date"
+      ]
+    },
+    {
+      "id": "use-by-date",
+      "term": "소비기한",
+      "aka": [],
+      "def": "표시된 보관 방법을 지켰을 때 먹어도 안전한 기한이에요. 2023년부터 유통기한 대신 소비기한을 표시해요.",
+      "ex": "냉장 보관이라고 적힌 우유는 냉장고에 넣어 두어야 소비기한까지 안전하게 먹을 수 있어요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "nutrition-label"
+      ]
+    },
+    {
+      "id": "anemia",
+      "term": "빈혈",
+      "aka": [],
+      "def": "혈액 속 헤모글로빈이 부족해 어지럽고 쉽게 피곤해지는 증상이에요. 철이 부족하면 생기기 쉬워요.",
+      "ex": "살코기, 간, 달걀노른자, 시금치처럼 철이 많은 음식을 먹으면 도움이 돼요.",
+      "units": [
+        "g1-th-wang-2-2"
+      ],
+      "see": [
+        "mineral"
+      ]
+    },
+    {
+      "id": "design-elements",
+      "term": "의복 디자인의 요소",
+      "aka": [],
+      "def": "옷의 느낌을 정하는 요소로 선, 색, 소재(옷감), 형태(실루엣)가 있어요. 어떻게 쓰느냐에 따라 같은 사람도 다르게 보여요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "vertical-line",
+        "color-attributes",
+        "silhouette"
+      ]
+    },
+    {
+      "id": "vertical-line",
+      "term": "수직선",
+      "aka": [],
+      "def": "위아래로 곧게 뻗은 선이에요. 시선을 위아래로 이끌어 키가 커 보이고 날씬해 보이게 해요.",
+      "ex": "세로 줄무늬 셔츠를 입으면 키가 더 커 보여요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "horizontal-line"
+      ],
+      "figure": "th-line-effect"
+    },
+    {
+      "id": "horizontal-line",
+      "term": "수평선",
+      "aka": [],
+      "def": "옆으로 곧게 뻗은 선이에요. 시선을 옆으로 이끌어 넓어 보이게 하고, 편안하고 안정된 느낌을 줘요.",
+      "ex": "가로 줄무늬 티셔츠를 입으면 어깨가 넓어 보여요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "vertical-line"
+      ],
+      "figure": "th-line-effect"
+    },
+    {
+      "id": "diagonal-line",
+      "term": "사선",
+      "aka": [],
+      "def": "비스듬하게 기울어진 선이에요. 활동적이고 변화 있는 느낌, 생동감을 줘요.",
+      "ex": "운동복에 비스듬한 줄무늬를 넣으면 활기차 보여요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "curved-line"
+      ],
+      "figure": "th-line-effect"
+    },
+    {
+      "id": "curved-line",
+      "term": "곡선",
+      "aka": [],
+      "def": "부드럽게 휘어진 선이에요. 부드럽고 우아한 느낌을 줘요.",
+      "ex": "물결무늬 치마나 둥근 옷깃은 부드러운 느낌을 줘요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "diagonal-line"
+      ],
+      "figure": "th-line-effect"
+    },
+    {
+      "id": "color-attributes",
+      "term": "색의 3속성",
+      "aka": [],
+      "def": "색을 구별하는 세 가지 성질로, 색상·명도·채도가 있어요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "hue",
+        "brightness",
+        "saturation"
+      ],
+      "figure": "th-color-props"
+    },
+    {
+      "id": "hue",
+      "term": "색상",
+      "aka": [],
+      "def": "빨강, 파랑, 노랑처럼 색을 구별하는 색의 이름(종류)이에요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "brightness",
+        "saturation"
+      ],
+      "figure": "th-color-props"
+    },
+    {
+      "id": "brightness",
+      "term": "명도",
+      "aka": [],
+      "def": "색의 밝고 어두운 정도예요. 흰색에 가까울수록 명도가 높고, 검은색에 가까울수록 명도가 낮아요.",
+      "ex": "하늘색은 남색보다 명도가 높아요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "hue",
+        "saturation"
+      ],
+      "figure": "th-color-props"
+    },
+    {
+      "id": "saturation",
+      "term": "채도",
+      "aka": [],
+      "def": "색의 맑고 탁한 정도예요. 채도가 높을수록 선명하고 맑은 색이에요.",
+      "ex": "새빨간 색은 회색빛이 섞인 빨강보다 채도가 높아요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "hue",
+        "brightness"
+      ],
+      "figure": "th-color-props"
+    },
+    {
+      "id": "expansion",
+      "term": "팽창",
+      "aka": [],
+      "def": "색 때문에 실제보다 커 보이는 효과예요. 따뜻한 색과 밝은 색이 팽창해 보여요.",
+      "ex": "흰 바지를 입으면 다리가 더 굵어 보일 수 있어요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "contraction"
+      ]
+    },
+    {
+      "id": "contraction",
+      "term": "수축",
+      "aka": [],
+      "def": "색 때문에 실제보다 작아 보이는 효과예요. 차가운 색과 어두운 색이 수축해 보여서 날씬해 보여요.",
+      "ex": "남색 바지를 입으면 다리가 가늘어 보여요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "expansion"
+      ]
+    },
+    {
+      "id": "silhouette",
+      "term": "실루엣",
+      "aka": [],
+      "def": "옷의 전체적인 윤곽(겉모양)이에요. 몸에 붙는 형태인지 넉넉한 형태인지에 따라 느낌이 달라져요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "design-elements"
+      ]
+    },
+    {
+      "id": "tpo",
+      "term": "T.P.O.",
+      "aka": [],
+      "def": "옷을 입을 때 시간(Time), 장소(Place), 상황(Occasion)에 맞게 입어야 한다는 뜻이에요.",
+      "ex": "체육 시간에는 운동복, 졸업식에는 단정한 옷을 입어요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "self-expression"
+      ]
+    },
+    {
+      "id": "self-expression",
+      "term": "자기표현",
+      "aka": [],
+      "def": "옷차림으로 자신의 취향과 개성을 드러내는 것이에요. 체형, 피부색, 개성에 어울리는 옷을 고르는 것이 좋아요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ],
+      "see": [
+        "tpo"
+      ]
+    },
+    {
+      "id": "belonging",
+      "term": "소속감",
+      "aka": [],
+      "def": "같은 옷을 입어 한 무리의 구성원으로 하나 됨을 느끼는 것이에요. 의복의 기능 중 하나예요.",
+      "ex": "응원단이 모두 같은 색 옷을 맞춰 입어요.",
+      "units": [
+        "g1-th-wang-2-3"
+      ]
+    },
+    {
+      "id": "living-activities",
+      "term": "생활 행위",
+      "aka": [],
+      "def": "잠자기, 공부하기, 식사하기, 씻기처럼 집 안에서 하는 여러 활동이에요. 집 안의 공간은 생활 행위에 따라 나눌 수 있어요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "private-space",
+        "shared-space"
+      ]
+    },
+    {
+      "id": "private-space",
+      "term": "개인 생활 공간",
+      "aka": [],
+      "def": "잠, 공부, 휴식처럼 혼자만의 생활을 하는 공간이에요.",
+      "ex": "침실, 공부방",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "shared-space"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "shared-space",
+      "term": "공동 생활 공간",
+      "aka": [],
+      "def": "가족이 함께 모여 대화, 식사, 여가를 즐기는 공간이에요.",
+      "ex": "거실, 식당",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "private-space"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "housework-space",
+      "term": "가사 작업 공간",
+      "aka": [],
+      "def": "음식 만들기, 빨래 같은 집안일을 하는 공간이에요.",
+      "ex": "부엌, 다용도실, 세탁실",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "hygiene-space"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "hygiene-space",
+      "term": "생리 위생 공간",
+      "aka": [],
+      "def": "씻고 용변을 보는 공간이에요.",
+      "ex": "욕실, 화장실",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "housework-space"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "storage-space",
+      "term": "수납 공간",
+      "aka": [],
+      "def": "물건을 넣어 보관하는 공간이에요.",
+      "ex": "옷장, 붙박이장, 창고",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "built-in-furniture"
+      ]
+    },
+    {
+      "id": "passage-space",
+      "term": "이동 공간",
+      "aka": [],
+      "def": "공간과 공간을 이어 주어 사람이 지나다니는 공간이에요.",
+      "ex": "현관, 복도, 계단",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "circulation"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "circulation",
+      "term": "동선",
+      "aka": [],
+      "def": "사람이 공간 안에서 움직이는 방향과 거리를 선으로 나타낸 것이에요. 짧고 단순하며 서로 교차하지 않아야 효율적이에요.",
+      "ex": "부엌과 식당을 붙여 두면 음식을 나르는 동선이 짧아져요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "passage-space"
+      ],
+      "figure": "th-flow-line"
+    },
+    {
+      "id": "multipurpose-furniture",
+      "term": "다목적 가구",
+      "aka": [],
+      "def": "하나의 가구를 여러 용도로 쓸 수 있게 만든 가구예요. 좁은 공간을 효율적으로 쓸 수 있어요.",
+      "ex": "펼치면 침대가 되는 소파",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "built-in-furniture",
+        "folding-furniture"
+      ]
+    },
+    {
+      "id": "built-in-furniture",
+      "term": "붙박이 가구",
+      "aka": [],
+      "def": "벽에 붙여 고정해 만든 가구예요. 벽면을 활용해 공간을 아낄 수 있어요.",
+      "ex": "벽 속에 짜 넣은 붙박이장",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "multipurpose-furniture",
+        "folding-furniture"
+      ]
+    },
+    {
+      "id": "folding-furniture",
+      "term": "접이식 가구",
+      "aka": [],
+      "def": "쓰지 않을 때 접어서 치워 둘 수 있는 가구예요. 좁은 공간을 넓게 쓸 수 있어요.",
+      "ex": "접이식 의자, 접이식 밥상",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "multipurpose-furniture",
+        "built-in-furniture"
+      ]
+    },
+    {
+      "id": "daylighting",
+      "term": "채광",
+      "aka": [],
+      "def": "창 등을 통해 햇빛을 실내로 들이는 것이에요.",
+      "ex": "책상을 창가 쪽에 두면 채광이 좋아 공부하기 편해요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "ventilation"
+      ]
+    },
+    {
+      "id": "ventilation",
+      "term": "환기",
+      "aka": [],
+      "def": "창문을 열거나 하여 실내의 탁한 공기를 바깥의 맑은 공기로 바꾸는 것이에요.",
+      "ex": "아침에 창문을 마주 보게 열어 두면 환기가 잘돼요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "daylighting"
+      ]
+    },
+    {
+      "id": "universal-design",
+      "term": "유니버설 디자인",
+      "aka": [],
+      "def": "나이, 장애와 관계없이 누구나 편하게 쓸 수 있도록 만든 디자인이에요.",
+      "ex": "계단 옆에 경사로를 만들고, 스위치를 낮은 곳에 달아요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ]
+    },
+    {
+      "id": "floor-plan",
+      "term": "평면도",
+      "aka": [],
+      "def": "집이나 방을 위에서 내려다본 모습으로 줄여 그린 그림이에요. 공간 구분과 가구 배치를 한눈에 볼 수 있어요.",
+      "units": [
+        "g1-th-wang-2-4"
+      ],
+      "see": [
+        "circulation"
+      ],
+      "figure": "th-house-plan"
+    },
+    {
+      "id": "rational-consumption",
+      "term": "합리적 소비",
+      "aka": [],
+      "def": "한정된 돈으로 가장 큰 만족을 얻을 수 있도록 계획적으로 소비하는 것이에요.",
+      "ex": "꼭 필요한 물건부터 예산 안에서 비교해 보고 사요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "want",
+        "purchase-decision"
+      ]
+    },
+    {
+      "id": "want",
+      "term": "욕구",
+      "aka": [],
+      "def": "꼭 필요하지는 않지만 갖고 싶은 것이에요. 생활에 꼭 있어야 하는 '필요'를 먼저 채우고 욕구는 조절해요.",
+      "ex": "공책이 남아 있는데 새로 나온 캐릭터 공책을 또 갖고 싶은 마음",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "rational-consumption"
+      ]
+    },
+    {
+      "id": "allowance-book",
+      "term": "용돈 기입장",
+      "aka": [],
+      "def": "용돈의 수입과 지출을 날짜별로 적는 기록장이에요. 돌아보며 반성하면 계획적인 소비를 할 수 있어요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "rational-consumption"
+      ]
+    },
+    {
+      "id": "purchase-decision",
+      "term": "구매 의사 결정 과정",
+      "aka": [],
+      "def": "물건을 살 때 거치는 단계로, 필요 인식 → 정보 탐색 → 대안 평가 → 구매 결정 → 구매 후 평가 순서예요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "alternatives",
+        "post-purchase"
+      ],
+      "figure": "th-buying-process"
+    },
+    {
+      "id": "alternatives",
+      "term": "대안 평가",
+      "aka": [],
+      "def": "모은 정보를 바탕으로 가격, 품질, 디자인, 사후 서비스 등을 기준 삼아 여러 제품을 비교하는 단계예요.",
+      "ex": "가방 세 개의 값과 튼튼함을 표로 비교해 봐요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "purchase-decision"
+      ],
+      "figure": "th-buying-process"
+    },
+    {
+      "id": "post-purchase",
+      "term": "구매 후 평가",
+      "aka": [],
+      "def": "산 물건에 만족했는지 돌아보고 다음 소비에 반영하는 단계예요. 구매 의사 결정 과정의 마지막 단계예요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "purchase-decision"
+      ],
+      "figure": "th-buying-process"
+    },
+    {
+      "id": "impulse",
+      "term": "충동 소비",
+      "aka": [],
+      "def": "계획 없이 순간적인 기분에 따라 물건을 사는 것이에요.",
+      "ex": "'오늘만 반값!' 문구를 보고 쓸 일 없는 물건을 샀어요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "conspicuous",
+        "imitation"
+      ]
+    },
+    {
+      "id": "conspicuous",
+      "term": "과시 소비",
+      "aka": [],
+      "def": "자신의 부나 지위를 남에게 드러내려고 물건을 사는 것이에요.",
+      "ex": "친구들에게 자랑하려고 아주 비싼 운동화를 샀어요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "impulse",
+        "imitation"
+      ]
+    },
+    {
+      "id": "imitation",
+      "term": "모방 소비",
+      "aka": [
+        "모방(동조) 소비"
+      ],
+      "def": "다른 사람이 사는 것을 따라서 사는 것이에요. 동조 소비라고도 해요.",
+      "ex": "좋아하는 연예인이 든 가방을 똑같이 따라 샀어요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "impulse",
+        "conspicuous"
+      ]
+    },
+    {
+      "id": "kc-mark",
+      "term": "KC 마크",
+      "aka": [],
+      "def": "제품이 안전 기준에 맞는다고 나라에서 인증한 국가 통합 인증 표시예요.",
+      "ex": "장난감이나 전기 제품을 살 때 KC 마크가 있는지 확인해요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ]
+    },
+    {
+      "id": "consumer-rights",
+      "term": "소비자 8대 권리",
+      "aka": [],
+      "def": "소비자 기본법에 정해진 소비자의 여덟 가지 권리예요. 안전할 권리, 알 권리, 선택할 권리, 피해를 보상받을 권리 등이 있어요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "damage-relief"
+      ]
+    },
+    {
+      "id": "damage-relief",
+      "term": "피해 구제",
+      "aka": [],
+      "def": "소비자가 물건이나 서비스 때문에 입은 피해를 교환·환불·보상 등으로 해결받는 것이에요.",
+      "ex": "먼저 판매자에게 요구하고, 해결되지 않으면 1372 소비자 상담 센터나 한국 소비자원에 도움을 청해요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "withdrawal",
+        "consumer-rights"
+      ],
+      "figure": "th-consumer-relief"
+    },
+    {
+      "id": "withdrawal",
+      "term": "청약 철회",
+      "aka": [],
+      "def": "산 물건을 받은 뒤 일정 기간 안에 구매를 취소하는 것이에요. 인터넷·홈쇼핑으로 산 물건은 받은 날부터 7일 이내에 할 수 있어요(일부 예외).",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "damage-relief"
+      ]
+    },
+    {
+      "id": "ethical-consumption",
+      "term": "윤리적 소비",
+      "aka": [
+        "책임 있는 소비"
+      ],
+      "def": "나의 만족뿐 아니라 사회와 환경에 미치는 영향까지 생각하는 소비예요. 책임 있는 소비라고도 해요.",
+      "ex": "공정 무역 제품을 사거나 일회용품을 줄이는 것",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "fair-trade",
+        "sustainable"
+      ]
+    },
+    {
+      "id": "fair-trade",
+      "term": "공정 무역",
+      "aka": [],
+      "def": "개발 도상국 생산자에게 정당한 값을 치르고 거래하는 것이에요. '싸게 사기'가 목적이 아니에요.",
+      "ex": "공정 무역 표시가 붙은 바나나를 골라요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "ethical-consumption"
+      ]
+    },
+    {
+      "id": "local-food",
+      "term": "로컬 푸드",
+      "aka": [],
+      "def": "가까운 지역에서 생산한 먹거리예요. 운반 거리가 짧아 온실가스 배출이 적어요.",
+      "ex": "우리 동네 농장에서 기른 채소를 사요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "sustainable"
+      ]
+    },
+    {
+      "id": "sustainable",
+      "term": "지속 가능한 소비",
+      "aka": [],
+      "def": "미래 세대도 자원을 누릴 수 있도록 필요한 만큼만 사고, 오래 쓰고, 다시 쓰고, 나누는 소비예요.",
+      "units": [
+        "g1-th-wang-3-2"
+      ],
+      "see": [
+        "ethical-consumption"
+      ]
+    },
+    {
+      "id": "fossil-energy",
+      "term": "화석 에너지",
+      "aka": [],
+      "def": "아주 오래전 생물이 땅속에 묻혀 만들어진 석탄, 석유, 천연가스예요. 매장량이 한정되어 언젠가 고갈돼요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "green-energy",
+        "greenhouse-gas"
+      ]
+    },
+    {
+      "id": "greenhouse-gas",
+      "term": "온실가스",
+      "aka": [],
+      "def": "지구의 열이 우주로 빠져나가지 못하게 붙잡는 기체예요. 많아지면 지구 온난화와 기후 변화가 일어나요.",
+      "ex": "화석 에너지를 태울 때 나오는 이산화 탄소가 대표적이에요.",
+      "units": [
+        "g1-th-wang-6-1",
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "fossil-energy",
+        "carbon-neutral"
+      ]
+    },
+    {
+      "id": "green-energy",
+      "term": "친환경 에너지",
+      "aka": [],
+      "def": "고갈되지 않고 온실가스와 오염 물질을 적게 내는 에너지예요. 재생 에너지와 신에너지가 있어요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "renewable",
+        "new-energy",
+        "new-renewable"
+      ],
+      "figure": "th-energy-tree"
+    },
+    {
+      "id": "renewable",
+      "term": "재생 에너지",
+      "aka": [],
+      "def": "햇빛, 바람, 물, 땅속의 열처럼 자연에서 계속 다시 얻을 수 있는 에너지예요.",
+      "ex": "태양광, 태양열, 풍력, 수력, 지열, 해양, 바이오 에너지",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "new-energy",
+        "new-renewable"
+      ],
+      "figure": "th-energy-tree"
+    },
+    {
+      "id": "new-energy",
+      "term": "신에너지",
+      "aka": [],
+      "def": "수소, 연료 전지처럼 새로운 기술로 얻는 에너지예요. 재생 에너지와 구분해요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "renewable",
+        "new-renewable"
+      ],
+      "figure": "th-energy-tree"
+    },
+    {
+      "id": "new-renewable",
+      "term": "신재생 에너지",
+      "aka": [],
+      "def": "신에너지와 재생 에너지를 합쳐 부르는 말이에요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "renewable",
+        "new-energy"
+      ],
+      "figure": "th-energy-tree"
+    },
+    {
+      "id": "solar-pv",
+      "term": "태양광",
+      "aka": [],
+      "def": "태양 전지가 햇빛을 받아 바로 전기를 만드는 방식이에요.",
+      "ex": "건물 지붕에 태양광 패널을 달아 전기를 만들어요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "solar-thermal",
+        "solar-cell"
+      ],
+      "figure": "th-solar-compare"
+    },
+    {
+      "id": "solar-thermal",
+      "term": "태양열",
+      "aka": [],
+      "def": "태양의 열을 모아 난방, 온수, 발전에 이용하는 방식이에요.",
+      "ex": "집열판으로 데운 물을 목욕물로 써요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "solar-pv"
+      ],
+      "figure": "th-solar-compare"
+    },
+    {
+      "id": "solar-cell",
+      "term": "태양 전지",
+      "aka": [],
+      "def": "빛을 받아 바로 전기를 만드는 장치예요. 태양광 발전에 쓰여요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "solar-pv"
+      ],
+      "figure": "th-solar-compare"
+    },
+    {
+      "id": "wind",
+      "term": "풍력",
+      "aka": [],
+      "def": "바람의 힘으로 날개를 돌려 발전기에서 전기를 만드는 방식이에요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "hydro"
+      ],
+      "figure": "th-energy-gen"
+    },
+    {
+      "id": "hydro",
+      "term": "수력",
+      "aka": [],
+      "def": "높은 곳의 물이 떨어지는 힘으로 발전기를 돌려 전기를 만드는 방식이에요.",
+      "ex": "댐에 모아 둔 물을 아래로 흘려보내 발전해요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "tidal",
+        "wind"
+      ],
+      "figure": "th-energy-gen"
+    },
+    {
+      "id": "geothermal",
+      "term": "지열",
+      "aka": [],
+      "def": "땅속의 열이에요. 이 열을 냉난방 등에 이용하는 에너지를 지열 에너지라고 해요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "renewable"
+      ]
+    },
+    {
+      "id": "tidal",
+      "term": "조력 발전",
+      "aka": [],
+      "def": "밀물과 썰물 때 생기는 바닷물의 높이 차이를 이용해 전기를 만드는 방식이에요. 해양 에너지의 한 종류예요.",
+      "ex": "우리나라의 시화호 조력 발전소",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "hydro"
+      ],
+      "figure": "th-energy-gen"
+    },
+    {
+      "id": "bio-energy",
+      "term": "바이오 에너지",
+      "aka": [],
+      "def": "식물, 가축 분뇨, 음식물 쓰레기 같은 생물체(바이오매스)에서 연료를 얻는 에너지예요.",
+      "ex": "음식물 쓰레기가 썩을 때 나오는 가스를 모아 연료로 써요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "renewable"
+      ]
+    },
+    {
+      "id": "hydrogen",
+      "term": "수소",
+      "aka": [],
+      "def": "신에너지로 쓰이는 기체예요. 연료 전지에서 산소와 결합해 전기를 만들고, 이때 물만 나와요.",
+      "units": [
+        "g1-th-wang-6-1",
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "fuel-cell",
+        "new-energy"
+      ]
+    },
+    {
+      "id": "fuel-cell",
+      "term": "연료 전지",
+      "aka": [],
+      "def": "수소와 산소가 결합할 때 나오는 에너지로 전기를 만드는 장치예요. 배출물이 물뿐이에요.",
+      "units": [
+        "g1-th-wang-6-1",
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "hydrogen",
+        "fcev"
+      ]
+    },
+    {
+      "id": "carbon-neutral",
+      "term": "탄소 중립",
+      "aka": [],
+      "def": "배출하는 이산화 탄소와 흡수하는 이산화 탄소를 같게 만들어 실제 배출량을 0으로 만드는 것이에요.",
+      "ex": "친환경 에너지를 쓰고 나무를 심는 것은 탄소 중립에 도움이 돼요.",
+      "units": [
+        "g1-th-wang-6-1"
+      ],
+      "see": [
+        "greenhouse-gas"
+      ]
+    },
+    {
+      "id": "transport-tech",
+      "term": "수송 기술",
+      "aka": [],
+      "def": "사람이나 물건을 한 장소에서 다른 장소로 안전하고 빠르고 효율적으로 옮기는 기술이에요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "transport-means"
+      ]
+    },
+    {
+      "id": "transport-means",
+      "term": "수송 수단",
+      "aka": [],
+      "def": "사람이나 물건을 실어 옮기는 탈것이에요. 수송 환경에 따라 육상·해상·항공·우주 수송 수단이 있어요.",
+      "ex": "자동차·기차(육상), 배(해상), 비행기(항공), 로켓(우주)",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "sea-transport",
+        "air-transport"
+      ],
+      "figure": "th-transport-compare"
+    },
+    {
+      "id": "sea-transport",
+      "term": "해상 수송",
+      "aka": [],
+      "def": "배로 바다를 통해 사람과 물건을 옮기는 것이에요. 많은 화물을 싸게 옮기지만 속도가 느려요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "air-transport"
+      ],
+      "figure": "th-transport-compare"
+    },
+    {
+      "id": "air-transport",
+      "term": "항공 수송",
+      "aka": [],
+      "def": "비행기, 헬리콥터, 드론으로 하늘을 통해 옮기는 것이에요. 가장 빠르지만 운송비가 비싸요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "sea-transport"
+      ],
+      "figure": "th-transport-compare"
+    },
+    {
+      "id": "buoyancy",
+      "term": "부력",
+      "aka": [],
+      "def": "물이 물체를 위로 밀어 올리는 힘이에요. 배가 물에 뜨는 까닭이에요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "lift",
+        "action-reaction"
+      ],
+      "figure": "th-float-forces"
+    },
+    {
+      "id": "lift",
+      "term": "양력",
+      "aka": [],
+      "def": "비행기 날개 주위로 공기가 흐를 때 날개를 위로 들어 올리는 힘이에요. 비행기가 하늘에 뜨는 까닭이에요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "buoyancy",
+        "action-reaction"
+      ],
+      "figure": "th-float-forces"
+    },
+    {
+      "id": "action-reaction",
+      "term": "작용·반작용",
+      "aka": [
+        "반작용"
+      ],
+      "def": "한 물체가 다른 물체에 힘을 주면(작용), 같은 크기의 힘을 반대 방향으로 되받는(반작용) 것이에요.",
+      "ex": "로켓은 가스를 뒤로 세게 밀어내고, 그 반작용으로 앞으로 나아가요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "buoyancy",
+        "lift"
+      ],
+      "figure": "th-float-forces"
+    },
+    {
+      "id": "power-generation",
+      "term": "동력 발생 장치",
+      "aka": [],
+      "def": "수송 수단이 움직이는 힘(동력)을 만드는 장치예요.",
+      "ex": "자동차의 엔진(기관), 전동기(모터)",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "power-transmission"
+      ],
+      "figure": "th-car-parts"
+    },
+    {
+      "id": "power-transmission",
+      "term": "동력 전달 장치",
+      "aka": [],
+      "def": "동력 발생 장치에서 만든 힘을 바퀴 등에 전달하는 장치예요.",
+      "ex": "변속기, 구동축",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "power-generation"
+      ],
+      "figure": "th-car-parts"
+    },
+    {
+      "id": "steering",
+      "term": "조향 장치",
+      "aka": [
+        "조향"
+      ],
+      "def": "수송 수단이 나아가는 방향을 바꾸는 장치예요.",
+      "ex": "자동차의 핸들(운전대)",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "braking",
+        "suspension"
+      ],
+      "figure": "th-car-parts"
+    },
+    {
+      "id": "braking",
+      "term": "제동 장치",
+      "aka": [
+        "제동"
+      ],
+      "def": "속도를 줄이거나 멈추게 하는 장치예요.",
+      "ex": "자동차의 브레이크",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "steering",
+        "suspension"
+      ],
+      "figure": "th-car-parts"
+    },
+    {
+      "id": "suspension",
+      "term": "현가 장치",
+      "aka": [
+        "현가"
+      ],
+      "def": "울퉁불퉁한 길에서 오는 충격을 줄여 승차감을 좋게 하는 장치예요.",
+      "ex": "스프링, 완충기(쇼크 업소버)",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "steering",
+        "braking"
+      ],
+      "figure": "th-car-parts"
+    },
+    {
+      "id": "ice",
+      "term": "내연 기관",
+      "aka": [],
+      "def": "휘발유나 경유 같은 연료를 엔진 안에서 태워 동력을 얻는 기관이에요. 배기가스와 온실가스가 나와요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "ev",
+        "hybrid"
+      ]
+    },
+    {
+      "id": "ev",
+      "term": "전기 자동차",
+      "aka": [],
+      "def": "배터리에 저장한 전기로 전동기(모터)를 돌려 달리는 자동차예요. 달릴 때 배기가스가 나오지 않아요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "hybrid",
+        "fcev"
+      ]
+    },
+    {
+      "id": "fcev",
+      "term": "수소 연료 전지 자동차",
+      "aka": [],
+      "def": "수소로 전기를 만들어 달리는 자동차예요. 달릴 때 물만 배출해요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "ev",
+        "fuel-cell"
+      ]
+    },
+    {
+      "id": "hybrid",
+      "term": "하이브리드 자동차",
+      "aka": [
+        "하이브리드"
+      ],
+      "def": "엔진과 전동기를 함께 사용해 연료를 아끼는 자동차예요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ],
+      "see": [
+        "ev",
+        "ice"
+      ]
+    },
+    {
+      "id": "maglev",
+      "term": "자기 부상 열차",
+      "aka": [],
+      "def": "자석의 힘으로 선로 위에 떠서 달리는 열차예요. 마찰이 적어 조용하고 빠르게 달려요.",
+      "units": [
+        "g1-th-wang-6-2"
+      ]
+    }
+  ]
+}

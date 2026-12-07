@@ -25,6 +25,7 @@ data/
   schools/{학교id}.json                학교별 교과서 출판사, 시험(날짜·범위)
   units/g{학년}/{과목}/{출판사}/{단원}.json   개념 카드 + 마인드맵 + 문제
   figs/{이름}.svg                      그림 (직접 그린 SVG)
+  terms/g{학년}/{과목}.json            용어 사전 (본문 속 용어에 자동 링크)
 tools/check_data.py                    데이터 검사
 tools/preview_figs.py                  그림 미리보기 PNG (macOS)
 ```
@@ -70,6 +71,19 @@ tools/preview_figs.py                  그림 미리보기 PNG (macOS)
 ### 학교 추가
 1. `data/schools/{지역-학교}.json` 작성
 2. `catalog.json`의 `schools`에 추가
+
+### 용어 추가
+`data/terms/g{학년}/{과목}.json`의 `terms`에 넣는다. 새 파일이면 `catalog.json`의 `glossaries`에도 등록한다.
+
+```json
+{ "id": "direct-democracy", "term": "직접 민주 정치", "aka": ["직접 민주주의"],
+  "def": "뜻 1~2문장, 중1 눈높이", "ex": "예시(선택)",
+  "units": ["g1-soc-democracy"], "see": ["representative-democracy"], "figure": "그림이름(선택)" }
+```
+- 화면은 `units`에 적은 단원의 요약·카드(본문·공식·표)·풀이에서 `term`/`aka` 글자를 찾아 카드마다 처음 한 번 링크한다. 문제 지문·보기에는 걸지 않는다(답이 드러날 수 있어서).
+- 긴 표기부터 찾으므로 '상대도수'와 '도수'를 함께 넣어도 된다. 한 글자 용어나, 다른 뜻의 낱말 안에 섞이는 말('정당'⊂'정당한')은 넣지 않는다.
+- 뜻풀이는 교과서·사전 문장을 베끼지 않고 직접 쓴다. 단원 본문의 정의와 어긋나지 않게.
+- `python3 tools/check_data.py`가 본문에 안 나오는 용어, 겹치는 표기, 없는 단원·그림을 잡아 준다.
 
 ### 학년 추가
 단원 파일을 `data/units/g2/…`에 두고 `grade: 2`로 등록한다. 학년 선택은 이미 1~3학년이 있다.

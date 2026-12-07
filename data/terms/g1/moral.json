@@ -1,0 +1,716 @@
+{
+  "subject": "moral",
+  "grade": 1,
+  "terms": [
+    {
+      "id": "human-dignity",
+      "term": "인간 존엄성",
+      "aka": [],
+      "def": "성별, 나이, 재산, 능력과 상관없이 모든 사람은 사람이라는 이유만으로 귀하고 가치 있다는 뜻이에요. 인권의 바탕이 돼요.",
+      "ex": "공부를 못하거나 가난하다고 해서 그 사람을 함부로 대해도 되는 것은 아니에요.",
+      "units": ["g1-mor-noh-3-1", "g1-mor-noh-3-2"],
+      "see": ["human-rights"]
+    },
+    {
+      "id": "reason",
+      "term": "이성",
+      "aka": [],
+      "def": "스스로 생각하고 따져서 옳고 그름을 판단하는 능력이에요. 인간 중심주의는 인간만 이성을 지녔다는 점을 근거로 들어요.",
+      "units": ["g1-mor-noh-3-1", "g1-mor-noh-4-1"],
+      "see": ["anthropocentrism"]
+    },
+    {
+      "id": "human-rights",
+      "term": "인권",
+      "aka": [],
+      "def": "사람이라면 누구나 인간답게 살기 위해 마땅히 누려야 할 기본적인 권리예요. 나라나 법이 만들어 준 것이 아니라 태어날 때부터 가져요.",
+      "ex": "누구나 학교에서 배우고, 자기 생각을 말하고, 안전하게 지낼 권리가 있어요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["human-dignity", "rights-universality", "rights-innate"]
+    },
+    {
+      "id": "udhr",
+      "term": "세계 인권 선언",
+      "aka": [],
+      "def": "1948년 국제 연합(UN)이 채택한 선언이에요. 모든 사람은 태어날 때부터 자유롭고, 존엄성과 권리에서 평등하다고 밝혔어요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["human-rights"]
+    },
+    {
+      "id": "rights-universality",
+      "term": "보편성",
+      "aka": [],
+      "def": "인권의 특징 중 하나로, 인종·성별·국적 등과 관계없이 모든 사람이 인권을 누린다는 뜻이에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["rights-innate", "rights-inviolability", "rights-permanence"]
+    },
+    {
+      "id": "rights-innate",
+      "term": "천부성",
+      "aka": [],
+      "def": "인권의 특징 중 하나로, 인권은 누가 주는 것이 아니라 태어날 때부터 저절로 가진다는 뜻이에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["rights-universality", "rights-inviolability", "rights-permanence"]
+    },
+    {
+      "id": "rights-inviolability",
+      "term": "불가침성",
+      "aka": [],
+      "def": "인권의 특징 중 하나로, 국가나 다른 사람이 인권을 함부로 빼앗거나 침해할 수 없다는 뜻이에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["rights-universality", "rights-innate", "rights-permanence"]
+    },
+    {
+      "id": "rights-permanence",
+      "term": "항구성",
+      "aka": [],
+      "def": "인권의 특징 중 하나로, 인권은 잠깐만 있는 것이 아니라 영원히 보장된다는 뜻이에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["rights-universality", "rights-innate", "rights-inviolability"]
+    },
+    {
+      "id": "civil-revolution",
+      "term": "시민 혁명",
+      "aka": [],
+      "def": "근대에 시민들이 왕의 절대 권력에 맞서 자유와 권리를 얻으려고 일으킨 혁명이에요. 이때 자유권이 강조됐어요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["liberty-rights"]
+    },
+    {
+      "id": "liberty-rights",
+      "term": "자유권",
+      "aka": [],
+      "def": "국가의 간섭을 받지 않고 자유롭게 생각하고 행동할 권리예요. 근대 시민 혁명 때 강조됐어요.",
+      "ex": "신체의 자유, 표현의 자유가 여기에 속해요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["social-rights", "solidarity-rights"]
+    },
+    {
+      "id": "social-rights",
+      "term": "사회권",
+      "aka": [],
+      "def": "국가에 인간다운 생활을 할 수 있게 해 달라고 요구할 수 있는 권리예요. 산업화 이후 강조됐어요.",
+      "ex": "교육받을 권리, 근로의 권리가 여기에 속해요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["liberty-rights", "solidarity-rights"]
+    },
+    {
+      "id": "solidarity-rights",
+      "term": "연대권",
+      "aka": [],
+      "def": "한 나라의 힘만으로는 지키기 어려워서 국제 사회가 함께 협력해야 지킬 수 있는 권리예요. 오늘날 강조돼요.",
+      "ex": "평화권, 환경권, 발전권이 여기에 속해요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["liberty-rights", "social-rights"]
+    },
+    {
+      "id": "rights-sensitivity",
+      "term": "인권 감수성",
+      "aka": [],
+      "def": "생활 속에서 인권 문제를 알아차리고, 피해를 입은 사람에게 공감하며, 해결하려고 행동하는 능력이에요.",
+      "ex": "친구가 외모 때문에 놀림받는 걸 보고 문제라고 느끼고 선생님께 알리는 거예요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["life-sensitivity", "peace-sensitivity"],
+      "figure": "mor-rights-sensitivity"
+    },
+    {
+      "id": "socially-vulnerable",
+      "term": "사회적 약자",
+      "aka": [],
+      "def": "몸, 나이, 형편, 출신 같은 이유로 불리한 처지에 있어서 인권을 침해당하기 쉬운 사람들이에요. 장애인, 노인, 어린이, 이주민, 빈곤층 등이 있어요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["substantive-equality"]
+    },
+    {
+      "id": "substantive-equality",
+      "term": "실질적 평등",
+      "aka": [],
+      "def": "모두를 겉으로만 똑같이 대하는 것이 아니라, 처지가 다른 사람에게 필요한 도움을 주어 실제로 고르게 살 수 있게 하는 평등이에요.",
+      "ex": "휠체어를 탄 학생을 위해 학교에 경사로를 만드는 것은 특혜가 아니에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["socially-vulnerable", "reverse-discrimination"]
+    },
+    {
+      "id": "reverse-discrimination",
+      "term": "역차별",
+      "aka": [],
+      "def": "차별을 바로잡으려는 조치 때문에 오히려 다른 사람이 부당하게 불리해지는 것을 말해요. 사회적 약자를 배려하는 것은 역차별이 아니에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["discrimination", "substantive-equality"]
+    },
+    {
+      "id": "empathy-perspective",
+      "term": "역지사지",
+      "aka": [],
+      "def": "처지를 바꾸어 상대의 입장에서 생각해 본다는 뜻이에요. 차별과 편견을 줄이는 데 도움이 돼요.",
+      "ex": "전학 온 친구가 얼마나 낯설지 내가 그 친구라면 어떨지 떠올려 보는 거예요.",
+      "units": ["g1-mor-noh-3-1"]
+    },
+    {
+      "id": "hate-speech",
+      "term": "혐오 표현",
+      "aka": [],
+      "def": "외모, 성별, 출신, 장애 같은 것을 이유로 어떤 사람이나 집단을 깎아내리고 미워하는 마음을 드러내는 말이나 표현이에요.",
+      "units": ["g1-mor-noh-3-1"],
+      "see": ["discrimination"]
+    },
+    {
+      "id": "discrimination",
+      "term": "차별",
+      "aka": [],
+      "def": "성별, 피부색, 출신, 종교 같은 것을 이유로 정당한 까닭 없이 어떤 사람을 불리하게 대하는 것이에요.",
+      "ex": "다문화 가정 학생이라는 이유로 모둠 활동에 끼워 주지 않는 거예요.",
+      "units": ["g1-mor-noh-3-1", "g1-mor-noh-3-2"],
+      "see": ["prejudice", "stereotype"]
+    },
+    {
+      "id": "prejudice",
+      "term": "편견",
+      "aka": [],
+      "def": "충분한 근거 없이 어떤 사람이나 집단에 대해 미리 갖는 부정적인 생각이에요. 차별로 이어지기 쉬워요.",
+      "units": ["g1-mor-noh-3-1", "g1-mor-noh-3-2"],
+      "see": ["stereotype", "discrimination"]
+    },
+    {
+      "id": "stereotype",
+      "term": "고정 관념",
+      "aka": [],
+      "def": "어떤 집단의 사람은 모두 같은 특성을 가졌다고 굳게 믿어 잘 바뀌지 않는 생각이에요.",
+      "ex": "'○○ 나라 사람들은 다 시끄럽다'처럼 한 사람 한 사람의 차이를 보지 않는 생각이에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["prejudice"]
+    },
+    {
+      "id": "cultural-diversity",
+      "term": "문화 다양성",
+      "aka": [],
+      "def": "사회마다 자연환경과 역사가 달라서 문화가 여러 모습으로 나타나는 것이에요. 서로 다를 뿐 어느 문화가 더 우월한 것은 아니에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["cultural-relativism"]
+    },
+    {
+      "id": "multicultural-society",
+      "term": "다문화 사회",
+      "aka": [],
+      "def": "국제결혼, 외국인 근로자, 유학생, 북한이탈주민 등이 늘어나 여러 문화가 한 사회 안에 함께 있는 사회예요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["multiculturalism"]
+    },
+    {
+      "id": "religious-freedom",
+      "term": "종교의 자유",
+      "aka": [],
+      "def": "종교를 믿거나 믿지 않을 자유, 그리고 어떤 종교를 믿을지 스스로 고를 자유예요. 우리 헌법이 보장해요.",
+      "units": ["g1-mor-noh-3-2"]
+    },
+    {
+      "id": "melting-pot",
+      "term": "용광로 모형",
+      "aka": [],
+      "def": "쇠를 녹이는 용광로처럼 이주민의 문화를 주류 문화에 녹여 하나로 만들자는 관점이에요. 사회 통합에는 도움이 되지만 소수 문화가 사라질 수 있어요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["assimilation", "salad-bowl"],
+      "figure": "mor-culture-models"
+    },
+    {
+      "id": "assimilation",
+      "term": "동화주의",
+      "aka": [],
+      "def": "이주민이 원래 문화를 내려놓고 그 사회의 주류 문화를 따르게 해서 하나로 합치자는 생각이에요. 용광로 모형이 대표적이에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["melting-pot", "multiculturalism"]
+    },
+    {
+      "id": "salad-bowl",
+      "term": "샐러드 그릇 모형",
+      "aka": [],
+      "def": "샐러드 속 채소들이 제 맛과 모양을 지키며 어울리듯, 여러 문화가 각자의 고유한 특성을 지키면서 조화를 이루자는 관점이에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["multiculturalism", "melting-pot"],
+      "figure": "mor-culture-models"
+    },
+    {
+      "id": "multiculturalism",
+      "term": "다문화주의",
+      "aka": [],
+      "def": "한 사회 안의 여러 문화가 각자의 특성을 인정받으며 함께 어울려 살아야 한다는 생각이에요. 샐러드 그릇 모형이 대표적이에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["salad-bowl", "assimilation"]
+    },
+    {
+      "id": "mainstream-culture",
+      "term": "주류 문화",
+      "aka": [],
+      "def": "한 사회에서 다수의 사람들이 함께 누리며 중심을 이루고 있는 문화예요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["melting-pot"]
+    },
+    {
+      "id": "ethnocentrism",
+      "term": "자문화 중심주의",
+      "aka": [],
+      "def": "자기 문화만 뛰어나다고 여기고, 자기 문화를 기준으로 다른 문화를 낮게 평가하는 태도예요. 다른 문화를 무시해 갈등과 차별을 낳아요.",
+      "ex": "손으로 음식을 먹는 문화를 보고 '미개하다'고 말하는 경우예요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["cultural-toadyism", "cultural-relativism"]
+    },
+    {
+      "id": "cultural-toadyism",
+      "term": "문화 사대주의",
+      "aka": [],
+      "def": "다른 나라, 주로 힘센 나라의 문화를 떠받들고 자기 문화는 낮게 보는 태도예요. 자기 문화의 주체성을 잃게 돼요.",
+      "ex": "우리 전통 음식은 촌스럽고 외국 음식만 세련됐다고 여기는 경우예요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["ethnocentrism", "cultural-subjectivity"]
+    },
+    {
+      "id": "cultural-relativism",
+      "term": "문화 상대주의",
+      "aka": [],
+      "def": "각 문화를 그 사회의 환경과 역사적 맥락 속에서 이해하려는 태도예요. 다양한 문화를 이해하는 바람직한 태도지만, 인권을 해치는 문화까지 옳다는 뜻은 아니에요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["extreme-relativism", "ethnocentrism", "universal-ethics"],
+      "figure": "mor-culture-judge"
+    },
+    {
+      "id": "extreme-relativism",
+      "term": "극단적 상대주의",
+      "aka": ["극단적(윤리적) 상대주의"],
+      "def": "문화 상대주의를 지나치게 밀고 나가 '그 사회의 문화라면 무엇이든 옳다'고 보는 태도예요. 인권을 해치는 문화까지 인정하게 되는 문제가 있어요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["cultural-relativism", "universal-ethics"]
+    },
+    {
+      "id": "universal-ethics",
+      "term": "보편 윤리",
+      "aka": [],
+      "def": "시대와 장소가 달라도 모든 사람이 지켜야 할 도덕 원리예요. 인간 존엄성, 생명 존중, 정의가 대표적이고, 여러 문화를 평가하는 기준이 돼요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["cultural-relativism", "respect-for-life"],
+      "figure": "mor-culture-judge"
+    },
+    {
+      "id": "respect-for-life",
+      "term": "생명 존중",
+      "aka": [],
+      "def": "사람뿐 아니라 모든 생명을 소중히 여기고 함부로 해치지 않는 것이에요. 대표적인 보편 윤리예요.",
+      "units": ["g1-mor-noh-3-2", "g1-mor-noh-4-2"],
+      "see": ["universal-ethics", "life-sensitivity"]
+    },
+    {
+      "id": "tolerance",
+      "term": "관용",
+      "aka": [],
+      "def": "나와 다른 생각, 문화, 종교를 가진 사람을 인정하고 존중하며 너그럽게 받아들이는 태도예요.",
+      "ex": "급식에서 종교 때문에 특정 음식을 먹지 않는 친구를 이상하게 보지 않는 거예요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["limits-of-tolerance"]
+    },
+    {
+      "id": "limits-of-tolerance",
+      "term": "관용의 한계",
+      "aka": [],
+      "def": "관용에도 넘으면 안 되는 선이 있다는 뜻이에요. 다른 사람의 인권을 침해하거나 사회를 해치는 행위까지 받아들이면 관용 자체가 무너져요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["tolerance"]
+    },
+    {
+      "id": "mutual-respect",
+      "term": "상호 존중",
+      "aka": [],
+      "def": "서로가 서로의 생각과 문화를 귀하게 여기고 존중하는 것이에요. 차별을 줄이고 함께 어울려 사는 데 필요해요.",
+      "units": ["g1-mor-noh-3-2"]
+    },
+    {
+      "id": "cultural-subjectivity",
+      "term": "주체성",
+      "aka": [],
+      "def": "남에게 끌려다니지 않고 자기 것을 스스로 지키고 판단하는 성질이에요. 문화 사대주의에 빠지면 자기 문화의 주체성을 잃어요.",
+      "units": ["g1-mor-noh-3-2"],
+      "see": ["cultural-toadyism"]
+    },
+    {
+      "id": "nk-caution",
+      "term": "경계 대상",
+      "aka": ["경계의 대상"],
+      "def": "핵무기 개발이나 군사적 도발로 우리의 안전을 위협하기 때문에 조심하고 대비해야 할 상대라는 뜻이에요. 북한을 보는 한 측면이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["nk-cooperation"],
+      "figure": "mor-nk-two-views"
+    },
+    {
+      "id": "nk-cooperation",
+      "term": "협력 대상",
+      "aka": ["협력의 대상"],
+      "def": "평화 통일을 함께 이루어 나갈 동반자라는 뜻이에요. 북한을 경계 대상과 협력 대상의 두 측면으로 균형 있게 봐야 해요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["nk-caution"],
+      "figure": "mor-nk-two-views"
+    },
+    {
+      "id": "planned-economy",
+      "term": "계획 경제",
+      "aka": [],
+      "def": "무엇을 얼마나 만들고 어떻게 나눌지를 국가가 계획하고 정하는 경제 방식이에요. 북한 경제의 기본이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["jangmadang"]
+    },
+    {
+      "id": "jangmadang",
+      "term": "장마당",
+      "aka": [],
+      "def": "북한에서 사람들이 물건을 사고파는 시장이에요. 경제난으로 나라의 배급이 어려워진 뒤 넓게 퍼졌어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["planned-economy"]
+    },
+    {
+      "id": "nk-defectors",
+      "term": "북한이탈주민",
+      "aka": [],
+      "def": "북한을 떠나 우리 사회에 와서 살아가는 사람들이에요. 언어·문화 차이와 편견 때문에 정착에 어려움을 겪기도 해요.",
+      "units": ["g1-mor-noh-3-3", "g1-mor-noh-3-2"]
+    },
+    {
+      "id": "separated-families",
+      "term": "이산가족",
+      "aka": [],
+      "def": "전쟁과 분단 때문에 남과 북으로 흩어져 서로 만나지 못하는 가족이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["division-cost"]
+    },
+    {
+      "id": "heterogenization",
+      "term": "이질화",
+      "aka": [],
+      "def": "성질이 서로 달라지는 것이에요. 분단이 길어지면서 남북의 언어, 생활 방식, 가치관이 점점 달라지는 것을 민족의 이질화라고 해요.",
+      "ex": "북한에서는 외래어 대신 고유어를 많이 써서 같은 물건도 부르는 말이 달라요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["homogeneity"]
+    },
+    {
+      "id": "homogeneity",
+      "term": "동질성",
+      "aka": [],
+      "def": "서로 같은 성질이라는 뜻이에요. 통일이 되면 남북이 함께 지내며 민족의 동질성을 되찾을 수 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["heterogenization"]
+    },
+    {
+      "id": "division-cost",
+      "term": "분단 비용",
+      "aka": [],
+      "def": "분단이 이어지는 동안 계속 드는 소모적인 비용이에요. 지나친 국방비 같은 경제적 비용과 이산가족의 고통, 전쟁 공포 같은 비경제적 비용이 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["peace-cost", "unification-cost"],
+      "figure": "mor-unif-costs"
+    },
+    {
+      "id": "peace-cost",
+      "term": "평화 비용",
+      "aka": [],
+      "def": "분단된 상태에서 전쟁을 막고 평화를 지키며 통일의 바탕을 다지는 데 드는 비용이에요. 남북 교류, 인도적 지원 등이 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["division-cost", "unification-cost"],
+      "figure": "mor-unif-costs"
+    },
+    {
+      "id": "unification-cost",
+      "term": "통일 비용",
+      "aka": [],
+      "def": "통일 과정과 통일 뒤에 남북의 차이를 줄이는 데 드는 비용이에요. 한때만 드는 일시적 비용이고, 미래를 위한 투자의 성격이 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["division-cost", "peace-cost"],
+      "figure": "mor-unif-costs"
+    },
+    {
+      "id": "negative-peace",
+      "term": "소극적 평화",
+      "aka": [],
+      "def": "전쟁, 테러 같은 직접적인 폭력만 없는 상태예요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["positive-peace", "direct-violence"],
+      "figure": "mor-peace"
+    },
+    {
+      "id": "positive-peace",
+      "term": "적극적 평화",
+      "aka": [],
+      "def": "직접적인 폭력뿐 아니라 빈곤, 차별, 억압 같은 구조적·문화적 폭력까지 없는 상태예요. 우리가 추구할 통일이 이루려는 평화예요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["negative-peace", "structural-violence"],
+      "figure": "mor-peace"
+    },
+    {
+      "id": "direct-violence",
+      "term": "직접적 폭력",
+      "aka": ["직접적인 폭력"],
+      "def": "전쟁, 테러, 폭행처럼 사람의 몸이나 생명에 직접 해를 입히는 폭력이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["structural-violence", "negative-peace"]
+    },
+    {
+      "id": "structural-violence",
+      "term": "구조적 폭력",
+      "aka": [],
+      "def": "누가 직접 때리지 않아도 사회의 제도나 구조 때문에 사람들이 고통받는 것이에요. 빈곤, 차별, 억압 등이 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["direct-violence", "cultural-violence", "positive-peace"]
+    },
+    {
+      "id": "cultural-violence",
+      "term": "문화적 폭력",
+      "aka": [],
+      "def": "종교, 사상, 언어, 관습 같은 문화가 폭력이나 차별을 당연하고 옳은 것처럼 여기게 만드는 것이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["structural-violence", "positive-peace"]
+    },
+    {
+      "id": "future-oriented-unification",
+      "term": "미래지향적 통일",
+      "aka": [],
+      "def": "과거의 상처에 머무르지 않고 평화적인 방법으로 이루며, 남북 주민 모두가 자유·평등·인간 존엄성 같은 보편 가치를 누리는 통일이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["universal-values", "positive-peace"]
+    },
+    {
+      "id": "universal-values",
+      "term": "보편 가치",
+      "aka": [],
+      "def": "어느 사회, 어느 사람에게나 소중하게 여겨지는 가치예요. 자유, 평등, 인간 존엄성 등이 있어요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["future-oriented-unification"]
+    },
+    {
+      "id": "peace-sensitivity",
+      "term": "평화 감수성",
+      "aka": [],
+      "def": "생활 속의 폭력과 갈등을 민감하게 알아차리고, 평화를 소중히 여기며 평화로운 방법으로 문제를 풀려는 마음과 능력이에요.",
+      "units": ["g1-mor-noh-3-3"],
+      "see": ["rights-sensitivity", "life-sensitivity"]
+    },
+    {
+      "id": "moral-consideration",
+      "term": "도덕적 고려",
+      "aka": ["도덕적으로 고려"],
+      "def": "어떤 존재의 이익이나 처지를 헤아려서, 그 존재를 함부로 대하지 않고 행동하는 것이에요.",
+      "ex": "산책하다 개미 떼를 보고 밟지 않으려고 돌아가는 것도 개미를 도덕적으로 고려한 행동이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["moral-patient"]
+    },
+    {
+      "id": "moral-patient",
+      "term": "도덕적 고려의 대상",
+      "aka": [],
+      "def": "우리가 행동할 때 그 이익과 처지를 마땅히 생각해야 하는 존재예요. 관점에 따라 인간, 동물, 모든 생명체, 생태계 전체로 넓어져요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["moral-consideration", "anthropocentrism", "ecocentrism"],
+      "figure": "mor-moral-circles"
+    },
+    {
+      "id": "interdependence",
+      "term": "상호 의존",
+      "aka": [],
+      "def": "서로 영향을 주고받으며 기대어 살아가는 관계예요. 인간과 자연은 상호 의존 관계라서 자연을 해치면 인간도 피해를 입어요.",
+      "units": ["g1-mor-noh-4-1"]
+    },
+    {
+      "id": "future-generations",
+      "term": "미래 세대",
+      "aka": [],
+      "def": "우리 뒤에 이 땅에서 살아갈 사람들이에요. 지금 자연을 함부로 쓰면 미래 세대가 누릴 자연이 사라져요.",
+      "units": ["g1-mor-noh-4-1"]
+    },
+    {
+      "id": "anthropocentrism",
+      "term": "인간 중심주의",
+      "aka": [],
+      "def": "이성을 지닌 인간만이 도덕적 고려의 대상이라고 보는 관점이에요. 자연은 인간에게 쓸모 있는 도구적 가치만 있다고 봐요. 데카르트, 칸트가 대표적이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["zoocentrism", "instrumental-value"],
+      "figure": "mor-moral-circles"
+    },
+    {
+      "id": "instrumental-value",
+      "term": "도구적 가치",
+      "aka": [],
+      "def": "그 자체로 귀해서가 아니라 다른 목적을 이루는 데 쓸모가 있어서 지니는 가치예요.",
+      "ex": "숲을 '나무를 베어 팔 수 있어서' 소중하다고 보는 것은 도구적 가치로만 보는 거예요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["anthropocentrism"]
+    },
+    {
+      "id": "zoocentrism",
+      "term": "동물 중심주의",
+      "aka": [],
+      "def": "즐거움과 고통을 느낄 수 있는 동물까지 도덕적 고려의 대상으로 보는 관점이에요. 기준은 지능이 아니라 쾌고 감수 능력이고, 싱어가 대표적이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["sentience", "anthropocentrism", "biocentrism"],
+      "figure": "mor-moral-circles"
+    },
+    {
+      "id": "sentience",
+      "term": "쾌고 감수 능력",
+      "aka": [],
+      "def": "즐거움(쾌)과 고통(고)을 느낄 수 있는 능력이에요. 동물 중심주의는 이 능력이 있으면 도덕적으로 고려해야 한다고 봐요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["zoocentrism"]
+    },
+    {
+      "id": "speciesism",
+      "term": "종 차별주의",
+      "aka": [],
+      "def": "단지 인간이라는 종에 속한다는 이유로 인간의 이익만 앞세우고 다른 동물의 이익은 무시하는 태도예요. 싱어가 비판했어요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["zoocentrism"]
+    },
+    {
+      "id": "biocentrism",
+      "term": "생명 중심주의",
+      "aka": [],
+      "def": "식물을 포함한 모든 생명체를 도덕적 고려의 대상으로 보는 관점이에요. 흙, 물 같은 무생물은 포함하지 않아요. 슈바이처, 테일러가 대표적이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["reverence-for-life", "zoocentrism", "ecocentrism"],
+      "figure": "mor-moral-circles"
+    },
+    {
+      "id": "reverence-for-life",
+      "term": "생명 외경",
+      "aka": [],
+      "def": "모든 생명을 존중하고 두려워하며 공경해야 한다는 슈바이처의 사상이에요. '외경'은 공경하면서 두려워한다는 뜻이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["biocentrism"]
+    },
+    {
+      "id": "ecocentrism",
+      "term": "생태 중심주의",
+      "aka": [],
+      "def": "흙, 물, 공기 같은 무생물까지 포함한 생태계 전체를 도덕적 고려의 대상으로 보는 관점이에요. 레오폴드가 대표적이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["land-ethic", "biocentrism"],
+      "figure": "mor-moral-circles"
+    },
+    {
+      "id": "land-ethic",
+      "term": "대지 윤리",
+      "aka": [],
+      "def": "레오폴드의 사상으로, 인간은 대지 공동체의 지배자가 아니라 평범한 구성원이므로 생태계 전체의 조화를 지켜야 한다고 봐요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["land-community", "ecocentrism"]
+    },
+    {
+      "id": "land-community",
+      "term": "대지 공동체",
+      "aka": [],
+      "def": "사람, 동물, 식물뿐 아니라 흙, 물, 공기까지 모두 묶어 자연 전체를 하나의 공동체로 본 말이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["land-ethic"]
+    },
+    {
+      "id": "ecosystem",
+      "term": "생태계",
+      "aka": [],
+      "def": "어떤 곳에 사는 생물들과 그 둘레의 흙, 물, 공기, 햇빛 같은 환경이 서로 영향을 주고받으며 이루는 전체예요.",
+      "units": ["g1-mor-noh-4-1", "g1-mor-noh-4-2"],
+      "see": ["ecocentrism", "biodiversity"]
+    },
+    {
+      "id": "nonliving",
+      "term": "무생물",
+      "aka": [],
+      "def": "흙, 물, 공기, 돌처럼 생명이 없는 것이에요. 무생물까지 도덕적으로 고려하는지가 생명 중심주의와 생태 중심주의를 가르는 기준이에요.",
+      "units": ["g1-mor-noh-4-1"],
+      "see": ["biocentrism", "ecocentrism"]
+    },
+    {
+      "id": "biodiversity",
+      "term": "생물 다양성",
+      "aka": [],
+      "def": "지구에 여러 종류의 생물이 다양하게 어울려 사는 정도예요. 서식지 파괴, 남획, 환경 오염, 외래종 유입 때문에 줄어들고 있어요.",
+      "units": ["g1-mor-noh-4-1", "g1-mor-noh-4-2"],
+      "see": ["overharvesting", "invasive-species"]
+    },
+    {
+      "id": "animal-testing",
+      "term": "동물 실험",
+      "aka": [],
+      "def": "새로운 약이나 치료법이 안전하고 효과가 있는지 알아보려고 동물에게 하는 실험이에요. 찬성은 인간의 이익, 반대는 동물의 고통을 근거로 들어요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["three-r"]
+    },
+    {
+      "id": "three-r",
+      "term": "3R 원칙",
+      "aka": ["3R"],
+      "def": "어쩔 수 없이 동물 실험을 할 때 지켜야 할 원칙이에요. 대체(다른 방법 쓰기), 감소(동물 수 줄이기), 개선(고통 줄이도록 방법 고치기)의 세 가지예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["animal-testing"],
+      "figure": "mor-3r"
+    },
+    {
+      "id": "factory-farming",
+      "term": "공장식 축산",
+      "aka": [],
+      "def": "고기를 많이, 싸게 생산하려고 좁은 공간에 동물을 빽빽하게 가두어 기르는 방식이에요. 동물의 고통, 전염병 확산, 환경 오염 문제가 있어요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["animal-welfare"]
+    },
+    {
+      "id": "overharvesting",
+      "term": "남획",
+      "aka": [],
+      "def": "물고기나 짐승 같은 생물을 지나치게 많이 잡는 것이에요. 생물 다양성이 줄어드는 원인 중 하나예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["biodiversity"]
+    },
+    {
+      "id": "invasive-species",
+      "term": "외래종",
+      "aka": [],
+      "def": "원래 살던 곳이 아닌 다른 나라나 지역에서 들어온 생물이에요. 토종 생물의 자리를 빼앗아 생물 다양성을 줄이기도 해요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["biodiversity"]
+    },
+    {
+      "id": "animal-welfare",
+      "term": "동물 복지",
+      "aka": [],
+      "def": "동물이 불필요한 고통 없이 건강하고 편안하게 살 수 있도록 배려하는 것이에요. 동물을 이용하더라도 고통은 최소로 줄여야 한다는 생각이에요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["five-freedoms", "animal-welfare-cert", "factory-farming"]
+    },
+    {
+      "id": "animal-welfare-cert",
+      "term": "동물 복지 인증",
+      "aka": [],
+      "def": "동물 복지 기준을 지켜 기른 축산물에 붙여 주는 표시예요.",
+      "ex": "마트에서 동물 복지 인증 표시가 있는 달걀을 골라 사는 거예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["animal-welfare", "ethical-consumption"]
+    },
+    {
+      "id": "five-freedoms",
+      "term": "5대 자유",
+      "aka": [],
+      "def": "동물이 누려야 할 다섯 가지 자유예요. 배고픔·목마름, 불편함, 고통·상해·질병, 두려움·스트레스로부터의 자유와 정상적인 행동을 표현할 자유예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["animal-welfare"]
+    },
+    {
+      "id": "ethical-consumption",
+      "term": "윤리적 소비",
+      "aka": [],
+      "def": "물건을 살 때 값과 품질만이 아니라 생명, 환경, 인권 같은 도덕적 가치까지 생각해서 고르는 소비예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["animal-welfare-cert"]
+    },
+    {
+      "id": "life-sensitivity",
+      "term": "생명 감수성",
+      "aka": [],
+      "def": "다른 생명체의 고통에 공감하고, 생명을 소중히 여기며 보살피려는 마음이에요.",
+      "ex": "길가에 다친 새를 보고 마음 아파하며 도울 방법을 찾는 거예요.",
+      "units": ["g1-mor-noh-4-2"],
+      "see": ["respect-for-life", "rights-sensitivity"]
+    }
+  ]
+}

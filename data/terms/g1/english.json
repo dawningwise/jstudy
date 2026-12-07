@@ -1,0 +1,258 @@
+{
+  "subject": "english",
+  "grade": 1,
+  "terms": [
+    {
+      "id": "to-infinitive",
+      "term": "to부정사",
+      "aka": [],
+      "def": "'to + 동사원형' 형태예요. 동사 뒤에서 '~하는 것을, ~하기를'(목적어)이나 문장 뒤에서 '~하기 위해'(목적)처럼 쓰임에 따라 뜻이 달라져요.",
+      "ex": "I hope to win the race. (나는 경주에서 이기기를 바란다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "gerund",
+        "purpose-to",
+        "base-form"
+      ],
+      "figure": "eng-to-uses"
+    },
+    {
+      "id": "base-form",
+      "term": "동사원형",
+      "aka": [],
+      "def": "-s, -ed, -ing 같은 것이 붙지 않은 동사의 기본 형태예요. to부정사의 to 뒤에는 항상 동사원형이 와요.",
+      "ex": "goes, went, going의 동사원형은 go예요.",
+      "units": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "to-infinitive",
+        "third-singular"
+      ]
+    },
+    {
+      "id": "gerund",
+      "term": "동명사",
+      "aka": [],
+      "def": "동사원형에 -ing를 붙여 '~하는 것'이라는 뜻의 명사처럼 쓰는 말이에요. enjoy, finish, mind나 전치사 뒤에 와요.",
+      "ex": "My sister enjoys baking cookies. (내 언니는 쿠키 굽는 것을 즐긴다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "to-infinitive",
+        "preposition"
+      ]
+    },
+    {
+      "id": "object",
+      "term": "목적어",
+      "aka": [],
+      "def": "동사가 나타내는 동작의 대상이 되는 말로, 우리말 '~을/를'에 해당해요.",
+      "ex": "I need to rest.에서 to rest가 need의 목적어예요. (나는 쉬는 것이 필요하다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "object-clause",
+        "to-infinitive"
+      ],
+      "figure": "eng-to-object"
+    },
+    {
+      "id": "object-clause",
+      "term": "목적어절",
+      "aka": [],
+      "def": "'주어 + 동사'를 갖춘 덩어리가 동사의 목적어 역할을 하는 것이에요. 이것을 이끄는 접속사 that은 생략할 수 있어요.",
+      "ex": "I believe (that) he will come. (나는 그가 올 거라고 믿는다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "conjunction",
+        "demonstrative-pronoun"
+      ],
+      "figure": "eng-that-clause"
+    },
+    {
+      "id": "conjunction",
+      "term": "접속사",
+      "aka": [],
+      "def": "단어와 단어, 문장과 문장을 이어 주는 말이에요. that, when, before, after 등이 있어요.",
+      "ex": "I knew that it was late. (나는 늦었다는 것을 알았다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "object-clause",
+        "when-clause",
+        "interrogative"
+      ]
+    },
+    {
+      "id": "demonstrative-pronoun",
+      "term": "지시대명사",
+      "aka": [],
+      "def": "'이것, 저것'처럼 사람이나 사물을 가리키는 대명사예요. '저것'이라는 뜻의 that은 접속사가 아니라서 생략할 수 없어요.",
+      "ex": "That is my cup. (저것은 내 컵이다.)",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "demonstrative-adjective",
+        "conjunction"
+      ]
+    },
+    {
+      "id": "demonstrative-adjective",
+      "term": "지시형용사",
+      "aka": [],
+      "def": "명사 앞에서 '이, 저'라는 뜻으로 그 명사를 가리키며 꾸미는 말이에요. 이 that도 생략할 수 없어요.",
+      "ex": "Look at that bird. (저 새를 봐.)",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "demonstrative-pronoun"
+      ]
+    },
+    {
+      "id": "third-singular",
+      "term": "3인칭 단수",
+      "aka": [],
+      "def": "나(I)와 너(you)를 뺀 한 사람이나 한 개의 사물을 말해요. 현재 시제에서 주어가 3인칭 단수이면 동사 끝에 -s나 -es를 붙여요.",
+      "ex": "He wants to swim. / She watches the news.",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "base-form"
+      ]
+    },
+    {
+      "id": "help-request",
+      "term": "도움 요청",
+      "aka": [],
+      "def": "상대에게 도와 달라고 부탁하는 말이에요. Can you (please) help me? 같은 표현을 써요.",
+      "ex": "Can you help me with this bag? (이 가방 드는 것 좀 도와줄래?)",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "help-offer"
+      ],
+      "figure": "eng-request-flow"
+    },
+    {
+      "id": "help-offer",
+      "term": "도움 제안",
+      "aka": [],
+      "def": "내가 상대를 도와주겠다고 먼저 말하는 것이에요. Can I help you?(도와드릴까요?)가 대표적이에요.",
+      "ex": "Can I open the window for you? (창문 열어 드릴까요?)",
+      "units": [
+        "g1-eng-donga-yoon-l6"
+      ],
+      "see": [
+        "help-request"
+      ],
+      "figure": "eng-request-flow"
+    },
+    {
+      "id": "purpose-to",
+      "term": "목적의 to부정사",
+      "aka": [
+        "목적을 나타내는 to부정사"
+      ],
+      "def": "문장 뒤에 붙어 '~하기 위해'라는 목적을 나타내는 to부정사예요. 빼도 문장이 완성되고, in order to로 바꿔 쓸 수 있어요.",
+      "ex": "He ran fast to catch the bus. (그는 버스를 잡기 위해 빨리 달렸다.)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "to-infinitive",
+        "in-order-to"
+      ],
+      "figure": "eng-to-purpose"
+    },
+    {
+      "id": "in-order-to",
+      "term": "in order to",
+      "aka": [],
+      "def": "'~하기 위해'라는 목적을 나타내는 표현이에요. 목적의 to부정사와 뜻이 같아요.",
+      "ex": "She saved money in order to buy a gift. (그녀는 선물을 사기 위해 돈을 모았다.)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "purpose-to"
+      ],
+      "figure": "eng-to-purpose"
+    },
+    {
+      "id": "interrogative",
+      "term": "의문사",
+      "aka": [],
+      "def": "who, what, when, where, why, how처럼 무엇을 묻는지 나타내는 말이에요. when이 '언제'의 뜻이면 의문사예요.",
+      "ex": "When does the movie start? (영화는 언제 시작하니?)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "conjunction",
+        "when-clause"
+      ]
+    },
+    {
+      "id": "when-clause",
+      "term": "when절",
+      "aka": [],
+      "def": "접속사 when이 이끄는 '~할 때'라는 뜻의 덩어리로, when 뒤에 '주어 + 동사'가 와요. 문장 앞에 오면 끝에 쉼표를 써요.",
+      "ex": "When it snows, we build a snowman. (눈이 올 때 우리는 눈사람을 만든다.)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "conjunction",
+        "interrogative"
+      ],
+      "figure": "eng-when-clause"
+    },
+    {
+      "id": "preposition",
+      "term": "전치사",
+      "aka": [],
+      "def": "in, on, at처럼 명사 앞에 와서 장소·시간 등을 나타내는 말이에요. 뒤에 동사가 오면 동명사(-ing)로 써요.",
+      "ex": "He is good at drawing. (그는 그림을 잘 그린다.)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "gerund",
+        "be-interested-in"
+      ]
+    },
+    {
+      "id": "be-interested-in",
+      "term": "be interested in",
+      "aka": [
+        "interested in"
+      ],
+      "def": "'~에 관심이 있다'라는 표현이에요. in이 전치사라서 뒤에 명사나 동명사(-ing)가 와요.",
+      "ex": "My brother is interested in robots. (내 남동생은 로봇에 관심이 있다.)",
+      "units": [
+        "g1-eng-donga-yoon-l7"
+      ],
+      "see": [
+        "preposition",
+        "gerund"
+      ]
+    }
+  ]
+}
