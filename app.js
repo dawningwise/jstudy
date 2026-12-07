@@ -145,6 +145,9 @@ async function openTerm(gkey, id, push = true) {
       <button type="button" class="x" data-dlg="close" aria-label="닫기">✕</button></div>
     <h2 id="termTitle">${esc(t.term)}</h2>
     ${t.aka?.length ? `<p class="sub">같은 말: ${t.aka.map(esc).join(', ')}</p>` : ''}
+    ${t.hanja ? `<div class="hanja"><p class="hj" lang="ko">${esc(t.hanja)}</p>
+      <div class="hchars">${(t.chars || []).map(([h, hun]) => `<span><b lang="ko">${esc(h)}</b>${esc(hun)}</span>`).join('')}</div>
+      ${t.gloss ? `<p class="hgloss"><b>글자로 풀면</b>${rich(t.gloss)}</p>` : ''}</div>` : ''}
     <p class="def">${rich(t.def)}</p>
     ${t.ex ? `<p class="ex"><b>예</b>${rich(t.ex)}</p>` : ''}
     ${figs(t.figure)}
@@ -344,7 +347,7 @@ async function vTerms(subject) {
   const groups = units.map(u => ({ title: u.title, ts: g.list.filter(t => t.units?.includes(u.id) && !seen.has(t.id) && seen.add(t.id)) }));
   const rest = g.list.filter(t => !seen.has(t.id));
   if (rest.length) groups.push({ title: '그 밖의 용어', ts: rest });
-  const item = t => `<li data-s="${esc([t.term, ...(t.aka || []), t.def].join(' ').toLowerCase())}"><button type="button" class="titem" data-g="${g.key}" data-term="${esc(t.id)}"><b>${esc(t.term)}</b><span>${esc(t.def)}</span></button></li>`;
+  const item = t => `<li data-s="${esc([t.term, ...(t.aka || []), t.hanja || '', t.def].join(' ').toLowerCase())}"><button type="button" class="titem" data-g="${g.key}" data-term="${esc(t.id)}"><b>${esc(t.term)}${t.hanja ? ` <small class="hjs" lang="ko">${esc(t.hanja)}</small>` : ''}</b><span>${esc(t.def)}</span></button></li>`;
   return `<a class="back" href="#study-${esc(g.subject)}">← ${esc(subj(g.subject).name)} 단원 목록</a>
   <h1>용어 사전</h1>
   <nav class="chips">${has.map(x => `<a href="#terms-${esc(x.subject)}" class="${x === g ? 'on' : ''}">${esc(subj(x.subject).name)}</a>`).join('')}</nav>
