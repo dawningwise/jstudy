@@ -107,6 +107,8 @@ tools/preview_figs.py                  그림 미리보기 PNG (macOS)
    - 색은 `style.css`의 `.fig` 클래스만 쓴다: 글자 `.tb .tl .mut .tp .tr`, 선 `line .ln .thin .dash .grid .s-pen .s-red`,
      면 `.f0`~`.f4`, 채움 `.k-pen .k-red .k-ink .k-sub`. 그래야 밝은/어두운 화면 모두 읽힌다.
    - 스크립트, 외부 링크, `<image>`는 쓰지 않는다. 교과서·EBS·기출 그림을 베끼지 않고 직접 그린다.
+   - 글자 크기는 CSS가 정한다(일반 15px, `.tl` 16.5px). 글자 상자·화살표 사이를 넉넉히 두고, 글자가 viewBox 밖으로 나가지 않게 한다.
+   - 화면에서 그림을 누르면 전체 화면으로 열려 두 손가락 확대·끌기·두 번 톡 확대가 된다(따로 할 일 없음).
 2. 카드에 `"figure": "이름"`, 문제에 `"figure"`(문제 아래, 정답이 드러나면 안 됨) 또는 `"explainFigure"`(풀이 아래).
 3. `~/.venvs/codex-tools/bin/python tools/preview_figs.py /tmp/prev sci-` 로 밝은/어두운 미리보기를 보고 겹침·잘림을 고친다.
 4. `python3 tools/check_data.py`

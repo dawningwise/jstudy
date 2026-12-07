@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 196" role="img" aria-label="원뿔을 회전축에 수직으로 자르면 단면은 원, 회전축을 포함하여 자르면 이등변삼각형">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 196" role="img" aria-label="원뿔을 회전축에 수직으로 자르면 단면은 원, 회전축을 포함하여 자르면 이등변삼각형">
   <text x="95" y="20" text-anchor="middle" class="tb">회전축에 수직으로</text>
   <path d="M60 40 L14 150 A46 12 0 0 0 106 150 Z" class="f0"/>
   <path d="M14 150 A46 12 0 0 1 106 150" class="ln thin dash"/>

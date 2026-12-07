@@ -8,7 +8,7 @@
     <path d="M105 89.6 A18 18 0 0 0 109.3 61.9" class="s-pen"/><polygon points="105,58.4 114.2,58.5 109.7,66.3" class="k-pen"/>
     <path d="M126.1 63.1 A32 32 0 0 0 75.4 49.5" class="s-pen"/><polygon points="71.5,53.4 73.2,44.4 80.1,50.2" class="k-pen"/>
     <path d="M66.4 38.8 A46 46 0 0 0 57.4 99.1" class="s-pen"/><polygon points="60.8,103.6 52.2,100.3 59.1,94.5" class="k-pen"/>
-    <text x="96" y="76" text-anchor="middle" style="font-size:13px">★</text>
+    <text x="96" y="76" text-anchor="middle" style="font-size:15px">★</text>
     <text x="96" y="108" text-anchor="middle">북극성</text>
     <text x="180" y="22" text-anchor="end" class="tp">시계 반대 방향</text>
     <rect x="196" y="4" width="184" height="146" rx="6" class="ln thin"/>
@@ -20,7 +20,7 @@
     <line x1="230" y1="122" x2="273.8" y2="63.6" class="s-pen"/><polygon points="278,58 276.4,66.8 270,62" class="k-pen"/>
     <line x1="270" y1="122" x2="313.8" y2="63.6" class="s-pen"/><polygon points="318,58 316.4,66.8 310,62" class="k-pen"/>
     <line x1="310" y1="122" x2="353.8" y2="63.6" class="s-pen"/><polygon points="358,58 356.4,66.8 350,62" class="k-pen"/>
-    <text x="372" y="22" text-anchor="end" class="tp">비스듬히 떠오름</text>
+    <text x="372" y="42" text-anchor="end" class="tp">비스듬히 떠오름</text>
     <rect x="4" y="158" width="184" height="146" rx="6" class="ln thin"/>
     <text x="12" y="176" class="tb">남쪽 하늘</text>
     <line x1="12" y1="278" x2="180" y2="278"/>
@@ -41,4 +41,4 @@
     <line x1="218" y1="212" x2="261.8" y2="270.4" class="s-pen"/><polygon points="266,276 258,272 264.4,267.2" class="k-pen"/>
     <line x1="258" y1="212" x2="301.8" y2="270.4" class="s-pen"/><polygon points="306,276 298,272 304.4,267.2" class="k-pen"/>
     <line x1="298" y1="212" x2="341.8" y2="270.4" class="s-pen"/><polygon points="346,276 338,272 344.4,267.2" class="k-pen"/>
-    <text x="372" y="176" text-anchor="end" class="tp">비스듬히 짐</text></svg>
+    <text x="372" y="196" text-anchor="end" class="tp">비스듬히 짐</text></svg>

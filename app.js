@@ -131,8 +131,28 @@ function linkTerms(html, g, uid, used = new Set()) {
     return `<button type="button" class="term" data-g="${g.key}" data-term="${esc(id)}">${w}</button>`;
   })).join('');
 }
+// ───────── 창(dialog) 공통: 휴대폰 '뒤로' 버튼이 페이지 대신 맨 위 창을 닫도록 기록을 한 칸씩 추가 ─────────
+const pushedModals = []; // 기록을 한 칸 추가하고 연 창들
+let dlgGo = null; // 창 안의 링크를 눌렀을 때, 창을 닫은 뒤 이동할 주소
+function openModal(d) {
+  if (d.open) return;
+  d.showModal();
+  try { history.pushState({ modal: 1 }, ''); pushedModals.push(d); } catch {} // 막힌 환경이면 그냥 넘어감
+}
+function modalClosed(d) {
+  const i = pushedModals.indexOf(d);
+  if (i >= 0) { pushedModals.splice(i, 1); history.back(); } // 추가한 기록 한 칸을 되돌림 → popstate에서 dlgGo로 이동
+  else if (dlgGo) { location.hash = dlgGo; dlgGo = null; }
+  setTimeout(() => { if (dlgGo) { location.hash = dlgGo; dlgGo = null; } }, 400); // popstate가 오지 않는 환경 대비
+}
+addEventListener('popstate', () => {
+  const top = [...document.querySelectorAll('dialog[open]')].pop(); // 나중에 놓인 창(그림 보기)이 위
+  if (top) { const i = pushedModals.indexOf(top); if (i >= 0) pushedModals.splice(i, 1); top.close(); }
+  else if (dlgGo) { const h = dlgGo; dlgGo = null; location.hash = h; }
+});
+
 const dlg = $('#termDlg');
-let termStack = [], dlgPushed = false, dlgGo = null;
+let termStack = [];
 async function openTerm(gkey, id, push = true) {
   const [grade, subject] = gkey.split(':');
   const g = await gloss(subject, grade), t = g.byId.get(id);
@@ -156,13 +176,11 @@ async function openTerm(gkey, id, push = true) {
     <a class="linkbtn" href="#terms-${esc(subject)}">${esc(subj(subject).name)} 용어 사전 전체 보기</a>`;
   hydrateFigs($('#termBody'));
   $('#termBody').scrollTop = 0;
-  if (!dlg.open) {
-    dlg.showModal();
-    // 휴대폰 '뒤로' 버튼이 페이지 대신 이 창을 닫도록 기록 한 칸 추가 (막힌 환경이면 그냥 넘어감)
-    try { history.pushState({ term: 1 }, ''); dlgPushed = true; } catch { dlgPushed = false; }
-  }
+  openModal(dlg);
 }
 document.addEventListener('click', e => {
+  const f = e.target.closest('figure.fig.ready');
+  if (f?.querySelector('svg')) { openFig(f); return; }
   const t = e.target.closest('[data-term]');
   if (t) { e.preventDefault(); openTerm(t.dataset.g, t.dataset.term); return; }
   if (!dlg.open) return;
@@ -171,18 +189,83 @@ document.addEventListener('click', e => {
   else if (d?.dataset.dlg === 'prev') { termStack.pop(); openTerm(...termStack[termStack.length - 1], false); }
   else { const a = e.target.closest('a[href^="#"]'); if (a) { e.preventDefault(); dlgGo = a.getAttribute('href'); dlg.close(); } }
 });
-// 창을 닫으면 위에서 추가한 기록 한 칸을 되돌리고, 단원 링크를 눌렀다면 그 다음에 이동
-dlg.addEventListener('close', () => {
-  termStack = [];
-  if (dlgPushed) { dlgPushed = false; history.back(); }
-  else if (dlgGo) { location.hash = dlgGo; dlgGo = null; }
-  // 기록 되돌리기 알림(popstate)이 오지 않는 환경 대비
-  setTimeout(() => { if (dlgGo) { location.hash = dlgGo; dlgGo = null; } }, 400);
+dlg.addEventListener('close', () => { termStack = []; modalClosed(dlg); });
+
+// ───────── 그림 크게 보기: 그림을 누르면 전체 화면. 두 손가락 확대·축소, 한 손가락 끌어 이동, 두 번 톡 치면 확대 ─────────
+const fdlg = $('#figDlg'), stage = $('#fvStage'), box = $('#fvBox'), MAXS = 5;
+let fv = { s: 1, x: 0, y: 0 };
+function fvApply(anim) {
+  const w = stage.clientWidth, h = stage.clientHeight;
+  fv.s = Math.min(MAXS, Math.max(1, fv.s));
+  fv.x = Math.min(0, Math.max(w * (1 - fv.s), fv.x)); // 그림이 화면 밖으로 빠져나가지 않게
+  fv.y = Math.min(0, Math.max(h * (1 - fv.s), fv.y));
+  box.style.transition = anim ? 'transform .2s' : 'none';
+  box.style.transform = `translate(${fv.x}px,${fv.y}px) scale(${fv.s})`;
+  $('#fvPct').textContent = Math.round(fv.s * 100) + '%';
+}
+function fvZoomAt(s, cx, cy, anim) { // (cx, cy) 자리를 그대로 두고 배율만 바꿈
+  const k = Math.min(MAXS, Math.max(1, s)) / fv.s;
+  fv = { s: fv.s * k, x: cx - (cx - fv.x) * k, y: cy - (cy - fv.y) * k };
+  fvApply(anim);
+}
+function openFig(fig) {
+  const c = fig.querySelector('svg').cloneNode(true);
+  c.removeAttribute('style');
+  box.replaceChildren(c);
+  fv = { s: 1, x: 0, y: 0 };
+  openModal(fdlg);
+  fvApply();
+}
+const pts = new Map();
+let g0 = null, lastTap = null, tap = null; // tap: 지금 손가락이 '톡'인지 (한 손가락, 짧게, 거의 안 움직임)
+const rel = e => { const r = stage.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; };
+function gStart() { // 손가락 수가 바뀔 때마다 기준을 새로 잡음
+  const p = [...pts.values()];
+  g0 = { ...fv, p };
+  if (p.length >= 2) { g0.d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y) || 1; g0.m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 }; }
+}
+stage.addEventListener('pointerdown', e => {
+  try { stage.setPointerCapture(e.pointerId); } catch {}
+  pts.set(e.pointerId, rel(e));
+  gStart();
+  if (pts.size === 1) { const p = rel(e); tap = { t: Date.now(), x: p.x, y: p.y }; } else tap = null; // 두 손가락이면 톡 아님
 });
-addEventListener('popstate', () => {
-  if (dlg.open) { dlgPushed = false; dlg.close(); }
-  if (dlgGo) { const h = dlgGo; dlgGo = null; location.hash = h; }
+stage.addEventListener('pointermove', e => {
+  if (!pts.has(e.pointerId)) return;
+  pts.set(e.pointerId, rel(e));
+  const p = [...pts.values()];
+  if (tap && Math.hypot(p[0].x - tap.x, p[0].y - tap.y) > 10) tap = null;
+  if (p.length >= 2 && g0.d) {
+    const d = Math.hypot(p[0].x - p[1].x, p[0].y - p[1].y), m = { x: (p[0].x + p[1].x) / 2, y: (p[0].y + p[1].y) / 2 };
+    const s = Math.min(MAXS, Math.max(1, g0.s * d / g0.d)), k = s / g0.s;
+    fv = { s, x: m.x - (g0.m.x - g0.x) * k, y: m.y - (g0.m.y - g0.y) * k };
+    fvApply();
+  } else if (p.length === 1 && g0.p.length === 1) {
+    fv = { s: fv.s, x: g0.x + p[0].x - g0.p[0].x, y: g0.y + p[0].y - g0.p[0].y };
+    fvApply();
+  }
 });
+const pEnd = e => {
+  pts.delete(e.pointerId); gStart();
+  if (e.type !== 'pointerup' || !tap || pts.size) { if (!pts.size) tap = null; return; }
+  const now = Date.now(), t = tap; tap = null;
+  if (now - t.t > 250) { lastTap = null; return; }
+  if (lastTap && now - lastTap.t < 350 && Math.hypot(t.x - lastTap.x, t.y - lastTap.y) < 40) { // 두 번 톡
+    fvZoomAt(fv.s > 1.2 ? 1 : 2.5, t.x, t.y, true); lastTap = null; gStart();
+  } else lastTap = { t: now, x: t.x, y: t.y };
+};
+stage.addEventListener('pointerup', pEnd);
+stage.addEventListener('pointercancel', pEnd);
+stage.addEventListener('wheel', e => { e.preventDefault(); const p = rel(e); fvZoomAt(fv.s * Math.exp(-e.deltaY * 0.002), p.x, p.y); }, { passive: false });
+fdlg.addEventListener('click', e => {
+  const b = e.target.closest('[data-fv]');
+  if (!b) return;
+  const w = stage.clientWidth / 2, h = stage.clientHeight / 2;
+  if (b.dataset.fv === 'close') fdlg.close();
+  else fvZoomAt(b.dataset.fv === 'in' ? fv.s * 1.6 : fv.s / 1.6, w, h, true);
+});
+fdlg.addEventListener('close', () => { pts.clear(); modalClosed(fdlg); });
+addEventListener('resize', () => { if (fdlg.open) fvApply(); });
 
 // ───────── 화면: 홈 ─────────
 function examCard(e, sch, tag = 'a') {

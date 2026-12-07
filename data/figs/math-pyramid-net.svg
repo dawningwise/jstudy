@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 256.0" role="img" aria-label="정사각뿔의 전개도: 한 변이 6인 정사각형 밑면 1개와 밑변 6, 높이 5인 삼각형 옆면 4개">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 256" role="img" aria-label="정사각뿔의 전개도: 한 변이 6인 정사각형 밑면 1개와 밑변 6, 높이 5인 삼각형 옆면 4개">
   <rect x="118" y="90" width="84" height="84" class="f2"/>
   <polygon points="118,90 202,90 160,20" class="f1"/>
   <polygon points="118,174 202,174 160,244" class="f1"/>

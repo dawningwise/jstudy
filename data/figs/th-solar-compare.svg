@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 372 182" role="img" aria-label="태양광은 태양 전지가 빛을 바로 전기로 바꾸고, 태양열은 집열판으로 열을 모아 온수와 난방에 이용">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 392 182" role="img" aria-label="태양광은 태양 전지가 빛을 바로 전기로 바꾸고, 태양열은 집열판으로 열을 모아 온수와 난방에 이용">
   <text x="10" y="51" class="tl">태양광</text>
   <text x="10" y="141" class="tl">태양열</text>
   <line x1="10" y1="92" x2="370" y2="92" class="grid"/>
@@ -28,10 +28,10 @@
   <line x1="150" y1="45" x2="230" y2="45" class="thin"/>
   <text x="190" y="82" text-anchor="middle" class="mut">태양 전지</text>
   <line x1="234" y1="45" x2="256" y2="45"/><polygon points="262.0,45.0 254.9,48.8 254.9,41.2" class="k-ink"/>
-  <rect x="266" y="25" width="96" height="40" rx="8" class="f3"/><text x="314" y="50" text-anchor="middle" class="tb">빛 → 전기</text>
+  <rect x="266" y="25" width="120" height="40" rx="8" class="f3"/><text x="326" y="50" text-anchor="middle" class="tb">빛 → 전기</text>
   <line x1="120" y1="135" x2="142" y2="135"/><polygon points="148.0,135.0 140.9,138.8 140.9,131.2" class="k-ink"/>
   <rect x="150" y="115" width="80" height="40" rx="3" class="f2"/>
   <path d="M158 123 H222 V131 H158 V139 H222 V147 H158" class="s-red"/>
   <text x="190" y="172" text-anchor="middle" class="mut">집열판</text>
   <line x1="234" y1="135" x2="256" y2="135"/><polygon points="262.0,135.0 254.9,138.8 254.9,131.2" class="k-ink"/>
-  <rect x="266" y="115" width="96" height="40" rx="8" class="f0"/><text x="314" y="140" text-anchor="middle" class="tb">열 → 온수·난방</text></svg>
+  <rect x="266" y="115" width="120" height="40" rx="8" class="f0"/><text x="326" y="140" text-anchor="middle" class="tb">열 → 온수·난방</text></svg>

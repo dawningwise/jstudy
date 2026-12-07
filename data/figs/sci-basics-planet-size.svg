@@ -36,7 +36,7 @@
 <circle cx="169.5" cy="246" r="2" class="k-ink"/>
 <circle cx="287.5" cy="246" r="2" class="k-ink"/>
 <circle cx="420.0" cy="246" r="2" class="k-ink"/>
-<text x="65.6" y="234" text-anchor="middle" class="tp">수·금·지·화</text>
+<text x="56" y="234" text-anchor="middle" class="tp">수·금·지·화</text>
 <text x="65.6" y="266" text-anchor="middle" class="mut">0.4~1.5</text>
 <text x="117.2" y="234" text-anchor="middle" class="tp">목성</text>
 <text x="117.2" y="266" text-anchor="middle" class="mut">5.2</text>

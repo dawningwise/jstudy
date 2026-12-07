@@ -16,7 +16,7 @@
   <rect x="8" y="112" width="88" height="94" rx="8" class="f0"/>
   <rect x="103" y="112" width="88" height="94" rx="8" class="f0"/>
   <rect x="198" y="112" width="88" height="94" rx="8" class="f0"/>
-  <rect x="293" y="112" width="88" height="94" rx="8" class="f1"/>
+  <rect x="289" y="112" width="106" height="94" rx="8" class="f1"/>
   <text x="52" y="136" text-anchor="middle">증기 기관</text>
   <text x="52" y="156" text-anchor="middle">방직 기계</text>
   <text x="52" y="190" text-anchor="middle" class="tp">기계화</text>
@@ -28,5 +28,5 @@
   <text x="242" y="190" text-anchor="middle" class="tp">정보화</text>
   <text x="337" y="136" text-anchor="middle">인공지능</text>
   <text x="337" y="156" text-anchor="middle">사물 인터넷</text>
-  <text x="337" y="190" text-anchor="middle" class="tp">지능화·초연결</text>
+  <text x="342" y="190" text-anchor="middle" class="tp">지능화·초연결</text>
 </svg>

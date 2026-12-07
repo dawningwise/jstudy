@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 268" role="img" aria-label="태양의 구조: 표면인 광구에 흑점과 쌀알 무늬, 광구 바로 위 붉은 채층, 바깥의 코로나, 솟아오르는 홍염, 흑점 근처의 폭발 플레어">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 388 268" role="img" aria-label="태양의 구조: 표면인 광구에 흑점과 쌀알 무늬, 광구 바로 위 붉은 채층, 바깥의 코로나, 솟아오르는 홍염, 흑점 근처의 폭발 플레어">
     <defs><radialGradient id="cor" cx="0.5" cy="0.5" r="0.5"><stop offset="0.6" stop-color="#ffd43b" stop-opacity="0.75"/><stop offset="1" stop-color="#ffd43b" stop-opacity="0"/></radialGradient></defs>
     <circle cx="170" cy="135" r="120" fill="url(#cor)"/>
     <circle cx="170" cy="135" r="86" fill="#f76707"/>

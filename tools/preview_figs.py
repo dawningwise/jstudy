@@ -28,8 +28,8 @@ THEMES = {
 def css(t):
     return f"""
 svg{{color:{t['ink']};font-family:'Apple SD Gothic Neo',sans-serif;background:{t['bg']}}}
-text{{fill:currentColor;font-size:13px}}
-.tb{{font-weight:800}}.tl{{font-size:15px;font-weight:800}}.mut{{fill:{t['sub']}}}
+text{{fill:currentColor;font-size:15px}}
+.tb{{font-weight:800}}.tl{{font-size:16.5px;font-weight:800}}.mut{{fill:{t['sub']}}}
 .tp{{fill:{t['pen']};font-weight:700}}.tr{{fill:{t['red']};font-weight:700}}
 line,.ln{{stroke:currentColor;stroke-width:1.5;fill:none}}
 .thin{{stroke-width:1}}.dash{{stroke-dasharray:5 4}}.grid{{stroke:{t['line']};stroke-width:1}}
