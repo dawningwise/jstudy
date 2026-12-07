@@ -86,8 +86,8 @@ function hydrateFigs(root = view) {
   });
 }
 
-// cell: 칸 글자를 HTML로 바꾸는 함수 (단원 카드에서는 용어 링크를 거는 함수를 넘김, 문제의 표는 그냥 글자)
-const table = (t, cell = esc) => `<div class="scroll"><table><thead><tr>${t.head.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>
+// cell: 칸 글자를 HTML로 바꾸는 함수 (단원 카드에서는 용어 링크까지 거는 함수를 넘김). 칸에서도 **강조**가 형광펜으로 보이게 rich
+const table = (t, cell = rich) => `<div class="scroll"><table><thead><tr>${t.head.map(h => `<th>${rich(h)}</th>`).join('')}</tr></thead>
   <tbody>${t.rows.map(r => `<tr>${r.map(c => `<td>${cell(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
 
 // ───────── 용어 사전 (data/terms/g학년/과목.json, catalog.json의 glossaries에 등록) ─────────
@@ -285,7 +285,7 @@ function card(c, i, idx, g, uid) {
     <h3><span class="no">${c.kind === 'warn' ? '!' : i + 1}</span>${esc(c.title)}</h3>
     ${(c.body || []).map(t => `<p>${lk(t)}</p>`).join('')}
     ${c.formula ? `<div class="formula">${c.formula.map(f => `<div>${lk(f)}</div>`).join('')}</div>` : ''}
-    ${c.table ? table(c.table, x => linkTerms(esc(x), g, uid, used)) : ''}
+    ${c.table ? table(c.table, x => linkTerms(rich(x), g, uid, used)) : ''}
     ${c.after ? c.after.map(t => `<p>${lk(t)}</p>`).join('') : ''}
     ${figs(c.figure)}
   </article>`;
