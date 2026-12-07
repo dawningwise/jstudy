@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 252" role="img" aria-label="정비례 그래프: y = 2x, y = ½x, y = −x는 모두 원점을 지나는 직선이다. y = 2x는 점 (1, 2)를 지난다">
+  <line x1="56" y1="24" x2="56" y2="232" class="grid"/>
+  <line x1="82" y1="24" x2="82" y2="232" class="grid"/>
+  <line x1="108" y1="24" x2="108" y2="232" class="grid"/>
+  <line x1="134" y1="24" x2="134" y2="232" class="grid"/>
+  <line x1="186" y1="24" x2="186" y2="232" class="grid"/>
+  <line x1="212" y1="24" x2="212" y2="232" class="grid"/>
+  <line x1="238" y1="24" x2="238" y2="232" class="grid"/>
+  <line x1="264" y1="24" x2="264" y2="232" class="grid"/>
+  <line x1="56" y1="232" x2="264" y2="232" class="grid"/>
+  <line x1="56" y1="206" x2="264" y2="206" class="grid"/>
+  <line x1="56" y1="180" x2="264" y2="180" class="grid"/>
+  <line x1="56" y1="154" x2="264" y2="154" class="grid"/>
+  <line x1="56" y1="102" x2="264" y2="102" class="grid"/>
+  <line x1="56" y1="76" x2="264" y2="76" class="grid"/>
+  <line x1="56" y1="50" x2="264" y2="50" class="grid"/>
+  <line x1="56" y1="24" x2="264" y2="24" class="grid"/>
+  <line x1="50" y1="128" x2="280" y2="128" class="ln"/>
+  <polygon points="280,128 271,132.1 271,124" class="k-ink" stroke-linejoin="round"/>
+  <line x1="160" y1="238" x2="160" y2="8" class="ln"/>
+  <polygon points="160,8 164.1,17 155.9,17" class="k-ink" stroke-linejoin="round"/>
+  <text x="284" y="144" text-anchor="end" class="tb">x</text>
+  <text x="152" y="12" text-anchor="end" class="tb">y</text>
+  <text x="140" y="154" text-anchor="middle" class="tb">O</text>
+  <text x="56" y="144" text-anchor="middle" class="mut">−4</text>
+  <text x="108" y="144" text-anchor="middle" class="mut">−2</text>
+  <text x="212" y="144" text-anchor="middle" class="mut">2</text>
+  <text x="264" y="144" text-anchor="middle" class="mut">4</text>
+  <text x="154" y="237" text-anchor="end" class="mut">−4</text>
+  <text x="154" y="185" text-anchor="end" class="mut">−2</text>
+  <text x="154" y="81" text-anchor="end" class="mut">2</text>
+  <text x="154" y="29" text-anchor="end" class="mut">4</text>
+  <line x1="56" y1="24" x2="264" y2="232" class="ln"/>
+  <line x1="56" y1="180" x2="264" y2="76" class="s-pen"/>
+  <line x1="108" y1="232" x2="212" y2="24" class="s-red"/>
+  <circle cx="186" cy="76" r="3.5" class="k-red"/>
+  <text x="194" y="80" class="tr">(1, 2)</text>
+  <circle cx="264" cy="76" r="3.5" class="k-pen"/>
+  <text x="220" y="30" class="tr">y = 2x</text>
+  <text x="260" y="66" text-anchor="middle" class="tp">y = ½x</text>
+  <text x="70" y="20" class="tb">y = −x</text>
+</svg>

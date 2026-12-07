@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 222" role="img" aria-label="용언 먹다의 활용: 먹다, 먹고, 먹으니, 먹어서에서 바뀌지 않는 먹-은 어간, 바뀌는 -다, -고, -으니, -어서는 어미. 단어의 세계에서 어간은 의존·실질 형태소, 어미는 의존·형식 형태소">
+  <text x="6" y="16" class="mut">용언은 쓰일 때 끝이 바뀌어요 (활용)</text>
+  <text x="44" y="49" text-anchor="middle" class="tb">먹다</text><text x="80" y="49" text-anchor="middle">=</text>
+  <rect x="96" y="30" width="56" height="28" rx="6" class="f2"/><text x="124" y="49" text-anchor="middle" class="tb">먹-</text>
+  <rect x="160" y="30" width="80" height="28" rx="6" class="f1"/><text x="200" y="49" text-anchor="middle">-다</text>
+  <text x="44" y="85" text-anchor="middle" class="tb">먹고</text><text x="80" y="85" text-anchor="middle">=</text>
+  <rect x="96" y="66" width="56" height="28" rx="6" class="f2"/><text x="124" y="85" text-anchor="middle" class="tb">먹-</text>
+  <rect x="160" y="66" width="80" height="28" rx="6" class="f1"/><text x="200" y="85" text-anchor="middle">-고</text>
+  <text x="44" y="121" text-anchor="middle" class="tb">먹으니</text><text x="80" y="121" text-anchor="middle">=</text>
+  <rect x="96" y="102" width="56" height="28" rx="6" class="f2"/><text x="124" y="121" text-anchor="middle" class="tb">먹-</text>
+  <rect x="160" y="102" width="80" height="28" rx="6" class="f1"/><text x="200" y="121" text-anchor="middle">-으니</text>
+  <text x="44" y="157" text-anchor="middle" class="tb">먹어서</text><text x="80" y="157" text-anchor="middle">=</text>
+  <rect x="96" y="138" width="56" height="28" rx="6" class="f2"/><text x="124" y="157" text-anchor="middle" class="tb">먹-</text>
+  <rect x="160" y="138" width="80" height="28" rx="6" class="f1"/><text x="200" y="157" text-anchor="middle">-어서</text>
+  <text x="124" y="190" text-anchor="middle" class="tb">어간</text>
+  <text x="124" y="208" text-anchor="middle" class="mut">안 바뀜</text>
+  <text x="200" y="190" text-anchor="middle" class="tb">어미</text>
+  <text x="200" y="208" text-anchor="middle" class="mut">바뀜</text>
+  <line x1="254" y1="30" x2="254" y2="210" class="grid"/>
+  <text x="266" y="50" class="tp">기말 단어의 세계</text>
+  <text x="266" y="80" class="tb">어간 '먹-'</text>
+  <text x="266" y="98" class="mut">의존 + 실질 형태소</text>
+  <text x="266" y="130" class="tb">어미 '-다'</text>
+  <text x="266" y="148" class="mut">의존 + 형식 형태소</text>
+  <text x="266" y="180" class="tr">단어의 짜임에서는</text>
+  <text x="266" y="198" class="tr">어미를 빼고 봐요</text>
+</svg>

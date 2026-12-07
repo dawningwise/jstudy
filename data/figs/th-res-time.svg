@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 236" role="img" aria-label="시간 관리의 우선순위: 중요하고 급한 일은 먼저 하기, 중요하지만 급하지 않은 일은 계획해서 꾸준히, 급하지만 덜 중요한 일은 짧게 끝내기, 둘 다 아닌 일은 줄이기">
+  <text x="148" y="20" text-anchor="middle" class="tb">급한 일</text>
+  <text x="308" y="20" text-anchor="middle" class="tb">급하지 않은 일</text>
+  <text x="34" y="86" text-anchor="middle" class="tb">중요한</text>
+  <text x="34" y="104" text-anchor="middle" class="tb">일</text>
+  <text x="34" y="186" text-anchor="middle" class="tb">덜 중요한</text>
+  <text x="34" y="204" text-anchor="middle" class="tb">일</text>
+  <rect x="72" y="32" width="152" height="96" rx="8" class="f3"/>
+  <text x="148" y="66" text-anchor="middle" class="tb">① 먼저 하기</text>
+  <text x="148" y="90" text-anchor="middle" class="mut">내일 낼 수행 평가</text>
+  <text x="148" y="108" text-anchor="middle" class="mut">시험 전날 복습</text>
+  <rect x="232" y="32" width="152" height="96" rx="8" class="f1"/>
+  <text x="308" y="66" text-anchor="middle" class="tb">② 계획해서 꾸준히</text>
+  <text x="308" y="90" text-anchor="middle" class="mut">운동, 독서</text>
+  <text x="308" y="108" text-anchor="middle" class="mut">미리 하는 시험공부</text>
+  <rect x="72" y="134" width="152" height="96" rx="8" class="f0"/>
+  <text x="148" y="168" text-anchor="middle" class="tb">③ 짧게 끝내기</text>
+  <text x="148" y="192" text-anchor="middle" class="mut">갑자기 온 연락</text>
+  <text x="148" y="210" text-anchor="middle" class="mut">간단한 심부름</text>
+  <rect x="232" y="134" width="152" height="96" rx="8" class="f4"/>
+  <text x="308" y="168" text-anchor="middle" class="tb">④ 줄이기</text>
+  <text x="308" y="192" text-anchor="middle" class="mut">목적 없이 영상 보기</text>
+  <text x="308" y="210" text-anchor="middle" class="mut">오래 하는 게임</text>
+</svg>

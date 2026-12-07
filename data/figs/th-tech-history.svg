@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 214" role="img" aria-label="산업 혁명과 기술의 발달: 1차(18세기 후반, 증기 기관, 기계화), 2차(19세기 후반, 전기·조립 라인, 대량 생산), 3차(20세기 후반, 컴퓨터·인터넷, 정보화), 4차(21세기, 인공지능·사물 인터넷, 지능화·초연결)">
+  <text x="200" y="20" text-anchor="middle" class="tl">산업 혁명과 기술의 발달</text>
+  <line x1="14" y1="74" x2="378" y2="74"/><polygon points="388,74 378,69.5 378,78.5" class="k-ink"/>
+  <text x="52" y="56" text-anchor="middle" class="tb">1차</text>
+  <text x="147" y="56" text-anchor="middle" class="tb">2차</text>
+  <text x="242" y="56" text-anchor="middle" class="tb">3차</text>
+  <text x="337" y="56" text-anchor="middle" class="tb">4차</text>
+  <circle cx="52" cy="74" r="6" class="k-pen"/>
+  <circle cx="147" cy="74" r="6" class="k-pen"/>
+  <circle cx="242" cy="74" r="6" class="k-pen"/>
+  <circle cx="337" cy="74" r="6" class="k-pen"/>
+  <text x="52" y="100" text-anchor="middle" class="mut">18세기 후반</text>
+  <text x="147" y="100" text-anchor="middle" class="mut">19세기 후반</text>
+  <text x="242" y="100" text-anchor="middle" class="mut">20세기 후반</text>
+  <text x="337" y="100" text-anchor="middle" class="mut">21세기</text>
+  <rect x="8" y="112" width="88" height="94" rx="8" class="f0"/>
+  <rect x="103" y="112" width="88" height="94" rx="8" class="f0"/>
+  <rect x="198" y="112" width="88" height="94" rx="8" class="f0"/>
+  <rect x="293" y="112" width="88" height="94" rx="8" class="f1"/>
+  <text x="52" y="136" text-anchor="middle">증기 기관</text>
+  <text x="52" y="156" text-anchor="middle">방직 기계</text>
+  <text x="52" y="190" text-anchor="middle" class="tp">기계화</text>
+  <text x="147" y="136" text-anchor="middle">전기</text>
+  <text x="147" y="156" text-anchor="middle">조립 라인</text>
+  <text x="147" y="190" text-anchor="middle" class="tp">대량 생산</text>
+  <text x="242" y="136" text-anchor="middle">컴퓨터</text>
+  <text x="242" y="156" text-anchor="middle">인터넷</text>
+  <text x="242" y="190" text-anchor="middle" class="tp">정보화</text>
+  <text x="337" y="136" text-anchor="middle">인공지능</text>
+  <text x="337" y="156" text-anchor="middle">사물 인터넷</text>
+  <text x="337" y="190" text-anchor="middle" class="tp">지능화·초연결</text>
+</svg>

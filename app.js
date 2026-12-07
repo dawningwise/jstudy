@@ -239,12 +239,16 @@ async function vStudy(subject) {
   const units = await Promise.all(unitsMeta(sch, cur).map(m => loadUnit(m.id)));
   const pub = pubName(publisherOf(sch, cur));
   const g = await gloss(cur, prefs.grade);
+  // 다음 시험 범위 단원을 먼저, 기초 다지기·범위 밖 단원은 그 아래에
+  const next = pickNext(examsOf(sch)), inExam = new Set(next?.subjects.find(s => s.subject === cur)?.units || []);
+  const li = u => { const p = progress(u); return `<li><a href="#unit-${esc(u.id)}">
+    <span class="tag${u.basis?.length ? ' base' : ''}">${u.basis?.length ? '기초' : u.semester + '학기'}</span><b>${esc(u.title)}</b><small>${p.done}/${p.n}</small>${bar(p)}</a></li>`; };
+  const groups = inExam.size ? [[`${examTitle(next)} 범위`, units.filter(u => inExam.has(u.id))], ['기초 다지기 · 시험 범위 밖', units.filter(u => !inExam.has(u.id))]] : [['', units]];
   return `<h1>학습</h1>
   <nav class="chips">${subjects.map(s => `<a href="#study-${esc(s)}" class="${s === cur ? 'on' : ''}">${esc(subj(s).name)}</a>`).join('')}</nav>
   <p class="sub">${prefs.grade}학년 · 교과서 ${pub ? esc(pub) : '출판사 미확인 (출판사 공통 개념만 보여줘요)'}</p>
   ${g.list.length ? `<a class="glossbtn" href="#terms-${esc(cur)}"><b>${esc(subj(cur).name)} 용어 사전</b><span>헷갈리는 용어 ${g.list.length}개 뜻풀이</span></a>` : ''}
-  <ol class="units">${units.map(u => { const p = progress(u); return `<li><a href="#unit-${esc(u.id)}">
-    <span class="tag">${u.semester}학기</span><b>${esc(u.title)}</b><small>${p.done}/${p.n}</small>${bar(p)}</a></li>`; }).join('')}</ol>`;
+  ${groups.filter(([, us]) => us.length).map(([t, us]) => `${t ? `<h2 class="ugroup">${esc(t)}</h2>` : ''}<ol class="units">${us.map(li).join('')}</ol>`).join('')}`;
 }
 // 마인드맵: 가운데(단원) → 가지(개념 카드의 map.label) → 잎(map.leaves)
 const BRANCH = ['#2350d8', '#e8590c', '#7b3fe4', '#0c8599', '#c2255c', '#b7791f', '#2f9e44', '#5c7cfa', '#d6336c'];
@@ -290,6 +294,9 @@ async function vUnit(id) {
   const [u, sch] = await Promise.all([loadUnit(id), school()]);
   const g = await gloss(u.subject, u.grade);
   const key = g.list.filter(t => t.units?.includes(u.id));
+  const vis = unitsMeta(sch, u.subject);
+  const bases = vis.filter(m => m.basis?.includes(u.id)), fors = (u.basis || []).map(b => vis.find(m => m.id === b)).filter(Boolean);
+  const links = (t, us) => us.length ? `<div class="see basis"><b>${t}</b>${us.map(m => `<a class="chip" href="#unit-${esc(m.id)}">${esc(m.title)}</a>`).join('')}</div>` : '';
   const n = u.questions.length;
   const ref = u.refs?.[publisherOf(sch, u.subject)];
   let k = 0;
@@ -297,6 +304,7 @@ async function vUnit(id) {
   <h1>${esc(u.title)}</h1>
   <p class="sub">${u.grade}학년 ${u.semester}학기 · ${u.publisher === 'common' ? '출판사 공통 개념' : esc(pubName(u.publisher))}</p>
   ${ref ? `<p class="refline">우리 교과서: ${esc(ref)}</p>` : ''}
+  ${links('이해가 어려우면 먼저 보기 (기초 단원)', bases)}${links('이 단원이 기초가 되는 시험 단원', fors)}
   ${u.summary ? `<p class="lead">${linkTerms(rich(u.summary), g, u.id)}</p>` : ''}
   ${mindmap(u)}
   ${key.length ? `<section class="keyterms"><h3>이 단원 용어 <small>눌러서 뜻 보기</small></h3><div>${key.map(t => `<button type="button" class="chip" data-g="${g.key}" data-term="${esc(t.id)}">${esc(t.term)}</button>`).join('')}</div></section>` : ''}
@@ -319,12 +327,14 @@ async function vExam(id) {
   const blocks = await Promise.all(e.subjects.map(async s => {
     const us = await Promise.all((s.units || []).map(loadUnit));
     const pub = pubName(publisherOf(sch, s.subject));
+    const bases = unitsMeta(sch, s.subject).filter(m => m.basis?.some(b => (s.units || []).includes(b)));
     return `<section class="card"><h3><span class="no" style="background:${esc(subj(s.subject).color)}">${esc(subj(s.subject).name[0])}</span>${esc(subj(s.subject).name)}</h3>
       <p class="sub">교과서 ${pub ? esc(pub) : '미확인'}${s.range ? ' · 범위: ' + esc(s.range) : ''}</p>
       ${s.note ? `<p>${rich(s.note)}</p>` : ''}
       ${us.length ? `<ul class="checklist">${us.map(u => { const p = progress(u); return `<li class="${p.n && p.done === p.n ? 'done' : ''}">
         <a class="ttl" href="#unit-${esc(u.id)}">${esc(u.title)}</a><small>${p.done}/${p.n}</small>
         <a class="mini" href="#quiz-${esc(u.id)}">문제</a>${bar(p)}</li>`; }).join('')}</ul>
+        ${bases.length ? `<p class="basisline">기초 다지기: ${bases.map(m => `<a href="#unit-${esc(m.id)}">${esc(m.title)}</a>`).join(', ')}</p>` : ''}
         <a class="btn ghost submock" href="#mock-${esc(e.id)}--${esc(s.subject)}">${esc(subj(s.subject).name)} 모의고사 ${Math.min(MOCK_N, us.reduce((t, u) => t + u.questions.length, 0))}문제</a>`
         : '<p class="sub">학습 자료 준비 중</p>'}</section>`;
   }));

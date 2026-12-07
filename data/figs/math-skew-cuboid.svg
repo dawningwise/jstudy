@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 298" role="img" aria-label="직육면체 ABCD-EFGH에서 모서리 AB와 꼬인 위치에 있는 모서리는 CG, DH, EH, FG이고, 평행한 모서리는 DC, EF, HG, 만나는 모서리는 AD, BC, AE, BF이다">
+  <polygon points="70,96 220,96 220,196 70,196" class="f0" stroke-linejoin="round"/>
+  <polygon points="220,96 282,52 282,152 220,196" class="f0" stroke-linejoin="round"/>
+  <polygon points="70,96 132,52 282,52 220,96" class="f0" stroke-linejoin="round"/>
+  <line x1="70" y1="96" x2="220" y2="96" class="s-red"/>
+  <line x1="220" y1="96" x2="282" y2="52" class="ln"/>
+  <line x1="282" y1="52" x2="132" y2="52" class="ln"/>
+  <line x1="132" y1="52" x2="70" y2="96" class="ln"/>
+  <line x1="70" y1="196" x2="220" y2="196" class="ln"/>
+  <line x1="220" y1="196" x2="282" y2="152" class="s-pen"/>
+  <line x1="282" y1="152" x2="132" y2="152" class="thin dash"/>
+  <line x1="132" y1="152" x2="70" y2="196" class="s-pen dash"/>
+  <line x1="70" y1="96" x2="70" y2="196" class="ln"/>
+  <line x1="220" y1="96" x2="220" y2="196" class="ln"/>
+  <line x1="282" y1="52" x2="282" y2="152" class="s-pen"/>
+  <line x1="132" y1="52" x2="132" y2="152" class="s-pen dash"/>
+  <text x="62" y="92" text-anchor="end" class="tb">A</text>
+  <text x="214" y="88" text-anchor="end" class="tb">B</text>
+  <text x="290" y="50" class="tb">C</text>
+  <text x="126" y="46" text-anchor="end" class="tb">D</text>
+  <text x="62" y="204" text-anchor="end" class="tb">E</text>
+  <text x="220" y="214" text-anchor="middle" class="tb">F</text>
+  <text x="290" y="160" class="tb">G</text>
+  <text x="138" y="146" class="tb">H</text>
+  <line x1="24" y1="240" x2="48" y2="240" class="s-red"/>
+  <text x="56" y="245" class="tr">기준 모서리 AB</text>
+  <line x1="184" y1="240" x2="208" y2="240" class="s-pen"/>
+  <text x="216" y="245" class="tp">꼬인 위치</text>
+  <text x="180" y="268" text-anchor="middle" class="tp">꼬인 위치: CG, DH, EH, FG</text>
+  <text x="180" y="288" text-anchor="middle" class="mut">평행: DC, EF, HG   만남: AD, BC, AE, BF</text>
+</svg>

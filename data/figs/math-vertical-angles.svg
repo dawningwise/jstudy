@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 206" role="img" aria-label="왼쪽: 두 직선이 만나서 생긴 맞꼭지각은 크기가 같아서 각 a와 각 c, 각 b와 각 d가 같다. 오른쪽: 점 P에서 직선 l에 수선을 그어 만나는 점 H가 수선의 발이고, 선분 PH의 길이가 점 P와 직선 l 사이의 거리이다">
+  <line x1="171" y1="63" x2="29" y2="145" class="ln"/>
+  <line x1="179.2" y1="125.2" x2="20.8" y2="82.8" class="ln"/>
+  <path d="M80.7 98.8 A20 20 0 0 0 82.7 114" class="s-red"/>
+  <text x="66.3" y="113.4" text-anchor="middle" class="tr">a</text>
+  <path d="M119.3 109.2 A20 20 0 0 0 117.3 94" class="s-red"/>
+  <text x="133.7" y="104.6" text-anchor="middle" class="tr">c</text>
+  <path d="M113.9 96 A16 16 0 0 0 84.5 99.9" class="s-pen"/>
+  <text x="96.1" y="79.3" text-anchor="middle" class="tp">b</text>
+  <path d="M86.1 112 A16 16 0 0 0 115.5 108.1" class="s-pen"/>
+  <text x="103.9" y="138.7" text-anchor="middle" class="tp">d</text>
+  <circle cx="100" cy="104" r="3" class="k-ink"/>
+  <text x="100" y="22" text-anchor="middle" class="tb">맞꼭지각</text>
+  <text x="100" y="196" text-anchor="middle">∠a = ∠c, ∠b = ∠d</text>
+  <line x1="214" y1="150" x2="392" y2="150" class="ln"/>
+  <text x="392" y="142" text-anchor="end" class="tb">l</text>
+  <line x1="322" y1="52" x2="322" y2="150" class="s-red"/>
+  <polyline points="332,150 332,140 322,140" class="ln thin"/>
+  <line x1="322" y1="52" x2="372" y2="150" class="thin dash"/>
+  <circle cx="322" cy="52" r="3.5" class="k-ink"/>
+  <circle cx="322" cy="150" r="3.5" class="k-ink"/>
+  <circle cx="372" cy="150" r="3.5" class="k-sub"/>
+  <text x="322" y="42" text-anchor="middle" class="tb">P</text>
+  <text x="322" y="168" text-anchor="middle" class="tb">H</text>
+  <text x="372" y="168" text-anchor="middle" class="mut">A</text>
+  <text x="314" y="96" text-anchor="end" class="tr">점과 직선 사이의</text>
+  <text x="314" y="114" text-anchor="end" class="tr">거리 = PH</text>
+  <text x="303" y="22" text-anchor="middle" class="tb">수직과 수선</text>
+  <text x="303" y="196" text-anchor="middle">H: 수선의 발 (PH ⊥ l)</text>
+</svg>

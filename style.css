@@ -211,3 +211,9 @@ dialog.sheet[open]{animation:sheetUp .2s ease-out}
 .hgloss{margin:10px 0 0;font-size:15px}
 .hgloss b{display:block;font-size:12px;color:var(--sub);margin-bottom:2px}
 .hjs{font-weight:400;font-size:13px;color:var(--sub);margin-left:4px}
+/* 기초 다지기 단원 */
+.ugroup{font-size:16px;color:var(--sub);margin:18px 0 8px}
+.tag.base{background:var(--warn);color:light-dark(#8a6100,#e8c565)}
+.see.basis{margin:0 0 12px;padding:10px 12px;border-radius:12px;background:var(--paper);border:1px dashed var(--line)}
+.basisline{font-size:14px;color:var(--sub);margin:8px 0}
+.basisline a{color:var(--pen);font-weight:700}

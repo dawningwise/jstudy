@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 334" role="img" aria-label="한 꼭짓점에 모인 정다각형의 각의 합이 360도보다 작아야 입체가 된다. 정삼각형 3개 180도는 정사면체, 4개 240도는 정팔면체, 5개 300도는 정이십면체, 정사각형 3개 270도는 정육면체, 정오각형 3개 324도는 정십이면체, 정육각형 3개는 360도라 평평해서 입체가 되지 않는다">
+  <polygon points="70,86 110,86 90,51.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="70,86 90,51.4 50,51.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="70,86 50,51.4 30,86" class="f1" stroke-linejoin="round"/>
+  <circle cx="70" cy="86" r="3" class="k-red"/>
+  <text x="70" y="142" text-anchor="middle">60° × 3 = 180°</text>
+  <text x="70" y="160" text-anchor="middle" class="tp">정사면체</text>
+  <polygon points="210,86 244.6,106 244.6,66" class="f1" stroke-linejoin="round"/>
+  <polygon points="210,86 244.6,66 210,46" class="f1" stroke-linejoin="round"/>
+  <polygon points="210,86 210,46 175.4,66" class="f1" stroke-linejoin="round"/>
+  <polygon points="210,86 175.4,66 175.4,106" class="f1" stroke-linejoin="round"/>
+  <circle cx="210" cy="86" r="3" class="k-red"/>
+  <text x="210" y="142" text-anchor="middle">60° × 4 = 240°</text>
+  <text x="210" y="160" text-anchor="middle" class="tp">정팔면체</text>
+  <polygon points="350,86 370,120.6 390,86" class="f1" stroke-linejoin="round"/>
+  <polygon points="350,86 390,86 370,51.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="350,86 370,51.4 330,51.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="350,86 330,51.4 310,86" class="f1" stroke-linejoin="round"/>
+  <polygon points="350,86 310,86 330,120.6" class="f1" stroke-linejoin="round"/>
+  <circle cx="350" cy="86" r="3" class="k-red"/>
+  <text x="350" y="142" text-anchor="middle">60° × 5 = 300°</text>
+  <text x="350" y="160" text-anchor="middle" class="tp">정이십면체</text>
+  <polygon points="70,256 95.5,281.5 120.9,256 95.5,230.5" class="f1" stroke-linejoin="round"/>
+  <polygon points="70,256 95.5,230.5 70,205.1 44.5,230.5" class="f1" stroke-linejoin="round"/>
+  <polygon points="70,256 44.5,230.5 19.1,256 44.5,281.5" class="f1" stroke-linejoin="round"/>
+  <circle cx="70" cy="256" r="3" class="k-red"/>
+  <text x="70" y="312" text-anchor="middle">90° × 3 = 270°</text>
+  <text x="70" y="330" text-anchor="middle" class="tp">정육면체</text>
+  <polygon points="210,256 219.3,284.5 249.3,284.5 258.5,256 234.3,238.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="210,256 234.3,238.4 225,209.8 195,209.8 185.7,238.4" class="f1" stroke-linejoin="round"/>
+  <polygon points="210,256 185.7,238.4 161.5,256 170.7,284.5 200.7,284.5" class="f1" stroke-linejoin="round"/>
+  <circle cx="210" cy="256" r="3" class="k-red"/>
+  <text x="210" y="312" text-anchor="middle">108° × 3 = 324°</text>
+  <text x="210" y="330" text-anchor="middle" class="tp">정십이면체</text>
+  <polygon points="350,256 350,282 372.5,295 395,282 395,256 372.5,243" class="f3" stroke-linejoin="round"/>
+  <polygon points="350,256 372.5,243 372.5,217 350,204 327.5,217 327.5,243" class="f3" stroke-linejoin="round"/>
+  <polygon points="350,256 327.5,243 305,256 305,282 327.5,295 350,282" class="f3" stroke-linejoin="round"/>
+  <circle cx="350" cy="256" r="3" class="k-red"/>
+  <text x="350" y="312" text-anchor="middle">120° × 3 = 360°</text>
+  <text x="350" y="330" text-anchor="middle" class="tr">평평해서 안 됨</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 214" role="img" aria-label="오각형의 한 꼭짓점에서 안쪽의 내각과, 한 변과 이웃한 변의 연장선이 이루는 외각. 한 꼭짓점에서 내각과 외각의 합은 180도">
+  <polygon points="60,160 200,160 238,92 150,38 52,80" class="f0" stroke-linejoin="round"/>
+  <line x1="200" y1="160" x2="300" y2="160" class="thin dash"/>
+  <path d="M200 160 L210.7 140.8 A22 22 0 0 0 178 160 Z" class="f1"/>
+  <path d="M200 160 L228 160 A28 28 0 0 0 213.7 135.6 Z" class="f3"/>
+  <line x1="200" y1="160" x2="60" y2="160" class="ln"/>
+  <line x1="200" y1="160" x2="238" y2="92" class="ln"/>
+  <text x="176.7" y="125.3" text-anchor="middle" class="tp">내각</text>
+  <text x="247.1" y="139.7" text-anchor="middle" class="tr">외각</text>
+  <text x="304" y="178" text-anchor="end" class="mut">변의 연장선</text>
+  <text x="180" y="204" text-anchor="middle" class="tb">한 꼭짓점에서 (내각) + (외각) = 180°</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 214" role="img" aria-label="수평 잡기: 받침점 왼쪽 1칸에 추 2개, 오른쪽 2칸에 추 1개를 놓으면 2×1 = 1×2로 수평이 됨">
+<text x="190" y="18" text-anchor="middle" class="tb">무거운 쪽을 받침점 가까이</text>
+<rect x="30" y="90" width="320" height="8" rx="2" class="f0"/>
+<polygon points="190,98 170,130 210,130" class="f4"/>
+<line x1="140" y1="130" x2="240" y2="130" class="ln"/>
+<rect x="105" y="46" width="30" height="21" rx="3" class="f4"/>
+<rect x="105" y="68" width="30" height="21" rx="3" class="f4"/>
+<rect x="315" y="68" width="30" height="21" rx="3" class="f4"/>
+<text x="120" y="38" text-anchor="middle" class="tb">추 2개</text>
+<text x="330" y="60" text-anchor="middle" class="tb">추 1개</text>
+<text x="216" y="125" class="mut">받침점</text>
+<line x1="120" y1="98" x2="120" y2="150" class="ln thin dash"/>
+<line x1="190" y1="130" x2="190" y2="150" class="ln thin dash"/>
+<line x1="330" y1="98" x2="330" y2="150" class="ln thin dash"/>
+<line x1="126" y1="150" x2="184" y2="150" class="ln"/>
+<polygon points="120,150 128,146 128,154" class="k-ink"/><polygon points="190,150 182,146 182,154" class="k-ink"/>
+<line x1="196" y1="150" x2="324" y2="150" class="ln"/>
+<polygon points="190,150 198,146 198,154" class="k-ink"/><polygon points="330,150 322,146 322,154" class="k-ink"/>
+<text x="155" y="168" text-anchor="middle">1칸</text>
+<text x="260" y="168" text-anchor="middle">2칸</text>
+<text x="190" y="200" text-anchor="middle" class="tp">2 × 1 = 1 × 2 → 수평</text>
+</svg>

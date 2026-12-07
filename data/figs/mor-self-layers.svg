@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 244" role="img" aria-label="자아를 이루는 모습: 가운데 나(자아)를 신체적인 나(키·얼굴·건강), 심리적인 나(생각·감정·성격), 사회적인 나(가족·친구 속 역할)가 둘러싸고, 아래에 되고 싶은 나가 이어짐. 자아는 경험 속에서 계속 자람">
+  <line x1="190" y1="70" x2="190" y2="52"/>
+  <line x1="153" y1="124" x2="138" y2="140"/>
+  <line x1="227" y1="124" x2="242" y2="140"/>
+  <line x1="190" y1="150" x2="190" y2="194" class="dash"/>
+  <rect x="120" y="8" width="140" height="44" rx="8" class="f1"/>
+  <text x="190" y="27" text-anchor="middle" class="tb">신체적인 나</text>
+  <text x="190" y="44" text-anchor="middle" class="mut">키·얼굴·건강</text>
+  <rect x="6" y="140" width="132" height="44" rx="8" class="f1"/>
+  <text x="72" y="159" text-anchor="middle" class="tb">심리적인 나</text>
+  <text x="72" y="176" text-anchor="middle" class="mut">생각·감정·성격</text>
+  <rect x="242" y="140" width="132" height="44" rx="8" class="f1"/>
+  <text x="308" y="159" text-anchor="middle" class="tb">사회적인 나</text>
+  <text x="308" y="176" text-anchor="middle" class="mut">가족·친구 속 역할</text>
+  <circle cx="190" cy="110" r="40" class="f2"/>
+  <text x="190" y="108" text-anchor="middle" class="tl">나</text>
+  <text x="190" y="126" text-anchor="middle">(자아)</text>
+  <rect x="80" y="194" width="220" height="44" rx="8" class="f0 dash"/>
+  <text x="190" y="213" text-anchor="middle" class="tb">되고 싶은 나</text>
+  <text x="190" y="230" text-anchor="middle" class="tp">자아는 경험 속에서 계속 자라요</text>
+</svg>

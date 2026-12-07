@@ -55,6 +55,54 @@
   ],
   "units": [
     {
+      "id": "g1-math-proportion",
+      "grade": 1,
+      "semester": 1,
+      "subject": "math",
+      "publisher": "common",
+      "title": "정비례와 반비례",
+      "file": "data/units/g1/math/common/proportion.json",
+      "basis": [
+        "g1-math-circle-sector",
+        "g1-math-statistics"
+      ],
+      "refs": {
+        "miraen-hwang": "Ⅳ-3~4 정비례 · 반비례 (122쪽~)"
+      }
+    },
+    {
+      "id": "g1-math-basic-figures",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "기본 도형과 위치 관계",
+      "file": "data/units/g1/math/common/basic-figures.json",
+      "basis": [
+        "g1-math-circle-sector",
+        "g1-math-polyhedron-solid"
+      ],
+      "refs": {
+        "miraen-hwang": "Ⅴ-1~3 점, 선, 면 · 각 · 위치 관계 (142쪽~)"
+      }
+    },
+    {
+      "id": "g1-math-polygon",
+      "grade": 1,
+      "semester": 2,
+      "subject": "math",
+      "publisher": "common",
+      "title": "다각형",
+      "file": "data/units/g1/math/common/polygon.json",
+      "basis": [
+        "g1-math-circle-sector",
+        "g1-math-polyhedron-solid"
+      ],
+      "refs": {
+        "miraen-hwang": "Ⅵ 다각형 (원과 부채꼴 앞 단원)"
+      }
+    },
+    {
       "id": "g1-math-circle-sector",
       "grade": 1,
       "semester": 2,
@@ -103,6 +151,30 @@
       }
     },
     {
+      "id": "g1-sci-basics-force",
+      "grade": 1,
+      "semester": 2,
+      "subject": "science",
+      "publisher": "common",
+      "title": "초등 복습: 물체의 무게와 운동",
+      "file": "data/units/g1/science/common/basics-force.json",
+      "basis": [
+        "g1-sci-force"
+      ]
+    },
+    {
+      "id": "g1-sci-basics-earth-moon",
+      "grade": 1,
+      "semester": 2,
+      "subject": "science",
+      "publisher": "common",
+      "title": "초등 복습: 지구와 달, 태양계",
+      "file": "data/units/g1/science/common/basics-earth-moon.json",
+      "basis": [
+        "g1-sci-solar-system"
+      ]
+    },
+    {
       "id": "g1-sci-force",
       "grade": 1,
       "semester": 2,
@@ -127,6 +199,22 @@
       }
     },
     {
+      "id": "g1-eng-donga-yoon-review",
+      "grade": 1,
+      "semester": 1,
+      "subject": "english",
+      "publisher": "donga-yoon",
+      "title": "Lesson 1~5 문법 다시 보기",
+      "file": "data/units/g1/english/donga-yoon/review-l1-5.json",
+      "basis": [
+        "g1-eng-donga-yoon-l6",
+        "g1-eng-donga-yoon-l7"
+      ],
+      "refs": {
+        "donga-yoon": "Lesson 1~5 문법 (be동사·일반동사, 현재진행형, 조동사, 과거시제, 명령문, 동명사, be going to, 비교급·최상급)"
+      }
+    },
+    {
       "id": "g1-eng-donga-yoon-l6",
       "grade": 1,
       "semester": 2,
@@ -148,6 +236,22 @@
       "file": "data/units/g1/english/donga-yoon/lesson7.json",
       "refs": {
         "donga-yoon": "Lesson 7 (108~123쪽)"
+      }
+    },
+    {
+      "id": "g1-soc-social-life",
+      "grade": 1,
+      "semester": 2,
+      "subject": "social",
+      "publisher": "common",
+      "title": "인간과 사회생활",
+      "file": "data/units/g1/social/common/social-life.json",
+      "basis": [
+        "g1-soc-culture",
+        "g1-soc-rights"
+      ],
+      "refs": {
+        "miraen-son": "Ⅶ 인간과 사회생활 (132~149쪽)"
       }
     },
     {
@@ -211,6 +315,21 @@
       }
     },
     {
+      "id": "g1-kor-jeong-1-1-u3",
+      "grade": 1,
+      "semester": 1,
+      "subject": "korean",
+      "publisher": "chunjaetb-jeong",
+      "title": "1학기 3. 품사의 종류와 특성",
+      "file": "data/units/g1/korean/chunjaetb-jeong/1-1-unit3-pos.json",
+      "basis": [
+        "g1-kor-jeong-1-2-u3"
+      ],
+      "refs": {
+        "chunjaetb-jeong": "국어 1-1 3단원 (1) 품사의 종류와 특성"
+      }
+    },
+    {
       "id": "g1-kor-jeong-1-2-u2",
       "grade": 1,
       "semester": 2,
@@ -232,6 +351,22 @@
       "file": "data/units/g1/korean/chunjaetb-jeong/unit3-words.json",
       "refs": {
         "chunjaetb-jeong": "국어 1-2 3단원 단어의 세계 (120~165쪽)"
+      }
+    },
+    {
+      "id": "g1-mor-noh-1-1",
+      "grade": 1,
+      "semester": 1,
+      "subject": "moral",
+      "publisher": "donga-noh",
+      "title": "Ⅰ-1 나는 누구인가? (도덕이 필요한 이유)",
+      "file": "data/units/g1/moral/donga-noh/1-1-self.json",
+      "basis": [
+        "g1-mor-noh-3-1",
+        "g1-mor-noh-4-1"
+      ],
+      "refs": {
+        "donga-noh": "Ⅰ-01 나는 누구인가? (12쪽~)"
       }
     },
     {
@@ -292,6 +427,37 @@
       "file": "data/units/g1/moral/donga-noh/4-2-life.json",
       "refs": {
         "donga-noh": "도덕① Ⅳ-2 생명체는 왜 소중한가? (182~193쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-3-1",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "Ⅲ-1 생활 자원과 지속 가능한 선택",
+      "file": "data/units/g1/techhome/donga-wang/3-1-resources.json",
+      "basis": [
+        "g1-th-wang-3-2"
+      ],
+      "refs": {
+        "donga-wang": "Ⅲ-01 생활 자원과 지속 가능한 선택 (100~111쪽)"
+      }
+    },
+    {
+      "id": "g1-th-wang-4-1",
+      "grade": 1,
+      "semester": 2,
+      "subject": "techhome",
+      "publisher": "donga-wang",
+      "title": "Ⅳ-1 기술의 세계",
+      "file": "data/units/g1/techhome/donga-wang/4-1-technology.json",
+      "basis": [
+        "g1-th-wang-6-1",
+        "g1-th-wang-6-2"
+      ],
+      "refs": {
+        "donga-wang": "Ⅳ-01 기술의 세계 (130~145쪽)"
       }
     },
     {

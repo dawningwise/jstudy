@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 232" role="img" aria-label="생활 자원의 종류: 인적 자원(시간, 에너지, 능력·지식), 물적 자원(돈, 물건, 공간), 사회적 자원(가족·친구·이웃의 도움, 도서관·공원 같은 공공시설, 복지 제도)">
+  <rect x="140" y="8" width="120" height="32" rx="8" class="f0"/><text x="200" y="29" text-anchor="middle" class="tb">생활 자원</text>
+  <line x1="200" y1="40" x2="70" y2="64"/>
+  <line x1="200" y1="40" x2="200" y2="64"/>
+  <line x1="200" y1="40" x2="330" y2="64"/>
+  <rect x="10" y="64" width="120" height="158" rx="8" class="f1"/>
+  <text x="70" y="88" text-anchor="middle" class="tb">인적 자원</text>
+  <text x="70" y="107" text-anchor="middle" class="mut">나에게 있는 힘</text>
+  <line x1="24" y1="118" x2="116" y2="118" class="grid"/>
+  <text x="70" y="142" text-anchor="middle">시간</text>
+  <text x="70" y="166" text-anchor="middle">에너지(체력)</text>
+  <text x="70" y="190" text-anchor="middle">능력·지식</text>
+  <rect x="140" y="64" width="120" height="158" rx="8" class="f2"/>
+  <text x="200" y="88" text-anchor="middle" class="tb">물적 자원</text>
+  <text x="200" y="107" text-anchor="middle" class="mut">눈에 보이는 것</text>
+  <line x1="154" y1="118" x2="246" y2="118" class="grid"/>
+  <text x="200" y="142" text-anchor="middle">돈</text>
+  <text x="200" y="166" text-anchor="middle">물건</text>
+  <text x="200" y="190" text-anchor="middle">공간</text>
+  <rect x="270" y="64" width="120" height="158" rx="8" class="f0"/>
+  <text x="330" y="88" text-anchor="middle" class="tb">사회적 자원</text>
+  <text x="330" y="107" text-anchor="middle" class="mut">함께 누리는 것</text>
+  <line x1="284" y1="118" x2="376" y2="118" class="grid"/>
+  <text x="330" y="142" text-anchor="middle">가족·친구·이웃</text>
+  <text x="330" y="166" text-anchor="middle">도서관·공원</text>
+  <text x="330" y="190" text-anchor="middle">복지 제도</text>
+</svg>

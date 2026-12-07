@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 340 228" role="img" aria-label="삼각형 ABC의 꼭짓점 A를 지나고 변 BC에 평행한 직선 l을 그으면, 각 B와 각 C가 엇각으로 꼭짓점 A에 옮겨져 세 내각이 평각 180도를 이룬다">
+  <polygon points="150,50 46,180 290,180" class="f0" stroke-linejoin="round"/>
+  <line x1="16" y1="50" x2="330" y2="50" class="thin dash"/>
+  <text x="334" y="46" text-anchor="end" class="tb">l</text>
+  <path d="M72 180 A26 26 0 0 0 62.2 159.7" class="s-red"/>
+  <text x="81.2" y="168.1" text-anchor="middle" class="tr">●</text>
+  <path d="M124 50 A26 26 0 0 0 133.8 70.3" class="s-red"/>
+  <text x="114.8" y="71.9" text-anchor="middle" class="tr">●</text>
+  <path d="M268 159.6 A30 30 0 0 0 260 180" class="s-pen"/>
+  <text x="250" y="169.3" text-anchor="middle" class="tp">▲</text>
+  <path d="M172 70.4 A30 30 0 0 0 180 50" class="s-pen"/>
+  <text x="190" y="70.7" text-anchor="middle" class="tp">▲</text>
+  <path d="M138.8 64.1 A18 18 0 0 0 163.2 62.2" class="ln"/>
+  <text x="152.3" y="85.9" text-anchor="middle">×</text>
+  <text x="150" y="40" text-anchor="middle" class="tb">A</text>
+  <text x="40" y="196" text-anchor="middle" class="tb">B</text>
+  <text x="296" y="196" text-anchor="middle" class="tb">C</text>
+  <text x="234" y="40" text-anchor="middle" class="mut">l ∥ BC</text>
+  <text x="170" y="218" text-anchor="middle" class="tb">엇각을 옮기면 ● + × + ▲ = 180° (평각)</text>
+</svg>

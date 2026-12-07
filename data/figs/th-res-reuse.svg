@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 236" role="img" aria-label="헌 청바지로 보는 자원 순환: 재사용은 형태 그대로 동생에게 물려주기, 재활용은 잘게 부수어 섬유·단열재 원료로, 새활용은 잘라 꿰매어 가방으로 만들어 가치를 높이기">
+  <rect x="140" y="8" width="120" height="32" rx="8" class="f0"/><text x="200" y="29" text-anchor="middle" class="tb">작아진 청바지</text>
+  <line x1="200" y1="40" x2="77.8" y2="67.3"/><polygon points="70,69 77.0,63.5 78.6,71.0" class="k-ink"/>
+  <line x1="200" y1="40" x2="200.0" y2="61.0"/><polygon points="200,69 196.2,61.0 203.8,61.0" class="k-ink"/>
+  <line x1="200" y1="40" x2="322.2" y2="67.3"/><polygon points="330,69 321.4,71.0 323.0,63.5" class="k-ink"/>
+  <rect x="10" y="70" width="120" height="120" rx="8" class="f0"/>
+  <text x="70" y="94" text-anchor="middle" class="tb">재사용</text>
+  <text x="70" y="114" text-anchor="middle" class="mut">형태 그대로</text>
+  <text x="70" y="132" text-anchor="middle" class="mut">다시 쓰기</text>
+  <line x1="24" y1="144" x2="116" y2="144" class="grid"/>
+  <text x="70" y="164" text-anchor="middle">동생에게</text>
+  <text x="70" y="182" text-anchor="middle">물려주기</text>
+  <rect x="140" y="70" width="120" height="120" rx="8" class="f1"/>
+  <text x="200" y="94" text-anchor="middle" class="tb">재활용</text>
+  <text x="200" y="114" text-anchor="middle" class="mut">원료로</text>
+  <text x="200" y="132" text-anchor="middle" class="mut">되돌리기</text>
+  <line x1="154" y1="144" x2="246" y2="144" class="grid"/>
+  <text x="200" y="164" text-anchor="middle">잘게 부수어</text>
+  <text x="200" y="182" text-anchor="middle">섬유·단열재로</text>
+  <rect x="270" y="70" width="120" height="120" rx="8" class="f2"/>
+  <text x="330" y="94" text-anchor="middle" class="tb">새활용</text>
+  <text x="330" y="114" text-anchor="middle" class="mut">디자인을 더해</text>
+  <text x="330" y="132" text-anchor="middle" class="mut">가치 높이기</text>
+  <line x1="284" y1="144" x2="376" y2="144" class="grid"/>
+  <text x="330" y="164" text-anchor="middle">잘라 꿰매어</text>
+  <text x="330" y="182" text-anchor="middle">가방 만들기</text>
+  <text x="200" y="222" text-anchor="middle" class="tp">버리지 않고 다시 자원으로 돌아와요</text>
+</svg>

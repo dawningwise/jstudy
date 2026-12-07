@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 252" role="img" aria-label="한 사람(민서)이 가진 여러 지위: 귀속 지위(딸, 동생)와 성취 지위(반장, 축구부 주장). 반장과 축구부 주장의 역할이 같은 시간에 요구되면 역할 갈등이 생김">
+<circle cx="200" cy="34" r="22" class="f2"/>
+<text x="200" y="39" text-anchor="middle" class="tb">민서</text>
+<text x="96" y="78" text-anchor="middle" class="tb">귀속 지위</text>
+<text x="96" y="94" text-anchor="middle" class="mut">태어나면서</text>
+<text x="304" y="78" text-anchor="middle" class="tb">성취 지위</text>
+<text x="304" y="94" text-anchor="middle" class="mut">노력·선택으로</text>
+<line x1="180" y1="46" x2="140" y2="66" class="ln thin"/>
+<line x1="220" y1="46" x2="260" y2="66" class="ln thin"/>
+<rect x="46" y="106" width="100" height="28" rx="14" class="f0"/><text x="96.0" y="124.5" text-anchor="middle">딸</text>
+<rect x="46" y="142" width="100" height="28" rx="14" class="f0"/><text x="96.0" y="160.5" text-anchor="middle">동생</text>
+<rect x="244" y="106" width="120" height="28" rx="14" class="f1"/><text x="304.0" y="124.5" text-anchor="middle">반장</text>
+<rect x="244" y="142" width="120" height="28" rx="14" class="f1"/><text x="304.0" y="160.5" text-anchor="middle">축구부 주장</text>
+<path d="M368 120 C392 120 392 156 368 156" class="s-red"/>
+<rect x="20" y="186" width="380" height="56" rx="10" class="f3"/>
+<text x="210" y="208" text-anchor="middle" class="tr">역할 갈등</text>
+<text x="210" y="230" text-anchor="middle">같은 시간: 학급 회의 이끌기 ↔ 경기 연습</text>
+</svg>

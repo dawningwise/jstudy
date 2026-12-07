@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 250" role="img" aria-label="도덕적 성찰의 순환: 행동하기 → 돌아보기(옳았나? 양심의 목소리) → 고치기(반성·사과·다짐) → 더 나은 실천 → 다시 행동하기. 되풀이할수록 성장">
+  <path d="M252 30 Q311 30 311 93" class="s-pen"/>
+  <polygon points="305,91 317,91 311,101" class="k-pen"/>
+  <path d="M311 152 Q311 218 260 218" class="s-pen"/>
+  <polygon points="262,212 262,224 252,218" class="k-pen"/>
+  <path d="M128 218 Q69 218 69 160" class="s-pen"/>
+  <polygon points="63,162 75,162 69,152" class="k-pen"/>
+  <path d="M69 98 Q69 30 120 30" class="s-pen"/>
+  <polygon points="118,24 118,36 128,30" class="k-pen"/>
+  <rect x="128" y="8" width="124" height="44" rx="8" class="f0"/>
+  <text x="190" y="27" text-anchor="middle" class="tb">행동하기</text>
+  <text x="190" y="44" text-anchor="middle" class="mut">말·행동·선택</text>
+  <rect x="250" y="100" width="124" height="52" rx="8" class="f1"/>
+  <text x="312" y="121" text-anchor="middle" class="tb">돌아보기</text>
+  <text x="312" y="140" text-anchor="middle" class="mut">옳았나? (양심)</text>
+  <rect x="128" y="196" width="124" height="44" rx="8" class="f3"/>
+  <text x="190" y="215" text-anchor="middle" class="tb">고치기</text>
+  <text x="190" y="232" text-anchor="middle" class="mut">반성·사과·다짐</text>
+  <rect x="6" y="100" width="124" height="52" rx="8" class="f2"/>
+  <text x="68" y="121" text-anchor="middle" class="tb">더 나은 실천</text>
+  <text x="68" y="140" text-anchor="middle" class="mut">다음엔 이렇게!</text>
+  <text x="190" y="120" text-anchor="middle" class="tl">도덕적 성찰</text>
+  <text x="190" y="140" text-anchor="middle" class="tp">되풀이하며 성장</text>
+</svg>

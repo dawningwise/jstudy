@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 254" role="img" aria-label="해가 진 직후 남쪽을 바라볼 때: 초승달(오른쪽이 가늘게 밝음)은 서쪽 하늘, 상현달(오른쪽 반원이 밝음)은 남쪽 하늘, 보름달은 동쪽 하늘에 보임. 같은 시각에 보면 달은 날마다 서쪽에서 동쪽으로 옮겨 감">
+<text x="210" y="16" text-anchor="middle" class="tb">같은 시각에 보면 날마다 서 → 동</text>
+<line x1="296" y1="30" x2="132" y2="30" class="ln"/><polygon points="124,30 133,25.5 133,34.5" class="k-ink"/>
+<line x1="10" y1="200" x2="410" y2="200" class="ln"/>
+<circle cx="64" cy="168" r="16" fill="#ffe15a" stroke="var(--sub)" stroke-width="1.5"/>
+<text x="64" y="125" text-anchor="middle" class="tb">보름달</text><text x="64" y="142" text-anchor="middle" class="mut">15일쯤</text>
+<circle cx="210" cy="78" r="16" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(210 78)" d="M0 -16 A16 16 0 0 1 0 16 Z" fill="#ffe15a"/>
+<text x="210" y="116" text-anchor="middle" class="tb">상현달</text><text x="210" y="133" text-anchor="middle" class="mut">7~8일쯤</text>
+<circle cx="340" cy="160" r="16" fill="#495057" stroke="var(--sub)" stroke-width="1.5"/><path transform="translate(340 160)" d="M0 -16 A16 16 0 0 1 0 16 A9.6 16 0 0 0 0 -16 Z" fill="#ffe15a"/>
+<text x="340" y="117" text-anchor="middle" class="tb">초승달</text><text x="340" y="134" text-anchor="middle" class="mut">2~3일쯤</text>
+<path d="M378 200 A15 15 0 0 1 408 200 Z" fill="#ff922b"/><text x="393" y="178" text-anchor="middle" class="mut">해</text>
+<text x="40" y="220" text-anchor="middle" class="tb">동</text><text x="210" y="220" text-anchor="middle" class="tb">남</text><text x="380" y="220" text-anchor="middle" class="tb">서</text>
+<text x="210" y="244" text-anchor="middle" class="mut">해가 진 직후, 남쪽 하늘을 바라본 모습</text>
+</svg>

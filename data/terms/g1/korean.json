@@ -163,7 +163,7 @@
       "aka": [],
       "def": "뜻을 가진 가장 작은 말의 단위예요. 더 나누면 뜻이 사라져요.",
       "ex": "'하늘이 맑다' → 하늘 / 이 / 맑- / -다 (형태소 4개)",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["dependent-morpheme", "lexical-morpheme", "grammatical-morpheme", "word"],
       "figure": "kor-morpheme"
     },
@@ -176,7 +176,7 @@
       "aka": [],
       "def": "혼자 쓰이지 못하고 다른 말에 기대어 쓰이는 형태소예요. 조사, 어간, 어미, 접사가 여기에 속해요.",
       "ex": "'하늘이 맑다'에서 '이', '맑-', '-다'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["morpheme", "lexical-morpheme"],
       "figure": "kor-morpheme"
     },
@@ -189,7 +189,7 @@
       "aka": [],
       "def": "대상, 동작, 상태처럼 실제적인 뜻을 가진 형태소예요. 용언의 어간도 실질 형태소예요.",
       "ex": "'하늘이 맑다'에서 '하늘', '맑-'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["grammatical-morpheme", "dependent-morpheme"],
       "figure": "kor-morpheme"
     },
@@ -202,7 +202,7 @@
       "aka": [],
       "def": "실제적인 뜻 없이 말과 말의 관계 같은 문법적인 뜻만 나타내는 형태소예요. 조사, 어미, 접사가 여기에 속해요.",
       "ex": "'하늘이 맑다'에서 '이', '-다'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["lexical-morpheme"],
       "figure": "kor-morpheme"
     },
@@ -215,7 +215,7 @@
       "aka": [],
       "def": "혼자 쓰일 수 있는 말이나, 그런 말에 붙어 쉽게 떨어지는 말(조사)이에요. 조사는 단어로 세지만 어미는 앞말과 합쳐 한 단어로 봐요.",
       "ex": "'하늘이 맑다' → 하늘 / 이 / 맑다 (단어 3개)",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["morpheme", "particle"]
     },
     {
@@ -227,7 +227,7 @@
       "aka": [],
       "def": "주로 '하늘', '책' 같은 말 뒤에 붙어 다른 말과의 관계를 나타내거나 뜻을 더해 주는 말이에요. 혼자 쓰이지 못하지만 단어로 세요.",
       "ex": "'동생이 사과를 먹었다'에서 '이', '를'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["ending", "word"]
     },
     {
@@ -239,7 +239,7 @@
       "aka": [],
       "def": "'먹다', '맑다'처럼 쓰임에 따라 끝 모양이 바뀌며 움직임이나 상태를 나타내는 말이에요. 어간과 어미로 나뉘어요.",
       "ex": "먹다, 먹고, 먹으니처럼 모양이 바뀌어요.",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["stem", "ending"]
     },
     {
@@ -251,7 +251,7 @@
       "aka": [],
       "def": "용언이 모양을 바꾸어 쓰일 때 바뀌지 않는 앞부분이에요. 혼자 쓰이지 못하지만 실제 뜻이 있어서 의존 형태소이면서 실질 형태소예요.",
       "ex": "먹다, 먹고, 먹으니 → 변하지 않는 '먹-'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["ending", "predicate-word", "root"]
     },
     {
@@ -263,7 +263,7 @@
       "aka": [],
       "def": "용언의 어간 뒤에 붙어 모양이 바뀌는 부분으로, 문법적인 뜻을 나타내요. 단어를 셀 때는 앞말과 합쳐 하나로 세요.",
       "ex": "'먹었다'에서 '-었-', '-다'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["stem", "particle"]
     },
     {
@@ -275,7 +275,7 @@
       "aka": [],
       "def": "단어에서 중심이 되는 실질적인 뜻을 가진 부분이에요.",
       "ex": "'풋사과'의 '사과', '지우개'의 '지우-'",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["affix", "stem"],
       "figure": "kor-affix"
     },
@@ -313,7 +313,7 @@
       "aka": [],
       "def": "어근의 뒤에 붙는 접사예요.",
       "ex": "-개(덮개), -꾼(사냥꾼), -쟁이(욕심쟁이)",
-      "units": ["g1-kor-jeong-1-2-u3"],
+      "units": ["g1-kor-jeong-1-2-u3", "g1-kor-jeong-1-1-u3"],
       "see": ["prefix", "affix"],
       "figure": "kor-affix"
     },
@@ -418,6 +418,196 @@
       "aka": ["관용적인 태도"],
       "def": "다른 세대나 집단이 쓰는 말을 '틀린 말'이라고 무시하지 않고, 그 말이 생긴 까닭을 이해하며 너그럽게 받아들이는 태도예요.",
       "units": ["g1-kor-jeong-1-2-u3"]
+    },
+    {
+      "id": "part-of-speech",
+      "term": "품사",
+      "hanja": "品詞",
+      "chars": [["品", "물건 품"], ["詞", "말 사"]],
+      "gloss": "말(詞)을 종류(品)별로 나눈 것이에요.",
+      "aka": [],
+      "def": "단어를 성질이 같은 것끼리 묶어 나눈 갈래예요. 형태·기능·의미를 기준으로 나누고, 우리말은 9품사가 있어요.",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["substantive", "predicate-word", "modifier-word", "relational-word", "independent-word"],
+      "figure": "kor-pos-tree"
+    },
+    {
+      "id": "variable-word",
+      "term": "가변어",
+      "hanja": "可變語",
+      "chars": [["可", "옳을 가"], ["變", "변할 변"], ["語", "말씀 어"]],
+      "gloss": "변할(變) 수 있는(可) 말(語)이에요.",
+      "aka": [],
+      "def": "쓰일 때 끝 모양이 바뀌는(활용하는) 단어예요. 동사와 형용사가 있고, 조사 '이다'도 모양이 바뀌어요.",
+      "ex": "먹다, 먹고, 먹으니",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["invariable-word", "conjugation"]
+    },
+    {
+      "id": "invariable-word",
+      "term": "불변어",
+      "hanja": "不變語",
+      "chars": [["不", "아닐 불"], ["變", "변할 변"], ["語", "말씀 어"]],
+      "gloss": "변하지(變) 않는(不) 말(語)이에요.",
+      "aka": [],
+      "def": "쓰일 때 모양이 바뀌지 않는 단어예요. 동사·형용사를 뺀 나머지 품사가 여기에 속해요.",
+      "ex": "하늘, 새, 빨리, 아",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["variable-word"]
+    },
+    {
+      "id": "conjugation",
+      "term": "활용",
+      "hanja": "活用",
+      "chars": [["活", "살 활"], ["用", "쓸 용"]],
+      "gloss": "말을 살려(活) 여러 모양으로 쓴다(用)는 뜻이에요.",
+      "aka": [],
+      "def": "용언이 쓰일 때 어간은 그대로 두고 어미를 바꿔 모양이 달라지는 것이에요.",
+      "ex": "먹- + -다/-고/-으니/-어서",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["stem", "ending", "variable-word"],
+      "figure": "kor-pos-stem"
+    },
+    {
+      "id": "substantive",
+      "term": "체언",
+      "hanja": "體言",
+      "chars": [["體", "몸 체"], ["言", "말씀 언"]],
+      "gloss": "문장의 몸(體)이 되는 말(言)이에요.",
+      "aka": [],
+      "def": "문장에서 주어나 목적어처럼 몸통 역할을 하는 말이에요. 명사, 대명사, 수사가 있고 뒤에 조사가 붙어요.",
+      "ex": "하늘이, 나는, 셋을",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["noun", "pronoun", "numeral"]
+    },
+    {
+      "id": "modifier-word",
+      "term": "수식언",
+      "hanja": "修飾言",
+      "chars": [["修", "닦을 수"], ["飾", "꾸밀 식"], ["言", "말씀 언"]],
+      "gloss": "다른 말을 다듬고(修) 꾸미는(飾) 말(言)이에요.",
+      "aka": [],
+      "def": "다른 말 앞에서 뜻을 자세하게 꾸며 주는 말이에요. 관형사와 부사가 있어요.",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["determiner", "adverb"]
+    },
+    {
+      "id": "relational-word",
+      "term": "관계언",
+      "hanja": "關係言",
+      "chars": [["關", "관계할 관"], ["係", "맬 계"], ["言", "말씀 언"]],
+      "gloss": "말과 말을 이어 관계(關係)를 맺어 주는 말(言)이에요.",
+      "aka": [],
+      "def": "주로 체언 뒤에 붙어 다른 말과의 관계를 나타내거나 뜻을 더하는 말이에요. 조사가 여기에 속해요.",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["particle"]
+    },
+    {
+      "id": "independent-word",
+      "term": "독립언",
+      "hanja": "獨立言",
+      "chars": [["獨", "홀로 독"], ["立", "설 립"], ["言", "말씀 언"]],
+      "gloss": "홀로(獨) 서(立) 있는 말(言)이에요.",
+      "aka": [],
+      "def": "다른 말과 직접 이어지지 않고 따로 쓰이는 말이에요. 감탄사가 여기에 속해요.",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["interjection"]
+    },
+    {
+      "id": "noun",
+      "term": "명사",
+      "hanja": "名詞",
+      "chars": [["名", "이름 명"], ["詞", "말 사"]],
+      "gloss": "이름(名)을 나타내는 말(詞)이에요.",
+      "aka": [],
+      "def": "사람, 사물, 장소, 생각 같은 것의 이름을 나타내는 말이에요.",
+      "ex": "하늘, 연필, 서울, 민수, 사랑",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["pronoun", "substantive"]
+    },
+    {
+      "id": "pronoun",
+      "term": "대명사",
+      "hanja": "代名詞",
+      "chars": [["代", "대신할 대"], ["名", "이름 명"], ["詞", "말 사"]],
+      "gloss": "이름(名)을 대신하는(代) 말(詞)이에요.",
+      "aka": [],
+      "def": "이름을 직접 말하지 않고 대신 가리키는 말이에요.",
+      "ex": "나, 너, 우리, 이것, 저기",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["noun", "substantive"]
+    },
+    {
+      "id": "numeral",
+      "term": "수사",
+      "hanja": "數詞",
+      "chars": [["數", "셈 수"], ["詞", "말 사"]],
+      "gloss": "수(數)를 나타내는 말(詞)이에요.",
+      "aka": [],
+      "def": "사물의 수량이나 순서를 나타내는 말이에요. 조사가 붙어요. 뒤의 체언을 꾸미면 관형사예요.",
+      "ex": "하나, 둘, 셋 / 첫째, 둘째 (다섯이 ○ 수사, 다섯 개 → 관형사)",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["determiner", "substantive"]
+    },
+    {
+      "id": "verb",
+      "term": "동사",
+      "hanja": "動詞",
+      "chars": [["動", "움직일 동"], ["詞", "말 사"]],
+      "gloss": "움직임(動)을 나타내는 말(詞)이에요.",
+      "aka": [],
+      "def": "사람이나 사물의 움직임을 나타내는 말이에요. '-는다/-ㄴ다'를 붙일 수 있어요.",
+      "ex": "달리다 → 달린다, 먹다 → 먹는다",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["adjective", "predicate-word"]
+    },
+    {
+      "id": "adjective",
+      "term": "형용사",
+      "hanja": "形容詞",
+      "chars": [["形", "모양 형"], ["容", "얼굴 용"], ["詞", "말 사"]],
+      "gloss": "모양(形)과 생김새(容)를 그려 내는 말(詞)이에요.",
+      "aka": [],
+      "def": "사람이나 사물의 성질이나 상태를 나타내는 말이에요. '-는다/-ㄴ다'를 붙일 수 없어요.",
+      "ex": "높다(높는다 ×), 예쁘다, 춥다",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["verb", "predicate-word"]
+    },
+    {
+      "id": "determiner",
+      "term": "관형사",
+      "hanja": "冠形詞",
+      "chars": [["冠", "갓 관"], ["形", "모양 형"], ["詞", "말 사"]],
+      "gloss": "갓(冠)처럼 체언 머리 위에 얹혀 모양(形)을 꾸미는 말(詞)이에요.",
+      "aka": [],
+      "def": "체언 앞에서 체언을 꾸며 주는 말이에요. 조사가 붙지 않고 모양도 바뀌지 않아요.",
+      "ex": "새 옷, 헌 책, 이 사람, 두 개, 모든 학생",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["adverb", "numeral"]
+    },
+    {
+      "id": "adverb",
+      "term": "부사",
+      "hanja": "副詞",
+      "chars": [["副", "버금 부"], ["詞", "말 사"]],
+      "gloss": "중심 말을 돕는 버금(副) 자리의 말(詞)이에요.",
+      "aka": [],
+      "def": "주로 용언 앞에서 뜻을 꾸며 주는 말이에요. 다른 부사나 관형사, 문장 전체를 꾸미기도 해요.",
+      "ex": "빨리 달린다, 아주 높다, 매우 빨리",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["determiner", "modifier-word"]
+    },
+    {
+      "id": "interjection",
+      "term": "감탄사",
+      "hanja": "感歎詞",
+      "chars": [["感", "느낄 감"], ["歎", "탄식할 탄"], ["詞", "말 사"]],
+      "gloss": "느끼고(感) 탄식하는(歎) 소리를 나타내는 말(詞)이에요.",
+      "aka": [],
+      "def": "느낌, 부름, 대답을 나타내는 말이에요. 문장에서 따로 쓰이고 자리도 비교적 자유로워요.",
+      "ex": "아, 어머 / 여보세요, 얘 / 네, 아니요",
+      "units": ["g1-kor-jeong-1-1-u3"],
+      "see": ["independent-word"]
     }
   ]
 }

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 276" role="img" aria-label="태양계 행성의 크기와 거리 비교. 크기(지구=1): 수성 0.4, 금성 0.9, 지구 1, 화성 0.5, 목성 11.2, 토성 9.4, 천왕성 4.0, 해왕성 3.9. 태양에서의 거리(태양~지구=1): 수성~화성 0.4~1.5, 목성 5.2, 토성 9.5, 천왕성 19.2, 해왕성 30.1">
+<text x="220" y="16" text-anchor="middle" class="tb">크기 비교 (지구 반지름 = 1)</text>
+<circle cx="24.0" cy="82" r="1.8" class="f4"/>
+<text x="24.0" y="152" text-anchor="middle" class="tb">수성</text>
+<text x="24.0" y="169" text-anchor="middle" class="mut">0.4</text>
+<circle cx="58.0" cy="82" r="4.0" class="f4"/>
+<text x="58.0" y="152" text-anchor="middle" class="tb">금성</text>
+<text x="58.0" y="169" text-anchor="middle" class="mut">0.9</text>
+<circle cx="92.0" cy="82" r="4.5" class="f1"/>
+<text x="92.0" y="152" text-anchor="middle" class="tb">지구</text>
+<text x="92.0" y="169" text-anchor="middle" class="mut">1</text>
+<circle cx="126.0" cy="82" r="2.2" class="f4"/>
+<text x="126.0" y="152" text-anchor="middle" class="tb">화성</text>
+<text x="126.0" y="169" text-anchor="middle" class="mut">0.5</text>
+<circle cx="190.4" cy="82" r="50.4" class="f4"/>
+<text x="190.4" y="152" text-anchor="middle" class="tb">목성</text>
+<text x="190.4" y="169" text-anchor="middle" class="mut">11.2</text>
+<circle cx="293.1" cy="82" r="42.3" class="f4"/>
+<text x="293.1" y="152" text-anchor="middle" class="tb">토성</text>
+<text x="293.1" y="169" text-anchor="middle" class="mut">9.4</text>
+<circle cx="363.4" cy="82" r="18.0" class="f4"/>
+<text x="363.4" y="152" text-anchor="middle" class="tb">천왕성</text>
+<text x="363.4" y="169" text-anchor="middle" class="mut">4.0</text>
+<circle cx="409.0" cy="82" r="17.6" class="f4"/>
+<text x="409.0" y="152" text-anchor="middle" class="tb">해왕성</text>
+<text x="409.0" y="169" text-anchor="middle" class="mut">3.9</text>
+<line x1="10" y1="184" x2="430" y2="184" class="grid"/>
+<text x="220" y="206" text-anchor="middle" class="tb">태양에서의 거리 (태양~지구 = 1)</text>
+<line x1="54" y1="246" x2="426" y2="246" class="ln thin"/>
+<circle cx="47" cy="246" r="6" class="f2"/><text x="36" y="251" text-anchor="end">태양</text>
+<circle cx="58.9" cy="246" r="2" class="k-ink"/>
+<circle cx="62.5" cy="246" r="2" class="k-ink"/>
+<circle cx="66.2" cy="246" r="2" class="k-ink"/>
+<circle cx="72.2" cy="246" r="2" class="k-ink"/>
+<circle cx="117.2" cy="246" r="2" class="k-ink"/>
+<circle cx="169.5" cy="246" r="2" class="k-ink"/>
+<circle cx="287.5" cy="246" r="2" class="k-ink"/>
+<circle cx="420.0" cy="246" r="2" class="k-ink"/>
+<text x="65.6" y="234" text-anchor="middle" class="tp">수·금·지·화</text>
+<text x="65.6" y="266" text-anchor="middle" class="mut">0.4~1.5</text>
+<text x="117.2" y="234" text-anchor="middle" class="tp">목성</text>
+<text x="117.2" y="266" text-anchor="middle" class="mut">5.2</text>
+<text x="169.5" y="234" text-anchor="middle" class="tp">토성</text>
+<text x="169.5" y="266" text-anchor="middle" class="mut">9.5</text>
+<text x="287.5" y="234" text-anchor="middle" class="tp">천왕성</text>
+<text x="287.5" y="266" text-anchor="middle" class="mut">19.2</text>
+<text x="426.0" y="234" text-anchor="end" class="tp">해왕성</text>
+<text x="426.0" y="266" text-anchor="end" class="mut">30.1</text>
+</svg>

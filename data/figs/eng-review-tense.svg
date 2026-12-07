@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 238" role="img" aria-label="영어 시제 정리표 (play 예): 현재 He plays, 현재진행 be + -ing He is playing, 과거 -ed 또는 불규칙 He played, 미래 will 또는 be going to + 동사원형 He will play / He is going to play. 부정은 don't·doesn't·didn't·won't + 동사원형">
+  <rect x="8" y="8" width="404" height="30" class="f4"/>
+  <rect x="8" y="38" width="404" height="40" class="f0"/>
+  <rect x="8" y="78" width="404" height="40" class="f0"/>
+  <rect x="8" y="118" width="404" height="40" class="f0"/>
+  <rect x="8" y="158" width="404" height="50" class="f0"/>
+  <line x1="92" y1="8" x2="92" y2="208" class="thin"/>
+  <line x1="252" y1="8" x2="252" y2="208" class="thin"/>
+  <text x="50" y="28" text-anchor="middle" class="tb">시제</text>
+  <text x="172" y="28" text-anchor="middle" class="tb">만드는 법</text>
+  <text x="332" y="28" text-anchor="middle" class="tb">예 (play)</text>
+  <text x="50" y="63" text-anchor="middle" class="tb">현재</text>
+  <text x="172" y="63" text-anchor="middle">원형 / 3인칭 단수 -s</text>
+  <text x="332" y="63" text-anchor="middle">He <tspan class="tp">plays</tspan>.</text>
+  <text x="50" y="103" text-anchor="middle" class="tb">현재진행</text>
+  <text x="172" y="103" text-anchor="middle">am/are/is + -ing</text>
+  <text x="332" y="103" text-anchor="middle">He <tspan class="tp">is playing</tspan>.</text>
+  <text x="50" y="143" text-anchor="middle" class="tb">과거</text>
+  <text x="172" y="143" text-anchor="middle">-ed / 불규칙</text>
+  <text x="332" y="143" text-anchor="middle">He <tspan class="tp">played</tspan>.</text>
+  <text x="50" y="188" text-anchor="middle" class="tb">미래</text>
+  <text x="172" y="179" text-anchor="middle">will + 원형</text>
+  <text x="172" y="198" text-anchor="middle">be going to + 원형</text>
+  <text x="332" y="179" text-anchor="middle">He <tspan class="tp">will play</tspan>.</text>
+  <text x="332" y="198" text-anchor="middle">He <tspan class="tp">is going to play</tspan>.</text>
+  <text x="210" y="230" text-anchor="middle" class="tr">부정: don't·doesn't·didn't·won't + 동사원형</text>
+</svg>

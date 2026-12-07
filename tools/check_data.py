@@ -124,6 +124,15 @@ for m in cat["units"]:
             err(f"{where}: 보기가 섞이므로 ①~⑤로 보기를 가리키지 말 것 (보기 내용으로 쓰거나 fixedOrder: true)")
         q_total += 1
 
+# basis: 이 단원이 기초가 되는 (시험 범위) 단원들. 같은 과목·학년이어야 함
+for m in cat["units"]:
+    for b in m.get("basis", []):
+        t = next((x for x in cat["units"] if x["id"] == b), None)
+        if t is None:
+            err(f"{m['id']}: basis에 없는 단원 {b}")
+        elif (t["subject"], t["grade"]) != (m["subject"], m["grade"]):
+            err(f"{m['id']}: basis {b}는 과목·학년이 다름")
+
 for s in cat["schools"]:
     sch = load(s["file"])
     if sch is None:

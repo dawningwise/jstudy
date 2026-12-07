@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 218" role="img" aria-label="사회화 기관: 1차적 사회화 기관(가족, 또래 집단)은 자연스럽게 생기고 말·생활 습관·기본 예절을 가르침. 2차적 사회화 기관(학교, 직장, 대중 매체)은 목적을 갖고 만들어지고 지식·기술·사회 규칙을 가르침. 사회화는 평생 이어짐">
+<rect x="8" y="8" width="176" height="176" rx="12" class="f1"/>
+<rect x="196" y="8" width="176" height="176" rx="12" class="f4"/>
+<text x="96" y="32" text-anchor="middle" class="tb">1차적 사회화 기관</text>
+<text x="284" y="32" text-anchor="middle" class="tb">2차적 사회화 기관</text>
+<rect x="56" y="46" width="80" height="28" rx="14" class="f0"/><text x="96.0" y="64.5" text-anchor="middle">가족</text>
+<rect x="46" y="82" width="100" height="28" rx="14" class="f0"/><text x="96.0" y="100.5" text-anchor="middle">또래 집단</text>
+<rect x="222" y="46" width="56" height="28" rx="14" class="f0"/><text x="250.0" y="64.5" text-anchor="middle">학교</text>
+<rect x="286" y="46" width="62" height="28" rx="14" class="f0"/><text x="317.0" y="64.5" text-anchor="middle">직장</text>
+<rect x="234" y="82" width="100" height="28" rx="14" class="f0"/><text x="284.0" y="100.5" text-anchor="middle">대중 매체</text>
+<text x="96" y="136" text-anchor="middle" class="tp">자연스럽게 생김</text>
+<text x="96" y="156" text-anchor="middle" class="mut">말·생활 습관·</text>
+<text x="96" y="173" text-anchor="middle" class="mut">기본 예절</text>
+<text x="284" y="136" text-anchor="middle" class="tp">목적을 갖고 만듦</text>
+<text x="284" y="156" text-anchor="middle" class="mut">지식·기술·</text>
+<text x="284" y="173" text-anchor="middle" class="mut">사회 규칙</text>
+<text x="190" y="208" text-anchor="middle" class="tb">사회화는 평생 이어져요 → 어른의 재사회화</text>
+</svg>

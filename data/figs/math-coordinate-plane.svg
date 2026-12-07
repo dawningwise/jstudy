@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 252" role="img" aria-label="좌표평면 위의 점 P(3, 2), Q(2, 3), R(−3, −2). P와 Q는 순서쌍의 순서가 달라서 서로 다른 점이다">
+  <line x1="30" y1="42" x2="30" y2="222" class="grid"/>
+  <line x1="60" y1="42" x2="60" y2="222" class="grid"/>
+  <line x1="90" y1="42" x2="90" y2="222" class="grid"/>
+  <line x1="120" y1="42" x2="120" y2="222" class="grid"/>
+  <line x1="180" y1="42" x2="180" y2="222" class="grid"/>
+  <line x1="210" y1="42" x2="210" y2="222" class="grid"/>
+  <line x1="240" y1="42" x2="240" y2="222" class="grid"/>
+  <line x1="270" y1="42" x2="270" y2="222" class="grid"/>
+  <line x1="30" y1="222" x2="270" y2="222" class="grid"/>
+  <line x1="30" y1="192" x2="270" y2="192" class="grid"/>
+  <line x1="30" y1="162" x2="270" y2="162" class="grid"/>
+  <line x1="30" y1="102" x2="270" y2="102" class="grid"/>
+  <line x1="30" y1="72" x2="270" y2="72" class="grid"/>
+  <line x1="30" y1="42" x2="270" y2="42" class="grid"/>
+  <line x1="24" y1="132" x2="286" y2="132" class="ln"/>
+  <polygon points="286,132 277,136.1 277,128" class="k-ink" stroke-linejoin="round"/>
+  <line x1="150" y1="228" x2="150" y2="26" class="ln"/>
+  <polygon points="150,26 154.1,35 145.9,35" class="k-ink" stroke-linejoin="round"/>
+  <text x="290" y="148" text-anchor="end" class="tb">x</text>
+  <text x="142" y="30" text-anchor="end" class="tb">y</text>
+  <text x="144" y="148" text-anchor="end" class="tb">O</text>
+  <text x="30" y="148" text-anchor="middle" class="mut">−4</text>
+  <text x="60" y="148" text-anchor="middle" class="mut">−3</text>
+  <text x="90" y="148" text-anchor="middle" class="mut">−2</text>
+  <text x="120" y="148" text-anchor="middle" class="mut">−1</text>
+  <text x="180" y="148" text-anchor="middle" class="mut">1</text>
+  <text x="210" y="148" text-anchor="middle" class="mut">2</text>
+  <text x="240" y="148" text-anchor="middle" class="mut">3</text>
+  <text x="270" y="148" text-anchor="middle" class="mut">4</text>
+  <text x="144" y="227" text-anchor="end" class="mut">−3</text>
+  <text x="144" y="197" text-anchor="end" class="mut">−2</text>
+  <text x="144" y="167" text-anchor="end" class="mut">−1</text>
+  <text x="144" y="107" text-anchor="end" class="mut">1</text>
+  <text x="144" y="77" text-anchor="end" class="mut">2</text>
+  <text x="144" y="47" text-anchor="end" class="mut">3</text>
+  <line x1="240" y1="72" x2="240" y2="132" class="thin dash"/>
+  <line x1="240" y1="72" x2="150" y2="72" class="thin dash"/>
+  <circle cx="240" cy="72" r="4.5" class="k-red"/>
+  <text x="248" y="66" class="tr">P(3, 2)</text>
+  <circle cx="210" cy="42" r="4.5" class="k-pen"/>
+  <text x="218" y="38" class="tp">Q(2, 3)</text>
+  <circle cx="60" cy="192" r="4" class="k-ink"/>
+  <text x="68" y="186" class="tb">R(−3, −2)</text>
+</svg>

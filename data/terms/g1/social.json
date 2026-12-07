@@ -47,7 +47,7 @@
       "aka": [],
       "def": "문화는 타고나는 것이 아니라 태어난 뒤 배워서 익힌다는 특징이에요.",
       "ex": "외국에서 자란 아이가 한국에 와서 젓가락질을 새로 배워요.",
-      "units": ["g1-soc-culture"],
+      "units": ["g1-soc-culture", "g1-soc-social-life"],
       "see": ["instinct", "sharedness"]
     },
     {
@@ -119,7 +119,7 @@
       "gloss": "많은 사람(大衆)에게 정보를 이어 주는(媒) 수단(體)이에요.",
       "aka": [],
       "def": "신문, 텔레비전, 인터넷처럼 한꺼번에 아주 많은 사람에게 정보를 전달하는 수단이에요.",
-      "units": ["g1-soc-culture"],
+      "units": ["g1-soc-culture", "g1-soc-social-life"],
       "see": ["mass-culture", "media-literacy"]
     },
     {
@@ -190,7 +190,7 @@
       "aka": [],
       "def": "어떤 문화를 그 사회의 자연환경과 역사적·사회적 맥락 속에서 이해하려는 태도예요. 다른 문화를 대하는 바람직한 태도예요.",
       "ex": "사막 사람들이 온몸을 덮는 옷을 입는 것을 뜨거운 햇볕과 모래바람을 막기 위한 것으로 이해해요.",
-      "units": ["g1-soc-culture"],
+      "units": ["g1-soc-culture", "g1-soc-social-life"],
       "see": ["ethnocentrism", "cultural-toadyism", "extreme-relativism"],
       "figure": "soc-culture-attitudes"
     },
@@ -369,7 +369,7 @@
       "aka": [],
       "def": "서로 다른 의견을 가진 사람들이 조금씩 양보해서 함께 받아들일 수 있는 결론을 찾는 것이에요.",
       "ex": "놀이공원과 박물관으로 의견이 갈리자 오전엔 박물관, 오후엔 공원에 가기로 해요.",
-      "units": ["g1-soc-democracy"],
+      "units": ["g1-soc-democracy", "g1-soc-social-life"],
       "see": ["majority-rule", "tolerance"]
     },
     {
@@ -380,7 +380,7 @@
       "gloss": "나와 다른 생각을 너그럽게(寬) 받아들이는(容) 태도예요.",
       "aka": [],
       "def": "나와 다른 생각이나 의견을 가진 사람을 존중하고 받아들이는 태도예요.",
-      "units": ["g1-soc-democracy"],
+      "units": ["g1-soc-democracy", "g1-soc-social-life"],
       "see": ["critical-thinking", "compromise"]
     },
     {
@@ -391,7 +391,7 @@
       "gloss": "옳고 그름을 따져 판단하며(批判) 생각하는(思考) 방식이에요.",
       "aka": [],
       "def": "어떤 주장이나 정보를 무조건 받아들이지 않고 근거가 맞는지 스스로 따져 보는 생각하기 방식이에요.",
-      "units": ["g1-soc-democracy"],
+      "units": ["g1-soc-democracy", "g1-soc-social-life"],
       "see": ["tolerance", "media-literacy"]
     },
     {
@@ -1107,7 +1107,7 @@
       "gloss": "사람(人)이면 누구나 가지는 권리(權)예요.",
       "aka": [],
       "def": "인간이라면 누구나 태어날 때부터 누리는 기본적인 권리예요. 국가가 허락해 주어서 생기는 것이 아니에요.",
-      "units": ["g1-soc-rights"],
+      "units": ["g1-soc-rights", "g1-soc-social-life"],
       "see": ["basic-rights", "innateness", "universality", "inviolability", "permanence"]
     },
     {
@@ -1223,7 +1223,7 @@
       "aka": [],
       "def": "성별, 종교, 사회적 신분 등을 이유로 부당하게 차별받지 않을 권리예요.",
       "ex": "'모든 국민은 법 앞에 평등하다'는 것이 대표적이에요.",
-      "units": ["g1-soc-rights"],
+      "units": ["g1-soc-rights", "g1-soc-social-life"],
       "see": ["liberty-rights", "political-rights"],
       "figure": "soc-basic-rights"
     },
@@ -1316,7 +1316,7 @@
       "gloss": "인권(人權) 문제를 맡은(委) 사람(員)들이 모인(會) 국가(國家) 기관이에요.",
       "aka": [],
       "def": "인권 침해나 차별 행위를 조사하고, 이를 바로잡도록 권고하는 국가 기관이에요.",
-      "units": ["g1-soc-rights"],
+      "units": ["g1-soc-rights", "g1-soc-social-life"],
       "see": ["acrc", "constitutional-court"]
     },
     {
@@ -1407,6 +1407,216 @@
       "def": "일을 시작하기 전에 임금, 근로 시간, 하는 일 같은 근로 조건을 적어 근로자와 사용자가 함께 확인하는 문서예요. 청소년도 꼭 써야 해요.",
       "units": ["g1-soc-rights"],
       "see": ["minimum-wage", "labor-standards-act"]
+    },
+    {
+      "id": "socialization",
+      "term": "사회화",
+      "hanja": "社會化",
+      "chars": [["社", "모일 사"], ["會", "모일 회"], ["化", "될 화"]],
+      "gloss": "사회(社會)의 한 사람이 되어 가는(化) 과정이에요.",
+      "aka": [],
+      "def": "사회 구성원으로 살아가는 데 필요한 언어, 지식, 규범, 가치, 행동 방식을 배워 가는 과정이에요. 태어나서 죽을 때까지 평생 이어져요.",
+      "ex": "아이가 가족에게서 인사하는 법과 차례 지키는 법을 배우는 것도 사회화예요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["socialization-agent", "resocialization", "learnedness"]
+    },
+    {
+      "id": "socialization-agent",
+      "term": "사회화 기관",
+      "hanja": "社會化 機關",
+      "chars": [["社", "모일 사"], ["會", "모일 회"], ["化", "될 화"], ["機", "틀 기"], ["關", "관계할 관"]],
+      "aka": [],
+      "def": "사회화가 일어나도록 돕는 사람, 집단, 기관이에요. 만들어진 방식에 따라 1차적, 2차적 사회화 기관으로 나눠요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["primary-agent", "secondary-agent"],
+      "figure": "soc-social-agents"
+    },
+    {
+      "id": "primary-agent",
+      "term": "1차적 사회화 기관",
+      "hanja": "1次的 社會化 機關",
+      "chars": [["次", "버금 차"], ["的", "과녁 적"], ["社", "모일 사"], ["會", "모일 회"], ["化", "될 화"], ["機", "틀 기"], ["關", "관계할 관"]],
+      "gloss": "가장 먼저(1次) 만나는 바탕이 되는 사회화 기관이라는 뜻이에요.",
+      "aka": [],
+      "def": "자연스럽게 만들어져 말, 기본 생활 습관, 기초 예절 등을 가르치는 사회화 기관이에요. 가족과 또래 집단이 있어요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["secondary-agent", "peer-group"],
+      "figure": "soc-social-agents"
+    },
+    {
+      "id": "secondary-agent",
+      "term": "2차적 사회화 기관",
+      "hanja": "2次的 社會化 機關",
+      "chars": [["次", "버금 차"], ["的", "과녁 적"], ["社", "모일 사"], ["會", "모일 회"], ["化", "될 화"], ["機", "틀 기"], ["關", "관계할 관"]],
+      "aka": [],
+      "def": "특정한 목적을 위해 만들어져 지식과 기술, 사회 규칙 등을 가르치는 사회화 기관이에요. 학교, 직장, 대중 매체가 있어요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["primary-agent", "mass-media"],
+      "figure": "soc-social-agents"
+    },
+    {
+      "id": "peer-group",
+      "term": "또래 집단",
+      "hanja": "또래 集團",
+      "chars": [["集", "모을 집"], ["團", "둥글 단"]],
+      "aka": [],
+      "def": "나이나 관심이 비슷한 친구들끼리 자연스럽게 이룬 모임이에요. 1차적 사회화 기관이고, 청소년기에 특히 큰 영향을 줘요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["primary-agent"]
+    },
+    {
+      "id": "resocialization",
+      "term": "재사회화",
+      "hanja": "再社會化",
+      "chars": [["再", "두 재"], ["社", "모일 사"], ["會", "모일 회"], ["化", "될 화"]],
+      "gloss": "사회화(社會化)를 다시(再) 한다는 뜻이에요.",
+      "aka": [],
+      "def": "사회 변화나 새로운 환경에 적응하기 위해 새로운 지식, 기술, 규범을 다시 배우는 과정이에요. 어른이 되어서도 일어나요.",
+      "ex": "어르신이 스마트폰 사용법을 배우거나, 이주한 사람이 새 나라의 말을 배워요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["socialization"]
+    },
+    {
+      "id": "self-identity",
+      "term": "자아 정체성",
+      "hanja": "自我 正體性",
+      "chars": [["自", "스스로 자"], ["我", "나 아"], ["正", "바를 정"], ["體", "몸 체"], ["性", "성품 성"]],
+      "gloss": "나 자신(自我)의 참모습(正體)을 아는 성질(性)이에요.",
+      "aka": [],
+      "def": "자신의 고유한 특성을 알고, '나는 어떤 사람인가'에 대해 시간이 지나도 이어지는 일관된 생각을 가지는 것이에요. 청소년기에 특히 중요해요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["socialization"]
+    },
+    {
+      "id": "social-status",
+      "term": "사회적 지위",
+      "hanja": "社會的 地位",
+      "chars": [["社", "모일 사"], ["會", "모일 회"], ["的", "과녁 적"], ["地", "땅 지"], ["位", "자리 위"]],
+      "gloss": "사회(社會) 안에서 서 있는 자리(地位)예요.",
+      "aka": ["지위"],
+      "def": "한 사람이 집단이나 사회 안에서 차지하는 위치예요. 한 사람이 여러 지위를 동시에 가져요.",
+      "ex": "민서는 딸이자 동생이고, 반장이자 축구부 주장이에요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["ascribed-status", "achieved-status", "role"],
+      "figure": "soc-social-status"
+    },
+    {
+      "id": "ascribed-status",
+      "term": "귀속 지위",
+      "hanja": "歸屬 地位",
+      "chars": [["歸", "돌아갈 귀"], ["屬", "붙일 속"], ["地", "땅 지"], ["位", "자리 위"]],
+      "gloss": "태어날 때 저절로 돌아와(歸) 붙는(屬) 지위예요.",
+      "aka": [],
+      "def": "태어나면서 저절로 갖게 되는 지위예요. 딸, 아들, 손녀, 동생 등이 있어요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["achieved-status", "social-status"]
+    },
+    {
+      "id": "achieved-status",
+      "term": "성취 지위",
+      "hanja": "成就 地位",
+      "chars": [["成", "이룰 성"], ["就", "나아갈 취"], ["地", "땅 지"], ["位", "자리 위"]],
+      "gloss": "노력해서 이루어(成就) 낸 지위예요.",
+      "aka": [],
+      "def": "자신의 노력이나 선택으로 얻는 지위예요. 반장, 교사, 의사, 아버지·어머니 등이 있어요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["ascribed-status", "social-status"]
+    },
+    {
+      "id": "role",
+      "term": "역할",
+      "hanja": "役割",
+      "chars": [["役", "부릴 역"], ["割", "벨 할"]],
+      "gloss": "나누어(割) 맡은 일(役)이라는 뜻이에요.",
+      "aka": [],
+      "def": "어떤 지위에 있는 사람에게 사람들이 기대하는 행동 방식이에요.",
+      "ex": "반장에게는 학급 회의를 이끄는 역할이 기대돼요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["social-status", "role-behavior", "role-conflict"]
+    },
+    {
+      "id": "role-behavior",
+      "term": "역할 행동",
+      "hanja": "役割 行動",
+      "chars": [["役", "부릴 역"], ["割", "벨 할"], ["行", "다닐 행"], ["動", "움직일 동"]],
+      "aka": [],
+      "def": "자신의 역할을 실제로 해내는 모습이에요. 같은 지위라도 사람마다 달라서, 보상이나 제재를 받기도 해요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["role"]
+    },
+    {
+      "id": "role-conflict",
+      "term": "역할 갈등",
+      "hanja": "役割 葛藤",
+      "chars": [["役", "부릴 역"], ["割", "벨 할"], ["葛", "칡 갈"], ["藤", "등나무 등"]],
+      "gloss": "칡(葛)과 등나무(藤) 덩굴이 얽히듯 역할끼리 부딪히는 것이에요.",
+      "aka": [],
+      "def": "한 사람이 가진 여러 지위의 역할이 동시에 요구되어 서로 부딪히는 상황이에요.",
+      "ex": "반장 회의와 축구부 경기 연습이 같은 시간에 잡혀 고민해요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["role", "social-status"],
+      "figure": "soc-social-status"
+    },
+    {
+      "id": "stereotype",
+      "term": "고정 관념",
+      "hanja": "固定 觀念",
+      "chars": [["固", "굳을 고"], ["定", "정할 정"], ["觀", "볼 관"], ["念", "생각 념"]],
+      "gloss": "굳게(固) 정해져(定) 바뀌지 않는 생각(觀念)이에요.",
+      "aka": [],
+      "def": "어떤 집단이나 대상을 지나치게 단순하게 보고 굳어 버린 생각이에요.",
+      "ex": "'남자는 울면 안 돼', '여자는 운동을 못해' 같은 생각이에요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["prejudice", "discrimination"],
+      "figure": "soc-social-bias"
+    },
+    {
+      "id": "prejudice",
+      "term": "편견",
+      "hanja": "偏見",
+      "chars": [["偏", "치우칠 편"], ["見", "볼 견"]],
+      "gloss": "한쪽으로 치우쳐(偏) 보는(見) 것이에요.",
+      "aka": [],
+      "def": "충분한 근거 없이 어떤 집단이나 사람에 대해 한쪽으로 치우친 생각이나 부정적인 태도를 가지는 것이에요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["stereotype", "discrimination"],
+      "figure": "soc-social-bias"
+    },
+    {
+      "id": "discrimination",
+      "term": "차별",
+      "hanja": "差別",
+      "chars": [["差", "다를 차"], ["別", "다를 별"]],
+      "gloss": "다르게(差別) 나누어 대한다는 뜻이에요.",
+      "aka": [],
+      "def": "성별, 나이, 장애, 출신 지역 등을 이유로 정당한 이유 없이 불리하게 대우하는 것이에요. 평등권을 침해해요.",
+      "ex": "장애가 있다는 이유만으로 가게에 들어오지 못하게 하는 것",
+      "units": ["g1-soc-social-life", "g1-soc-rights"],
+      "see": ["prejudice", "equality-rights", "nhrck"],
+      "figure": "soc-social-bias"
+    },
+    {
+      "id": "social-minority",
+      "term": "사회적 소수자",
+      "hanja": "社會的 少數者",
+      "chars": [["社", "모일 사"], ["會", "모일 회"], ["的", "과녁 적"], ["少", "적을 소"], ["數", "셈 수"], ["者", "놈 자"]],
+      "aka": [],
+      "def": "신체적·문화적 특징 때문에 차별을 받고, 스스로도 차별받는 집단에 속한다고 느끼는 사람들이에요. 수가 적은지보다 차별을 받는지가 기준이에요.",
+      "ex": "장애인, 이주민, 북한 이탈 주민",
+      "units": ["g1-soc-social-life"],
+      "see": ["discrimination"]
+    },
+    {
+      "id": "perspective-taking",
+      "term": "역지사지",
+      "hanja": "易地思之",
+      "chars": [["易", "바꿀 역"], ["地", "땅 지"], ["思", "생각 사"], ["之", "갈 지"]],
+      "gloss": "처지(地)를 바꾸어(易) 생각해(思) 본다는 뜻이에요. 之는 말을 잇는 글자예요.",
+      "aka": [],
+      "def": "상대방과 처지를 바꾸어 생각해 보는 것이에요.",
+      "ex": "차별받는 친구의 입장이 되어 내 말을 돌아봐요.",
+      "units": ["g1-soc-social-life"],
+      "see": ["tolerance"]
     }
   ]
 }

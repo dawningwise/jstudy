@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 228" role="img" aria-label="태양광 발전 시스템: (가) 햇빛, 태양 전지판 → (나) 빛을 전기로 바꿈 → (다) 전기. (라)는 발전량을 보고 판의 방향을 조절하며 앞 단계로 돌아가는 화살표">
+  <text x="200" y="18" text-anchor="middle" class="mut">태양광 발전 시스템</text>
+  <rect x="8" y="32" width="112" height="100" rx="8" class="f0"/>
+  <text x="64" y="56" text-anchor="middle" class="tl">(가)</text>
+  <line x1="20" y1="66" x2="108" y2="66" class="grid"/>
+  <text x="64" y="86" text-anchor="middle">햇빛</text>
+  <text x="64" y="104" text-anchor="middle">태양 전지판</text>
+  <rect x="144" y="32" width="112" height="100" rx="8" class="f1"/>
+  <text x="200" y="56" text-anchor="middle" class="tl">(나)</text>
+  <line x1="156" y1="66" x2="244" y2="66" class="grid"/>
+  <text x="200" y="86" text-anchor="middle">빛을</text>
+  <text x="200" y="104" text-anchor="middle">전기로 바꿈</text>
+  <rect x="280" y="32" width="112" height="100" rx="8" class="f2"/>
+  <text x="336" y="56" text-anchor="middle" class="tl">(다)</text>
+  <line x1="292" y1="66" x2="380" y2="66" class="grid"/>
+  <text x="336" y="86" text-anchor="middle">전기</text>
+  <line x1="120" y1="82" x2="136.0" y2="82.0"/><polygon points="144,82 136.0,85.8 136.0,78.2" class="k-ink"/>
+  <line x1="256" y1="82" x2="272.0" y2="82.0"/><polygon points="280,82 272.0,85.8 272.0,78.2" class="k-ink"/>
+  <path d="M336 132 V168 H64 V142" class="s-pen"/>
+  <polygon points="64,133 59.8,142 68.2,142" class="k-pen"/>
+  <text x="200" y="190" text-anchor="middle" class="tp">(라)</text>
+  <text x="200" y="210" text-anchor="middle" class="mut">발전량을 보고 판의 방향을 조절</text>
+</svg>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 200" role="img" aria-label="고정 관념(지나치게 단순하게 굳은 생각)과 편견(근거 없이 치우친 생각·태도)이 행동으로 드러나 불리하게 대우하면 차별이 되고, 차별은 평등권을 침해하는 인권 문제임">
+<rect x="10" y="34" width="120" height="104" rx="10" class="f0"/>
+<text x="70" y="22" text-anchor="middle" class="mut">생각</text>
+<text x="70" y="62" text-anchor="middle" class="tb">고정 관념</text>
+<line x1="26" y1="74" x2="114" y2="74" class="grid"/>
+<text x="70" y="100" text-anchor="middle">"남자는</text>
+<text x="70" y="119" text-anchor="middle">울면 안 돼"</text>
+<rect x="150" y="34" width="120" height="104" rx="10" class="f0"/>
+<text x="210" y="22" text-anchor="middle" class="mut">생각·태도</text>
+<text x="210" y="62" text-anchor="middle" class="tb">편견</text>
+<line x1="166" y1="74" x2="254" y2="74" class="grid"/>
+<text x="210" y="100" text-anchor="middle">"저 사람은</text>
+<text x="210" y="119" text-anchor="middle">못 믿겠어"</text>
+<rect x="290" y="34" width="120" height="104" rx="10" class="f3"/>
+<text x="350" y="22" text-anchor="middle" class="mut">행동</text>
+<text x="350" y="62" text-anchor="middle" class="tr">차별</text>
+<line x1="306" y1="74" x2="394" y2="74" class="grid"/>
+<text x="350" y="100" text-anchor="middle">불리하게</text>
+<text x="350" y="119" text-anchor="middle">대우하기</text>
+<line x1="133" y1="86" x2="142" y2="86" class="ln"/><polygon points="148,86 140,81 140,91" class="k-ink"/>
+<line x1="273" y1="86" x2="282" y2="86" class="ln"/><polygon points="288,86 280,81 280,91" class="k-ink"/>
+<text x="210" y="166" text-anchor="middle" class="mut">근거 없는 생각이 행동으로 드러나면 차별</text>
+<text x="210" y="190" text-anchor="middle" class="tp">차별 → 평등권 침해 → 인권 문제</text>
+</svg>

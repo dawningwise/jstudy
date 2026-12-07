@@ -23,7 +23,7 @@
       "aka": [],
       "def": "물체에 힘이 작용하는 점이에요. 힘을 화살표로 그릴 때 화살표가 시작하는 점이에요.",
       "ex": "문을 밀 때 손이 닿은 곳이 힘의 작용점이에요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["three-elements-of-force", "line-of-action"],
       "figure": "force-arrow"
     },
@@ -36,7 +36,7 @@
       "aka": [],
       "def": "물체가 얼마나 빠르게(속력), 어느 쪽으로(운동 방향) 움직이는지를 함께 이르는 말이에요. 둘 중 하나라도 바뀌면 운동 상태가 변한 거예요.",
       "ex": "굴러가던 공이 점점 느려지거나 방향을 틀면 운동 상태가 변한 거예요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["speed", "net-force"],
       "figure": "sci-force-motion"
     },
@@ -48,7 +48,7 @@
       "aka": [],
       "def": "물체가 얼마나 빠르게 움직이는지를 나타내는 양이에요. 일정한 시간 동안 이동한 거리로 나타내요.",
       "ex": "1초에 10 m를 달리는 물체의 속력은 10 m/s예요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["state-of-motion"]
     },
     {
@@ -57,7 +57,7 @@
       "aka": [],
       "def": "힘의 크기를 나타내는 단위로, 기호는 N이에요. 무게도 힘이라서 단위로 N을 써요.",
       "ex": "지구에서 질량 1 kg인 물체의 무게는 약 9.8 N이에요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["weight", "mass"]
     },
     {
@@ -79,7 +79,7 @@
       "aka": ["평형"],
       "def": "물체에 여러 힘이 작용해도 알짜힘이 0인 상태예요. 두 힘이 평형을 이루려면 크기가 같고, 방향이 반대이고, 같은 작용선 위에 있어야 해요.",
       "ex": "줄다리기에서 양쪽이 비길 때 밧줄은 힘의 평형 상태예요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["net-force", "line-of-action"],
       "figure": "sci-net-force"
     },
@@ -103,7 +103,7 @@
       "aka": [],
       "def": "지구가 물체를 끌어당기는 힘이에요. 항상 지구 중심 방향(연직 아래)으로 작용해요.",
       "ex": "손에서 놓은 사과가 아래로 떨어지는 것은 중력 때문이에요. 달의 중력은 지구의 약 ⅙이에요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["weight", "vertical"],
       "figure": "sci-gravity-earth"
     },
@@ -125,7 +125,7 @@
       "aka": [],
       "def": "물체에 작용하는 중력의 크기예요. 단위는 N이고 용수철저울로 재요. 중력이 다른 곳에 가면 무게도 달라져요.",
       "ex": "지구에서 60 N인 물체는 달에서 약 10 N이에요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["mass", "gravity", "spring-scale"]
     },
     {
@@ -137,7 +137,7 @@
       "aka": [],
       "def": "물체가 가진 고유한 양이에요. 단위는 kg, g이고 양팔저울이나 윗접시저울로 재요. 장소가 바뀌어도 변하지 않아요.",
       "ex": "지구에서 질량이 6 kg인 물체는 달에 가도 질량이 6 kg이에요.",
-      "units": ["g1-sci-force", "g1-sci-solar-system"],
+      "units": ["g1-sci-force", "g1-sci-solar-system", "g1-sci-basics-force"],
       "see": ["weight", "balance", "top-pan-balance"]
     },
     {
@@ -148,7 +148,7 @@
       "gloss": "용수철은 용(龍)의 수염(鬚)처럼 꼬불꼬불한 쇠(鐵)라는 뜻이에요.",
       "aka": [],
       "def": "물체를 매달 때 용수철이 늘어나는 길이로 무게(힘의 크기)를 재는 저울이에요. 단위는 N이에요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["weight", "balance"]
     },
     {
@@ -159,7 +159,7 @@
       "gloss": "두(兩) 팔에 접시를 단 저울이에요.",
       "aka": [],
       "def": "양쪽 접시에 물체와 분동을 올려 수평이 되게 해서 질량을 비교해 재는 저울이에요. 중력이 달라져도 양쪽이 똑같이 영향을 받아 결과가 같아요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["mass", "top-pan-balance", "spring-scale"]
     },
     {
@@ -167,7 +167,7 @@
       "term": "윗접시저울",
       "aka": [],
       "def": "두 접시가 받침대 위쪽에 놓인 저울로, 한쪽에 물체를, 다른 쪽에 분동을 올려 수평이 되게 해서 질량을 재요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["mass", "balance"]
     },
     {
@@ -179,7 +179,7 @@
       "aka": [],
       "def": "모양이 변한 물체가 원래 모양으로 돌아가려는 힘이에요. 물체를 변형시킨 힘과 반대 방향으로 작용하고, 많이 변형될수록 커요.",
       "ex": "트램펄린, 활, 볼펜 속 용수철은 탄성력을 이용해요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["friction", "buoyancy"],
       "figure": "sci-spring-elastic"
     },
@@ -192,7 +192,7 @@
       "aka": [],
       "def": "두 물체의 접촉면에서 물체의 운동을 방해하는 힘이에요. 운동하는(또는 하려는) 방향과 반대로 작용해요.",
       "ex": "눈길 타이어 체인은 마찰력을 크게, 볼 베어링은 마찰력을 작게 해요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["contact-surface", "elastic-force"],
       "figure": "sci-friction-box"
     },
@@ -204,7 +204,7 @@
       "gloss": "두 물체가 이어져(接) 닿아(觸) 있는 면(面)이에요.",
       "aka": [],
       "def": "두 물체가 서로 맞닿아 있는 면이에요. 접촉면이 거칠수록 마찰력이 커지지만, 접촉면의 넓이와는 관계가 없어요.",
-      "units": ["g1-sci-force"],
+      "units": ["g1-sci-force", "g1-sci-basics-force"],
       "see": ["friction"],
       "figure": "sci-friction-box"
     },
@@ -242,7 +242,7 @@
       "gloss": "하늘(天)에 있는 물체(體)예요.",
       "aka": [],
       "def": "우주에 있는 모든 물체를 통틀어 이르는 말이에요. 별, 행성, 위성, 혜성 등이 모두 천체예요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["planet", "satellite"]
     },
     {
@@ -254,7 +254,7 @@
       "aka": [],
       "def": "태양 주위를 도는 비교적 큰 천체로, 태양계에는 8개가 있어요. 스스로 빛을 내지 못하고 햇빛을 반사해요.",
       "ex": "태양에서 가까운 순서로 수성, 금성, 지구, 화성, 목성, 토성, 천왕성, 해왕성이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["terrestrial-planet", "jovian-planet", "dwarf-planet", "satellite"],
       "figure": "sci-planet-order"
     },
@@ -267,7 +267,7 @@
       "aka": [],
       "def": "행성 주위를 도는 천체예요.",
       "ex": "지구의 위성은 달이에요. 목성처럼 큰 행성은 위성이 많아요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["planet", "artificial-satellite"]
     },
     {
@@ -289,7 +289,7 @@
       "gloss": "키가 작은(矮小) 행성(行星)이에요.",
       "aka": [],
       "def": "태양 주위를 돌지만 행성보다 작아서 행성으로 분류되지 않는 천체예요. 명왕성이 대표적이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["planet", "asteroid"]
     },
     {
@@ -300,7 +300,7 @@
       "gloss": "작은(小) 행성(行星)이에요.",
       "aka": [],
       "def": "태양 주위를 도는 작은 천체로, 주로 화성 궤도와 목성 궤도 사이에 많이 모여 있어요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["dwarf-planet", "comet"],
       "figure": "sci-planet-order"
     },
@@ -312,7 +312,7 @@
       "gloss": "빗자루처럼 긴 꼬리를 끄는 별(星)이에요. 혜(彗)는 원래 빗자루를 뜻해요.",
       "aka": [],
       "def": "얼음과 먼지로 이루어진 천체예요. 태양에 가까워지면 얼음이 녹아 증발하며 태양 반대쪽으로 꼬리가 생겨요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["asteroid"],
       "figure": "sci-comet-tail"
     },
@@ -324,7 +324,7 @@
       "gloss": "지구(地球)를 닮은 모형(型)의 행성(行星)이에요.",
       "aka": [],
       "def": "수성, 금성, 지구, 화성처럼 크기와 질량이 작고 평균 밀도가 크며, 단단한 암석 표면을 가진 행성이에요. 고리가 없고 위성이 없거나 적어요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["jovian-planet", "density"],
       "figure": "sci-planet-groups"
     },
@@ -336,7 +336,7 @@
       "gloss": "목성(木星)을 닮은 모형(型)의 행성(行星)이에요.",
       "aka": [],
       "def": "목성, 토성, 천왕성, 해왕성처럼 크기와 질량이 크고 평균 밀도가 작으며, 주로 기체로 이루어진 행성이에요. 고리가 있고 위성이 많아요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["terrestrial-planet", "density"],
       "figure": "sci-planet-groups"
     },
@@ -349,7 +349,7 @@
       "aka": [],
       "def": "같은 부피 안에 질량이 얼마나 많이 들어 있는지를 나타내는 값으로, (질량) ÷ (부피)예요. 행성 전체로 따진 밀도를 평균 밀도라고 해요.",
       "ex": "토성은 평균 밀도가 태양계 행성 중 가장 작아요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["terrestrial-planet", "jovian-planet"]
     },
     {
@@ -382,7 +382,7 @@
       "aka": [],
       "def": "광구에서 주위보다 온도가 낮아 검게 보이는 부분이에요. 흑점이 일정한 방향으로 움직이는 것을 보고 태양이 자전한다는 것을 알 수 있어요.",
       "ex": "흑점 수가 많을 때가 태양 활동이 활발한 시기예요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["photosphere", "flare", "rotation"],
       "figure": "sci-sunspot-move"
     },
@@ -473,7 +473,7 @@
       "aka": [],
       "def": "천체가 스스로 축을 중심으로 빙글빙글 도는 운동이에요. 지구는 서쪽에서 동쪽으로 하루에 한 바퀴 자전해요.",
       "ex": "낮과 밤이 번갈아 생기는 것은 지구의 자전 때문이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["revolution", "rotation-axis", "diurnal-motion"],
       "figure": "sci-diurnal-motion"
     },
@@ -486,7 +486,7 @@
       "aka": [],
       "def": "천체가 자전할 때 중심이 되는 가상의 축이에요. 지구의 자전축은 북극과 남극을 잇는 선이에요.",
       "ex": "천왕성은 자전축이 거의 누운 채로 자전해요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["rotation"]
     },
     {
@@ -496,7 +496,7 @@
       "chars": [["公", "공평할 공"], ["轉", "구를 전"]],
       "aka": [],
       "def": "한 천체가 다른 천체의 둘레를 정해진 길(궤도)을 따라 도는 운동이에요. 지구는 태양 둘레를 1년에 한 바퀴, 달은 지구 둘레를 약 한 달에 한 바퀴 공전해요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["rotation", "annual-motion"],
       "figure": "sci-orbit-zodiac"
     },
@@ -509,7 +509,7 @@
       "aka": [],
       "def": "지구가 자전하기 때문에 태양, 달, 별이 하루 동안 동쪽에서 서쪽으로 도는 것처럼 보이는 겉보기 운동이에요.",
       "ex": "북쪽 하늘의 별은 북극성을 중심으로 1시간에 15°씩 시계 반대 방향으로 돌아요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["rotation", "annual-motion"],
       "figure": "sci-diurnal-motion"
     },
@@ -521,7 +521,7 @@
       "gloss": "한 해(年) 동안 한 바퀴(周) 도는 것처럼 보이는 운동(運動)이에요.",
       "aka": [],
       "def": "지구가 공전하기 때문에 태양이 별자리 사이를 서쪽에서 동쪽으로 하루에 약 1°씩 옮겨 가, 1년 뒤 제자리로 돌아오는 것처럼 보이는 겉보기 운동이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["revolution", "ecliptic", "diurnal-motion"],
       "figure": "sci-orbit-zodiac"
     },
@@ -532,7 +532,7 @@
       "chars": [["黃", "누를 황"], ["道", "길 도"]],
       "aka": [],
       "def": "태양이 연주 운동을 하며 별자리 사이를 지나가는 것처럼 보이는 길이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["zodiac", "annual-motion"],
       "figure": "sci-orbit-zodiac"
     },
@@ -557,7 +557,7 @@
       "aka": [],
       "def": "지구에서 볼 때 달의 밝게 보이는 부분의 모양이에요. 달이 공전하면서 태양, 지구, 달의 위치가 바뀌어 위상이 변해요.",
       "ex": "삭 → 초승달 → 상현달 → 망(보름달) → 하현달 → 그믐달 순서로 바뀌어요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["first-quarter", "last-quarter", "solar-eclipse"],
       "figure": "sci-moon-phases"
     },
@@ -569,7 +569,7 @@
       "gloss": "활시위(弦)를 건 활처럼 생긴 반달 중, 음력 한 달의 앞쪽(上)에 뜨는 달이에요.",
       "aka": [],
       "def": "음력 7~8일 무렵에 보이는, 오른쪽 반원이 밝은 달이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["last-quarter", "lunar-phase"],
       "figure": "sci-moon-phases"
     },
@@ -581,7 +581,7 @@
       "gloss": "활시위(弦)를 건 활처럼 생긴 반달 중, 음력 한 달의 뒤쪽(下)에 뜨는 달이에요.",
       "aka": [],
       "def": "음력 22~23일 무렵에 보이는, 왼쪽 반원이 밝은 달이에요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["first-quarter", "lunar-phase"],
       "figure": "sci-moon-phases"
     },
@@ -593,7 +593,7 @@
       "gloss": "해(日)가 먹힌(食) 것처럼 가려지는 현상이에요.",
       "aka": [],
       "def": "태양 - 달 - 지구가 일직선으로 늘어서서 달이 태양을 가리는 현상이에요. 달의 위상이 삭일 때 일어날 수 있고, 달 그림자가 닿는 좁은 지역에서만 보여요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["lunar-eclipse", "total-solar-eclipse"],
       "figure": "sci-eclipse"
     },
@@ -618,9 +618,151 @@
       "aka": [],
       "def": "태양 - 지구 - 달이 일직선으로 늘어서서 지구 그림자가 달을 가리는 현상이에요. 망(보름달)일 때 일어날 수 있고, 밤인 모든 지역에서 보여요.",
       "ex": "달 전체가 지구 그림자에 가려지는 개기 월식 때는 달이 붉게 보여요.",
-      "units": ["g1-sci-solar-system"],
+      "units": ["g1-sci-solar-system", "g1-sci-basics-earth-moon"],
       "see": ["solar-eclipse"],
       "figure": "sci-eclipse"
+    },
+    {
+      "id": "horizontal-balance",
+      "term": "수평 잡기",
+      "hanja": "水平 잡기",
+      "chars": [["水", "물 수"], ["平", "평평할 평"]],
+      "gloss": "고인 물(水)의 겉면처럼 평평하게(平) 맞춘다는 뜻이에요.",
+      "aka": ["수평"],
+      "def": "받침점 위에 놓인 막대나 판자가 어느 쪽으로도 기울지 않게 맞추는 것이에요. 양쪽의 (무게 × 받침점까지 거리)가 같으면 수평이 돼요.",
+      "ex": "시소에서 무거운 사람이 받침점 가까이 앉으면 가벼운 사람과 수평을 이룰 수 있어요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["fulcrum", "balance"],
+      "figure": "sci-basics-seesaw"
+    },
+    {
+      "id": "fulcrum",
+      "term": "받침점",
+      "hanja": "받침點",
+      "chars": [["點", "점 점"]],
+      "aka": [],
+      "def": "막대나 판자를 아래에서 받쳐 주는 점이에요. 수평 잡기를 할 때 기울어짐의 중심이 돼요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["horizontal-balance"]
+    },
+    {
+      "id": "motion",
+      "term": "물체의 운동",
+      "hanja": "物體의 運動",
+      "chars": [["物", "물건 물"], ["體", "몸 체"], ["運", "옮길 운"], ["動", "움직일 동"]],
+      "gloss": "물건(物體)이 자리를 옮겨(運) 움직이는(動) 것이에요.",
+      "aka": [],
+      "def": "시간이 지남에 따라 물체의 위치가 변하는 것이에요. 걸린 시간과 이동 거리로 나타내요.",
+      "ex": "자전거가 10초 동안 50 m를 이동했다.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["speed", "state-of-motion"]
+    },
+    {
+      "id": "km-per-hour",
+      "term": "시속",
+      "hanja": "時速",
+      "chars": [["時", "때 시"], ["速", "빠를 속"]],
+      "gloss": "한 시간(時) 동안의 빠르기(速)예요.",
+      "aka": [],
+      "def": "1시간 동안 이동한 거리로 나타낸 속력이에요. 단위는 km/h를 써요.",
+      "ex": "2시간 동안 160 km를 가면 시속 80 km, 곧 80 km/h예요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["m-per-second", "speed"]
+    },
+    {
+      "id": "m-per-second",
+      "term": "초속",
+      "hanja": "秒速",
+      "chars": [["秒", "분초 초"], ["速", "빠를 속"]],
+      "gloss": "1초(秒) 동안의 빠르기(速)예요.",
+      "aka": [],
+      "def": "1초 동안 이동한 거리로 나타낸 속력이에요. 단위는 m/s를 써요.",
+      "ex": "100 m를 20초에 달리면 초속 5 m, 곧 5 m/s예요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["km-per-hour", "speed"]
+    },
+    {
+      "id": "magnet",
+      "term": "자석",
+      "hanja": "磁石",
+      "chars": [["磁", "자석 자"], ["石", "돌 석"]],
+      "gloss": "쇠를 끌어당기는 성질(磁)을 가진 돌(石)이라는 뜻이에요.",
+      "aka": [],
+      "def": "철로 된 물체를 끌어당기는 물체예요. N극과 S극이 있어서 같은 극끼리는 밀어내고 다른 극끼리는 끌어당겨요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["magnetic-force"]
+    },
+    {
+      "id": "magnetic-force",
+      "term": "자기력",
+      "hanja": "磁氣力",
+      "chars": [["磁", "자석 자"], ["氣", "기운 기"], ["力", "힘 력"]],
+      "gloss": "자석(磁)의 기운(氣)이 내는 힘(力)이에요.",
+      "aka": [],
+      "def": "자석과 자석, 또는 자석과 철 사이에 작용하는 힘이에요. 중력처럼 물체끼리 떨어져 있어도 작용해요.",
+      "ex": "얇은 종이를 사이에 두어도 자석이 클립을 끌어당겨요.",
+      "units": ["g1-sci-basics-force"],
+      "see": ["magnet", "gravity"]
+    },
+    {
+      "id": "constellation",
+      "term": "별자리",
+      "aka": [],
+      "def": "밤하늘의 밝은 별들을 몇 개씩 묶어 사람, 동물, 물건 등의 이름을 붙인 것이에요. 계절마다 밤하늘에 보이는 별자리가 달라요.",
+      "ex": "겨울철 대표 별자리는 오리온자리, 큰개자리, 쌍둥이자리예요.",
+      "units": ["g1-sci-basics-earth-moon", "g1-sci-solar-system"],
+      "see": ["revolution", "ecliptic"],
+      "figure": "sci-basics-season-stars"
+    },
+    {
+      "id": "crescent-moon",
+      "term": "초승달",
+      "aka": [],
+      "def": "음력 2~3일 무렵 해가 진 직후 서쪽 하늘에 보이는, 오른쪽이 눈썹처럼 가늘게 밝은 달이에요.",
+      "units": ["g1-sci-basics-earth-moon", "g1-sci-solar-system"],
+      "see": ["first-quarter", "waning-crescent"],
+      "figure": "sci-basics-moon-sky"
+    },
+    {
+      "id": "full-moon",
+      "term": "보름달",
+      "aka": [],
+      "def": "음력 15일 무렵에 보이는, 둥근 모양 전체가 밝은 달이에요. 해가 질 무렵 동쪽에서 떠서 밤새 보여요. 중학교에서는 '망'이라고도 해요.",
+      "units": ["g1-sci-basics-earth-moon", "g1-sci-solar-system"],
+      "see": ["lunar-phase", "lunar-eclipse"],
+      "figure": "sci-basics-moon-sky"
+    },
+    {
+      "id": "waning-crescent",
+      "term": "그믐달",
+      "aka": [],
+      "def": "음력 27~28일 무렵 새벽에 동쪽 하늘에서 잠깐 보이는, 왼쪽이 눈썹처럼 가늘게 밝은 달이에요.",
+      "units": ["g1-sci-basics-earth-moon", "g1-sci-solar-system"],
+      "see": ["last-quarter", "crescent-moon"]
+    },
+    {
+      "id": "lunar-calendar",
+      "term": "음력",
+      "hanja": "陰曆",
+      "chars": [["陰", "그늘 음"], ["曆", "책력 력"]],
+      "gloss": "해를 양(陽), 달을 음(陰)이라 불렀던 데서 온 말로, 달을 기준으로 만든 책력(曆)이에요.",
+      "aka": [],
+      "def": "달의 모양이 바뀌는 주기(약 29.5일)를 한 달로 삼아 만든 달력이에요. 보름달은 음력 15일 무렵에 떠요.",
+      "units": ["g1-sci-basics-earth-moon"],
+      "see": ["lunar-phase", "full-moon"]
+    },
+    {
+      "id": "solar-system",
+      "term": "태양계",
+      "hanja": "太陽系",
+      "chars": [["太", "클 태"], ["陽", "볕 양"], ["系", "맬 계"]],
+      "gloss": "태양(太陽)에 매여(系) 있는 천체들의 무리라는 뜻이에요.",
+      "aka": [],
+      "def": "태양과, 태양의 영향을 받으며 그 둘레를 도는 천체들, 그리고 그 사이의 공간을 모두 합한 것이에요.",
+      "ex": "태양, 8개의 행성, 위성, 왜소행성, 소행성, 혜성 등이 태양계를 이뤄요.",
+      "units": ["g1-sci-basics-earth-moon", "g1-sci-solar-system"],
+      "see": ["planet", "satellite"],
+      "figure": "sci-basics-planet-size"
     }
   ]
 }
