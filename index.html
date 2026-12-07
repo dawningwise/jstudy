@@ -30,12 +30,12 @@
   <a href="#exams" data-t="exams">시험대비</a>
   <a href="#wrong" data-t="wrong">오답노트</a>
 </nav>
-<dialog id="termDlg" class="sheet" aria-labelledby="termTitle"><div id="termBody"></div></dialog>
+<dialog id="termDlg" class="sheet" aria-labelledby="termTitle" tabindex="-1"><div id="termBody"></div></dialog>
 <dialog id="figDlg" class="figview" aria-label="그림 크게 보기">
-  <div class="fv-bar"><span>두 손가락으로 벌려 확대 · 두 번 톡 치면 확대</span><b id="fvPct">100%</b>
+  <div class="fv-bar"><span>두 손가락·두 번 톡으로 확대</span><b id="fvPct">100%</b>
     <button type="button" data-fv="out" aria-label="축소">−</button><button type="button" data-fv="in" aria-label="확대">+</button>
     <button type="button" class="x" data-fv="close" aria-label="닫기">✕</button></div>
-  <div id="fvStage"><div id="fvBox" class="fig"></div></div>
+  <div id="fvStage" tabindex="-1" autofocus><div id="fvBox" class="fig"></div></div>
 </dialog>
 <script src="app.js"></script>
 </body>

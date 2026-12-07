@@ -137,6 +137,7 @@ let dlgGo = null; // 창 안의 링크를 눌렀을 때, 창을 닫은 뒤 이�
 function openModal(d) {
   if (d.open) return;
   d.showModal();
+  if (d.hasAttribute('tabindex')) d.focus({ preventScroll: true }); // 닫기 버튼에 테두리가 먼저 생기지 않게
   try { history.pushState({ modal: 1 }, ''); pushedModals.push(d); } catch {} // 막힌 환경이면 그냥 넘어감
 }
 function modalClosed(d) {
